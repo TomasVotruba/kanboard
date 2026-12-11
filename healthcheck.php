@@ -12,7 +12,7 @@ set_error_handler(function ($severity, $message, $file, $line) {
     throw new ErrorException($message, 0, $severity, $file, $line);
 });
 
-set_exception_handler(function ($exception) {
+set_exception_handler(function ($exception): void {
     send_response(503, $exception->getMessage());
 });
 
