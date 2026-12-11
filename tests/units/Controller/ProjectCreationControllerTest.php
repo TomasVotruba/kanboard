@@ -145,7 +145,7 @@ class ProjectCreationControllerTest extends Base
             ->method('redirect');
     }
 
-    private function buildSaveRequest($role, $isPrivate, array $extraValues = array()): void
+    private function buildSaveRequest($role, int $isPrivate, array $extraValues = array()): void
     {
         $this->assertEquals(2, $this->container['userModel']->create(array('username' => 'user1', 'role' => $role)));
         $this->container['userSession']->initialize($this->container['userModel']->getById(2));
@@ -166,7 +166,7 @@ class ProjectCreationControllerTest extends Base
         );
     }
 
-    private function createSourceProject($isPrivate): void
+    private function createSourceProject(int $isPrivate): void
     {
         $this->assertEquals(1, $this->container['projectModel']->create(array(
             'name' => 'Source project',
