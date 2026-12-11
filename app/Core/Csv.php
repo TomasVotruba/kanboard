@@ -227,7 +227,7 @@ class Csv
      * @access private
      * @return array
      */
-    private function filterRow(array $row)
+    private function filterRow(array $row): array
     {
         return array_filter($row);
     }

@@ -188,7 +188,7 @@ class AuthenticationManager extends Base
      * @param  string $interface
      * @return array
      */
-    private function filterProviders($interface)
+    private function filterProviders($interface): array
     {
         $interface = '\Kanboard\Core\Security\\'.$interface;
 
