@@ -43,11 +43,11 @@ class HookTest extends Base
         $values = array('A', 'B');
         $expected = array('A', 'B', 'c', 'D');
 
-        $hook->on('myhook', function ($p) {
+        $hook->on('myhook', function ($p): array {
             return array($p);
         });
 
-        $hook->on('myhook', function ($p) {
+        $hook->on('myhook', function ($p): array {
             return array('D');
         });
 
@@ -62,7 +62,7 @@ class HookTest extends Base
         $values = array('A', 'B');
         $expected = array('A', 'B');
 
-        $hook->on('myhook', function () {
+        $hook->on('myhook', function (): string {
             return 'string';
         });
 
@@ -83,7 +83,7 @@ class HookTest extends Base
     {
         $hook = new Hook;
 
-        $hook->on('myhook', function ($p) {
+        $hook->on('myhook', function ($p): int|float {
             return $p + 1;
         });
 

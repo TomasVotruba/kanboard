@@ -75,7 +75,7 @@ class ActionCreationControllerTest extends Base
         $this->container['template'] = $this->createStub(Template::class);
         $this->container['template']
             ->method('render')
-            ->willReturnCallback(function ($template, array $templateParams = array()) use ($params) {
+            ->willReturnCallback(function ($template, array $templateParams = array()) use ($params): string {
                 $params[$template] = $templateParams;
                 return '';
             });
