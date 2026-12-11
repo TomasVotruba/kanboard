@@ -565,7 +565,7 @@ class ICalendarControllerTest extends Base
         ));
     }
 
-    private function renderCalendar(array $params, array $server = array())
+    private function renderCalendar(array $params, array $server = array()): ICalendarController
     {
         $this->container['request'] = new Request($this->container, array('REQUEST_METHOD' => 'GET') + $server, $params);
 
