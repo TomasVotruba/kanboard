@@ -120,7 +120,7 @@ abstract class NotificationTypeModel extends Base
     {
         $classes = $this->classes;
 
-        return array_filter($types, function ($type) use ($classes): bool {
+        return array_filter($types, function (string $type) use ($classes): bool {
             return isset($classes[$type]);
         });
     }
