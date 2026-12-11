@@ -208,7 +208,7 @@ class TaskPositionModel extends Base
      * @param  integer    $swimlane_id
      * @return boolean
      */
-    private function saveTaskPositions($project_id, $task_id, $position, $column_id, $swimlane_id)
+    private function saveTaskPositions($project_id, $task_id, $position, $column_id, $swimlane_id): bool
     {
         $tasks_ids = $this->db->table(TaskModel::TABLE)
             ->eq('is_active', 1)
@@ -275,7 +275,7 @@ class TaskPositionModel extends Base
      * @param  integer    $swimlane_id
      * @return boolean
      */
-    private function saveTaskPosition($task_id, $position, $column_id, $swimlane_id)
+    private function saveTaskPosition($task_id, $position, $column_id, $swimlane_id): bool
     {
         $result = $this->db->table(TaskModel::TABLE)->eq('id', $task_id)->update(array(
             'position' => $position,
