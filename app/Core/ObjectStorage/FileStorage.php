@@ -150,7 +150,7 @@ class FileStorage implements ObjectStorageInterface
         return $result;
     }
 
-    private function createFolder(string $key)
+    private function createFolder(string $key): void
     {
         $folder = strpos($key, DIRECTORY_SEPARATOR) !== false ? $this->baseDir.DIRECTORY_SEPARATOR.dirname($key) : $this->baseDir;
 
@@ -188,7 +188,7 @@ class FileStorage implements ObjectStorageInterface
         return $sanitizedKey;
     }
 
-    private function validateBasePath(string $filePath)
+    private function validateBasePath(string $filePath): void
     {
         if (strpos($filePath, $this->baseDir) !== 0) {
             throw new ObjectStorageException('File '.$filePath.' is not in base directory: '.$this->baseDir);

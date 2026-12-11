@@ -133,7 +133,7 @@ class ProjectCreationControllerTest extends Base
         $this->assertEquals(1, $project['is_private']);
     }
 
-    private function expectRedirect()
+    private function expectRedirect(): void
     {
         $this->container['response'] = $this->getMockBuilder(Response::class)
             ->setConstructorArgs(array($this->container))
@@ -145,7 +145,7 @@ class ProjectCreationControllerTest extends Base
             ->method('redirect');
     }
 
-    private function buildSaveRequest($role, $isPrivate, array $extraValues = array())
+    private function buildSaveRequest($role, $isPrivate, array $extraValues = array()): void
     {
         $this->assertEquals(2, $this->container['userModel']->create(array('username' => 'user1', 'role' => $role)));
         $this->container['userSession']->initialize($this->container['userModel']->getById(2));
@@ -166,7 +166,7 @@ class ProjectCreationControllerTest extends Base
         );
     }
 
-    private function createSourceProject($isPrivate)
+    private function createSourceProject($isPrivate): void
     {
         $this->assertEquals(1, $this->container['projectModel']->create(array(
             'name' => 'Source project',
