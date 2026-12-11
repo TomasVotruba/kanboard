@@ -18,9 +18,8 @@ class Paginator
      * Container instance
      *
      * @access private
-     * @var \Pimple\Container
      */
-    private $container;
+    private ?Container $container = null;
 
     /**
      * Total number of items
@@ -74,17 +73,15 @@ class Paginator
      * Slice of items
      *
      * @access private
-     * @var array
      */
-    private $items = array();
+    private array $items = array();
 
     /**
      * PicoDb Table instance
      *
      * @access private
-     * @var \Picodb\Table
      */
-    private $query = null;
+    private ?Table $query = null;
 
     /**
      * Controller name
@@ -114,9 +111,8 @@ class Paginator
      * Url params
      *
      * @access private
-     * @var array
      */
-    private $params = array();
+    private array $params = array();
 
     /**
      * @var FormatterInterface

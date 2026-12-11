@@ -16,9 +16,8 @@ class TaskHelper extends Base
      * Local cache for project columns
      *
      * @access private
-     * @var array
      */
-    private $columns = array();
+    private array $columns = array();
 
     public function getColors()
     {

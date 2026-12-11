@@ -14,9 +14,8 @@ class MemoryCache extends BaseCache
      * Container
      *
      * @access private
-     * @var array
      */
-    private $storage = array();
+    private array $storage = array();
 
     /**
      * Store an item in the cache

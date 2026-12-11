@@ -22,17 +22,15 @@ class AccessMap
      * Role hierarchy
      *
      * @access private
-     * @var array
      */
-    private $hierarchy = array();
+    private array $hierarchy = array();
 
     /**
      * Access map
      *
      * @access private
-     * @var array
      */
-    private $map = array();
+    private array $map = array();
 
     /**
      * Define the default role when nothing match

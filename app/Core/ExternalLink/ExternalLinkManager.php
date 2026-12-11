@@ -25,7 +25,7 @@ class ExternalLinkManager extends Base
      * @access private
      * @var ExternalLinkProviderInterface[]
      */
-    private $providers = array();
+    private array $providers = array();
 
     /**
      * Type chosen by the user

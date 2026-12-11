@@ -16,7 +16,7 @@ class AvatarManager
      * @access private
      * @var AvatarProviderInterface[]
      */
-    private $providers = array();
+    private array $providers = array();
 
     /**
      * Register a new Avatar provider

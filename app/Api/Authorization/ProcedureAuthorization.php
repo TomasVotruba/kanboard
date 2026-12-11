@@ -13,7 +13,7 @@ use Kanboard\Core\Base;
  */
 class ProcedureAuthorization extends Base
 {
-    private $userSpecificProcedures = array(
+    private array $userSpecificProcedures = array(
         'getMe',
         'getMyDashboard',
         'getMyActivityStream',

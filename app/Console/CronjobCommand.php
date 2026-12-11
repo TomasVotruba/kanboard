@@ -9,7 +9,7 @@ use Symfony\Component\Console\Output\NullOutput;
 
 class CronjobCommand extends BaseCommand
 {
-    private $commands = array(
+    private array $commands = array(
         'projects:daily-stats',
         'notification:overdue-tasks',
         'trigger:tasks',

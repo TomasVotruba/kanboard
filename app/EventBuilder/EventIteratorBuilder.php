@@ -12,8 +12,8 @@ use Iterator;
  */
 class EventIteratorBuilder implements Iterator
 {
-    private $position = 0;
-    private $builders = array();
+    private int $position = 0;
+    private array $builders = array();
 
     /**
      * Set builder

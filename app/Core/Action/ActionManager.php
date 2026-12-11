@@ -21,7 +21,7 @@ class ActionManager extends Base
      * @access private
      * @var ActionBase[]
      */
-    private $actions = array();
+    private array $actions = array();
 
     /**
      * Register a new automatic action

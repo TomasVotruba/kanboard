@@ -41,9 +41,8 @@ class ReverseProxyUserProvider implements UserProviderInterface
      * User profile if the user already exists
      *
      * @access protected
-     * @var array
      */
-    private $userProfile = array();
+    private array $userProfile = array();
 
     /**
      * Constructor

@@ -20,7 +20,7 @@ class Logger extends AbstractLogger implements LoggerAwareInterface
      *
      * @access private
      */
-    private $loggers = array();
+    private array $loggers = array();
 
     /**
      * Get level priority
