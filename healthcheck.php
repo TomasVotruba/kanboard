@@ -8,7 +8,7 @@ function send_response($status, $message)
     exit;
 }
 
-set_error_handler(function ($severity, $message, $file, $line) {
+set_error_handler(function ($severity, $message, $file, $line): never {
     throw new ErrorException($message, 0, $severity, $file, $line);
 });
 
