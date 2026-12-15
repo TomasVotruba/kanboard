@@ -79,7 +79,7 @@ class TaskDuplicationController extends BaseController
             $this->flash->failure(t('Unable to update your task.'));
         }
 
-        return $this->chooseDestination($task, 'task_duplication/move');
+        $this->chooseDestination($task, 'task_duplication/move');
     }
 
     /**
@@ -116,7 +116,7 @@ class TaskDuplicationController extends BaseController
             $this->flash->failure(t('Unable to create your task.'));
         }
 
-        return $this->chooseDestination($task, 'task_duplication/copy');
+        $this->chooseDestination($task, 'task_duplication/copy');
     }
 
     /**
