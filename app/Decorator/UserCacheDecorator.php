@@ -20,7 +20,7 @@ class UserCacheDecorator
      */
     protected $cache;
 
-    private ?UserModel $userModel = null;
+    private ?UserModel $userModel;
 
     /**
      * UserCacheDecorator constructor.

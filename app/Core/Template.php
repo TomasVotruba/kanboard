@@ -30,7 +30,7 @@ class Template
      *
      * @access private
      */
-    private ?Helper $helper = null;
+    private ?Helper $helper;
 
     /**
      * List of template overrides

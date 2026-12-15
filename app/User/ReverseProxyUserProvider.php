@@ -42,7 +42,7 @@ class ReverseProxyUserProvider implements UserProviderInterface
      *
      * @access protected
      */
-    private array $userProfile = [];
+    private array $userProfile;
 
     /**
      * Constructor

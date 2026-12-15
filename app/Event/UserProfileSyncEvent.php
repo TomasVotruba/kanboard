@@ -17,12 +17,12 @@ class UserProfileSyncEvent extends Event
     /**
      * User profile
      */
-    private ?array $profile = null;
+    private ?array $profile;
 
     /**
      * User provider
      */
-    private ?UserProviderInterface $user = null;
+    private ?UserProviderInterface $user;
 
     /**
      * UserProfileSyncEvent constructor.

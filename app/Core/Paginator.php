@@ -19,7 +19,7 @@ class Paginator
      *
      * @access private
      */
-    private ?Container $container = null;
+    private ?Container $container;
 
     /**
      * Total number of items

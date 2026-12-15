@@ -35,7 +35,7 @@ class Markdown extends Parsedown
      *
      * @access private
      */
-    private ?Container $container = null;
+    private ?Container $container;
 
     /**
      * Constructor

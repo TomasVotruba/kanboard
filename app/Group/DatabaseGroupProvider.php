@@ -17,7 +17,7 @@ class DatabaseGroupProvider implements GroupProviderInterface
      *
      * @access private
      */
-    private array $group = [];
+    private array $group;
 
     /**
      * Constructor

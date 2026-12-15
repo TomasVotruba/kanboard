@@ -39,14 +39,14 @@ class Helper
      *
      * @access private
      */
-    private ?Container $helpers = null;
+    private ?Container $helpers;
 
     /**
      * Container instance
      *
      * @access private
      */
-    private ?Container $container = null;
+    private ?Container $container;
 
     /**
      * Constructor
