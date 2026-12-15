@@ -133,9 +133,7 @@ class TaskDuplicationController extends BaseController
         unset($projects_list[$task['project_id']]);
 
         // Offer only the projects and columns that move() and copy() accept
-        $projects_list = array_filter($projects_list, function ($project_id) {
-            return $this->hasColumnForTaskCreation($project_id);
-        }, ARRAY_FILTER_USE_KEY);
+        $projects_list = array_filter($projects_list, $this->hasColumnForTaskCreation(...), ARRAY_FILTER_USE_KEY);
 
         if (! empty($projects_list)) {
             $dst_project_id = $this->request->getIntegerParam('dst_project_id', key($projects_list));
