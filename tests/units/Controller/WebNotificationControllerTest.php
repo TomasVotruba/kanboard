@@ -90,7 +90,7 @@ class WebNotificationControllerTest extends Base
             ->expects($this->once())
             ->method('redirect')
             ->with($this->callback(function ($url): bool {
-                return strpos($url, 'task_id=1') !== false;
+                return str_contains($url, 'task_id=1');
             }));
     }
 }
