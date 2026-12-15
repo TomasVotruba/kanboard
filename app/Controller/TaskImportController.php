@@ -49,7 +49,7 @@ class TaskImportController extends BaseController
 
             $csv = new Csv($values['delimiter'], $values['enclosure']);
             $csv->setColumnMapping($taskImport->getColumnMapping());
-            $csv->read($filename, [$taskImport, 'importTask']);
+            $csv->read($filename, $taskImport->importTask(...));
 
             if ($taskImport->getNumberOfImportedTasks() > 0) {
                 $this->flash->success(t('%d task(s) have been imported successfully.', $taskImport->getNumberOfImportedTasks()));

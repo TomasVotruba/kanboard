@@ -75,7 +75,7 @@ class BoardTaskFormatter extends BaseFormatter implements FormatterInterface
      */
     public function format()
     {
-        $tasks = array_values(array_filter($this->tasks, [$this, 'filterTasks']));
+        $tasks = array_values(array_filter($this->tasks, $this->filterTasks(...)));
         array_merge_relation($tasks, $this->tags, 'tags', 'id');
 
         foreach ($tasks as &$task) {

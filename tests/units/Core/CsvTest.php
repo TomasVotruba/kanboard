@@ -42,7 +42,7 @@ class CsvTest extends Base
         $csv = new Csv;
         $csv->write($filename, $rows);
         $csv->setColumnMapping(['A', 'B', 'C']);
-        $csv->read($filename, [$this, 'readRow']);
+        $csv->read($filename, $this->readRow(...));
 
         unlink($filename);
 

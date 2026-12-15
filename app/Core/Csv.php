@@ -170,7 +170,7 @@ class Csv
             }
 
             foreach ($rows as $row) {
-                $row = array_map([$this, 'neutralizeFormula'], $row);
+                $row = array_map($this->neutralizeFormula(...), $row);
                 fputcsv($fp, $row, $this->delimiter, $this->enclosure, '\\');
             }
 
