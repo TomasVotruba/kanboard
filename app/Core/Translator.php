@@ -64,10 +64,7 @@ class Translator
             $arg = htmlspecialchars((string) $arg, ENT_QUOTES, 'UTF-8', false);
         }
 
-        return call_user_func_array(
-            'sprintf',
-            $args
-        );
+        return sprintf(...$args);
     }
 
     /**
@@ -86,10 +83,7 @@ class Translator
         array_shift($args);
         array_unshift($args, $this->get($identifier, $identifier));
 
-        return call_user_func_array(
-            'sprintf',
-            $args
-        );
+        return sprintf(...$args);
     }
 
     /**
