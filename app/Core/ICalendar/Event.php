@@ -47,7 +47,7 @@ final class Event extends Component
 
     protected function leadingLines(): array
     {
-        if ($this->start === null) {
+        if (!$this->start instanceof DateTimeImmutable) {
             throw new LogicException('Event start date is required');
         }
 
@@ -59,7 +59,7 @@ final class Event extends Component
 
         $end = $this->endDate();
 
-        if ($end !== null) {
+        if ($end instanceof DateTimeImmutable) {
             $lines[] = $this->dateLine('DTEND', $end);
         }
 
@@ -78,7 +78,7 @@ final class Event extends Component
      */
     private function endDate(): ?DateTimeImmutable
     {
-        if ($this->end === null) {
+        if (!$this->end instanceof DateTimeImmutable) {
             return null;
         }
 

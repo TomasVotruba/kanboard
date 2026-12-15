@@ -100,11 +100,11 @@ abstract class Component
 
         $lines[] = ContentLine::build('DTSTAMP', ContentLine::utc($this->modified ?? $stamp));
 
-        if ($this->created !== null) {
+        if ($this->created instanceof DateTimeImmutable) {
             $lines[] = ContentLine::build('CREATED', ContentLine::utc($this->created));
         }
 
-        if ($this->modified !== null) {
+        if ($this->modified instanceof DateTimeImmutable) {
             $lines[] = ContentLine::build('LAST-MODIFIED', ContentLine::utc($this->modified));
         }
 

@@ -213,7 +213,7 @@ class Client
      */
     public function hasLogger()
     {
-        return $this->logger !== null;
+        return $this->logger instanceof LoggerInterface;
     }
 
     /**

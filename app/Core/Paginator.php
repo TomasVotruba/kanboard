@@ -161,7 +161,7 @@ class Paginator
      */
     public function executeQuery()
     {
-        if ($this->query !== null) {
+        if ($this->query instanceof Table) {
 
             $this->query
                 ->offset($this->offset)
