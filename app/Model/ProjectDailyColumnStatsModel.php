@@ -115,7 +115,6 @@ class ProjectDailyColumnStatsModel extends Base
      *
      * @access private
      * @param  string  $field
-     * @return array
      */
     private function buildAggregate(array &$metrics, array &$columns, $field): array
     {
@@ -136,7 +135,6 @@ class ProjectDailyColumnStatsModel extends Base
      * @access private
      * @param  string  $day
      * @param  string  $field
-     * @return array
      */
     private function buildRowAggregate(array &$metrics, array &$column_ids, $day, $field): array
     {
@@ -156,7 +154,6 @@ class ProjectDailyColumnStatsModel extends Base
      * @param  string  $day
      * @param  string  $column_id
      * @param  string  $field
-     * @return integer
      */
     private function findValueInMetrics(array &$metrics, $day, $column_id, $field): int
     {
@@ -174,7 +171,6 @@ class ProjectDailyColumnStatsModel extends Base
      *
      * @access private
      * @param  integer $project_id
-     * @return array
      */
     private function getStatsByColumns($project_id): array
     {
@@ -198,7 +194,6 @@ class ProjectDailyColumnStatsModel extends Base
      *
      * @access private
      * @param  integer $project_id
-     * @return array
      */
     private function getScoreByColumns($project_id): array
     {
@@ -218,7 +213,6 @@ class ProjectDailyColumnStatsModel extends Base
      *
      * @access private
      * @param  integer $project_id
-     * @return array
      */
     private function getTotalByColumns($project_id): array
     {
@@ -236,7 +230,6 @@ class ProjectDailyColumnStatsModel extends Base
      * Get task status to use for total calculation
      *
      * @access private
-     * @return array
      */
     private function getTaskStatusConfig(): array
     {

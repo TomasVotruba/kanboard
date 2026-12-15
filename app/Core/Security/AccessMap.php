@@ -131,7 +131,6 @@ class AccessMap
      * @param  string $controller
      * @param  string $method
      * @param  string $role
-     * @return static
      */
     private function addRule($controller, $method, $role): static
     {

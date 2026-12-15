@@ -173,7 +173,6 @@ class ProjectDuplicationModel extends Base
      * @access private
      * @param  integer $dst_project_id
      * @param  integer $owner_id
-     * @return boolean
      */
     private function makeOwnerManager($dst_project_id, $owner_id): bool
     {

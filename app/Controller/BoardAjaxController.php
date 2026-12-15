@@ -120,7 +120,6 @@ class BoardAjaxController extends BaseController
      * Change display mode
      *
      * @access private
-     * @param  int $mode
      */
     private function changeDisplayMode(int $mode): void
     {

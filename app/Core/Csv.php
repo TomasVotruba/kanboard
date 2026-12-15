@@ -200,7 +200,6 @@ class Csv
      * Associate columns header with row values
      *
      * @access private
-     * @return array
      */
     private function associateColumns(array $row): array
     {
@@ -224,7 +223,6 @@ class Csv
      * Filter empty rows
      *
      * @access private
-     * @return array
      */
     private function filterRow(array $row): array
     {

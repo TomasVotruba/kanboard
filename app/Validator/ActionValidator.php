@@ -96,7 +96,6 @@ class ActionValidator extends BaseValidator
      * @param  integer $project_id
      * @param  string  $name
      * @param  mixed   $value
-     * @return boolean
      */
     private function isValidParameter($project_id, $name, $value): bool
     {
@@ -164,7 +163,6 @@ class ActionValidator extends BaseValidator
      * @param  integer $project_id  Destination project id
      * @param  integer $user_id     User that creates the action
      * @param  array   $params      Action parameters
-     * @return boolean
      */
     private function canCreateTaskInDestination($project_id, $user_id, array $params): bool
     {

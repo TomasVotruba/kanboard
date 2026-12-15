@@ -36,8 +36,6 @@ class TaskStatusController extends BaseController
      * Common method to change status
      *
      * @access private
-     * @param  string $method
-     * @param  string $template
      * @param  string $success_message
      * @param  string $failure_message
      * @throws AccessForbiddenException

@@ -49,7 +49,6 @@ class AverageLeadCycleTimeAnalytic extends Base
      *
      * @access private
      * @param  array  &$stats
-     * @param  string $field
      * @return float
      */
     private function calculateAverage(array &$stats, string $field): int
@@ -81,7 +80,6 @@ class AverageLeadCycleTimeAnalytic extends Base
      *
      * @access private
      * @param  array  &$task
-     * @return integer
      */
     private function calculateCycleTime(array &$task): int
     {

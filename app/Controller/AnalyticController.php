@@ -151,8 +151,6 @@ class AnalyticController extends BaseController
      * Common method for CFD and Burdown chart
      *
      * @access private
-     * @param string $template
-     * @param string $column
      * @param string $title
      */
     private function commonAggregateMetrics(string $template, string $column, $title): void
