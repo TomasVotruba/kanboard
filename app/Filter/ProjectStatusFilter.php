@@ -34,7 +34,7 @@ class ProjectStatusFilter extends BaseFilter implements FilterInterface
     {
         if (is_int($this->value) || ctype_digit((string) $this->value)) {
             $this->query->eq(ProjectModel::TABLE.'.is_active', $this->value);
-        } elseif ($this->value === 'inactive' || $this->value === 'closed' || $this->value === 'disabled') {
+        } elseif (in_array($this->value, ['inactive', 'closed', 'disabled'], true)) {
             $this->query->eq(ProjectModel::TABLE.'.is_active', 0);
         } else {
             $this->query->eq(ProjectModel::TABLE.'.is_active', 1);

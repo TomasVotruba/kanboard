@@ -174,7 +174,7 @@ class LdapAuth extends Base implements PasswordAuthenticationProviderInterface
      */
     public function getLdapBindType()
     {
-        if (LDAP_BIND_TYPE !== 'user' && LDAP_BIND_TYPE !== 'proxy' && LDAP_BIND_TYPE !== 'anonymous') {
+        if (!in_array(LDAP_BIND_TYPE, ['user', 'proxy', 'anonymous'], true)) {
             throw new LogicException('Wrong value for the parameter LDAP_BIND_TYPE');
         }
 

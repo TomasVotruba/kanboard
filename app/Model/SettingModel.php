@@ -54,7 +54,7 @@ abstract class SettingModel extends Base
             ->eq('option', $name)
             ->findOneColumn('value');
 
-        return $value === null || $value === false || $value === '' ? $default : $value;
+        return in_array($value, [null, false, ''], true) ? $default : $value;
     }
 
     /**
