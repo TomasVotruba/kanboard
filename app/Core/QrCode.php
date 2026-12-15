@@ -202,7 +202,7 @@ class QrCode
         $bits .= str_repeat('0', min(4, $capacity - strlen($bits)));
         $bits .= str_repeat('0', (8 - strlen($bits) % 8) % 8);
 
-        $codewords = array_map('bindec', str_split($bits, 8));
+        $codewords = array_map(bindec(...), str_split($bits, 8));
 
         for ($pad = 0xEC; count($codewords) < $capacity / 8; $pad ^= 0xEC ^ 0x11) {
             $codewords[] = $pad;

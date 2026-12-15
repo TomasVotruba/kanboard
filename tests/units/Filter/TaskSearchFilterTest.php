@@ -118,6 +118,6 @@ class TaskSearchFilterTest extends Base
         $taskIds = array_column($query->findAll(), 'id');
         sort($taskIds);
 
-        return array_map('intval', $taskIds);
+        return array_map(intval(...), $taskIds);
     }
 }

@@ -428,12 +428,12 @@ class Request extends Base
      */
     public function getIpAddress(array $trustedProxyHeaders = [], array $trustedProxyNetworks = [])
     {
-        $trustedProxyHeaders = array_filter(array_map('trim', $trustedProxyHeaders ?: explode(',', TRUSTED_PROXY_HEADERS)));
+        $trustedProxyHeaders = array_filter(array_map(trim(...), $trustedProxyHeaders ?: explode(',', TRUSTED_PROXY_HEADERS)));
         if (empty($trustedProxyHeaders) || ! $this->isTrustedProxy($trustedProxyNetworks)) {
             return $this->getClientIpAddress();
         }
 
-        $trustedProxyNetworks = array_filter(array_map('trim', $trustedProxyNetworks ?: explode(',', TRUSTED_PROXY_NETWORKS)));
+        $trustedProxyNetworks = array_filter(array_map(trim(...), $trustedProxyNetworks ?: explode(',', TRUSTED_PROXY_NETWORKS)));
 
         foreach ($trustedProxyHeaders as $key) {
             $header = $this->getServerVariable($key);
@@ -459,7 +459,7 @@ class Request extends Base
      */
     protected function resolveForwardedClientIp($header, array $trustedProxyNetworks)
     {
-        $addresses = array_map('trim', explode(',', $header));
+        $addresses = array_map(trim(...), explode(',', $header));
 
         // A proxy-owned header such as X-Real-IP is a single value. Trust it
         // even when it is the proxy itself, so a later forwarded list cannot
@@ -532,7 +532,7 @@ class Request extends Base
             return false;
         }
 
-        $trustedProxyNetworks = array_filter(array_map('trim', $trustedProxyNetworks ?: explode(',', TRUSTED_PROXY_NETWORKS)));
+        $trustedProxyNetworks = array_filter(array_map(trim(...), $trustedProxyNetworks ?: explode(',', TRUSTED_PROXY_NETWORKS)));
         if (empty($trustedProxyNetworks)) {
             return false;
         }

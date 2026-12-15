@@ -27,7 +27,7 @@ class TaskAjaxController extends BaseController
         $search = $this->request->getStringParam('term');
         $project_ids = $this->projectPermissionModel->getActiveProjectIds($this->userSession->getId());
         $exclude_task_ids = $this->request->getStringParam('exclude_task_ids');
-        $exclude_task_ids = array_filter(array_map('trim', explode(',', $exclude_task_ids)));
+        $exclude_task_ids = array_filter(array_map(trim(...), explode(',', $exclude_task_ids)));
 
         if (empty($project_ids)) {
             $this->response->json([]);

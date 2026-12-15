@@ -123,7 +123,7 @@ class TaskCommentFilterTest extends Base
 
     private function getSortedTaskIds(array $tasks)
     {
-        $taskIds = array_map('intval', array_column($tasks, 'id'));
+        $taskIds = array_map(intval(...), array_column($tasks, 'id'));
         sort($taskIds);
 
         return $taskIds;
