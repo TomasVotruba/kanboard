@@ -66,7 +66,7 @@ class LinkController extends BaseController
     public function save()
     {
         $values = $this->request->getValues();
-        list($valid, $errors) = $this->linkValidator->validateCreation($values);
+        [$valid, $errors] = $this->linkValidator->validateCreation($values);
 
         if ($valid) {
             if ($this->linkModel->create($values['label'], $values['opposite_label']) !== false) {
@@ -108,7 +108,7 @@ class LinkController extends BaseController
     public function update()
     {
         $values = $this->request->getValues();
-        list($valid, $errors) = $this->linkValidator->validateModification($values);
+        [$valid, $errors] = $this->linkValidator->validateModification($values);
 
         if ($valid) {
             if ($this->linkModel->update($values)) {

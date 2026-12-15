@@ -72,7 +72,7 @@ class LinkProcedure extends BaseProcedure
             'opposite_label' => $opposite_label,
         ];
 
-        list($valid, ) = $this->linkValidator->validateCreation($values);
+        [$valid] = $this->linkValidator->validateCreation($values);
         return $valid ? $this->linkModel->create($label, $opposite_label) : false;
     }
 
@@ -93,7 +93,7 @@ class LinkProcedure extends BaseProcedure
             'label' => $label,
         ];
 
-        list($valid, ) = $this->linkValidator->validateModification($values);
+        [$valid] = $this->linkValidator->validateModification($values);
         return $valid && $this->linkModel->update($values);
     }
 

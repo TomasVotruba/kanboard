@@ -49,7 +49,7 @@ class AuthController extends BaseController
             session_set('hasRememberMe', ! empty($values['remember_me']));
         }
 
-        list($valid, $errors) = $this->authValidator->validateForm($values);
+        [$valid, $errors] = $this->authValidator->validateForm($values);
 
         if ($valid) {
             $this->redirectAfterLogin();

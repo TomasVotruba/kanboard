@@ -42,7 +42,7 @@ class ProjectTagController extends BaseController
         $values = $this->request->getValues();
         $values['project_id'] = $project['id'];
 
-        list($valid, $errors) = $this->tagValidator->validateCreation($values);
+        [$valid, $errors] = $this->tagValidator->validateCreation($values);
 
         if ($valid) {
             if ($this->tagModel->create($project['id'], $values['name'], $values['color_id']) > 0) {
@@ -83,7 +83,7 @@ class ProjectTagController extends BaseController
         $values['project_id'] = $project['id'];
         $values['id'] = $tag['id'];
 
-        list($valid, $errors) = $this->tagValidator->validateModification($values);
+        [$valid, $errors] = $this->tagValidator->validateModification($values);
 
         if ($valid) {
             if ($this->tagModel->update($values['id'], $values['name'], $values['color_id'])) {

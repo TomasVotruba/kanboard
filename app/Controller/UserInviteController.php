@@ -66,7 +66,7 @@ class UserInviteController extends BaseController
             }
         }
 
-        list($valid, $errors) = $this->userValidator->validateCreation($values);
+        [$valid, $errors] = $this->userValidator->validateCreation($values);
 
         if ($valid) {
             $this->createUser($invite, $values);

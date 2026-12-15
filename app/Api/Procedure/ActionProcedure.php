@@ -51,7 +51,7 @@ class ActionProcedure extends BaseProcedure
             'params' => $params,
         ];
 
-        list($valid, ) = $this->actionValidator->validateCreation($values);
+        [$valid] = $this->actionValidator->validateCreation($values);
 
         if (! $valid) {
             return false;

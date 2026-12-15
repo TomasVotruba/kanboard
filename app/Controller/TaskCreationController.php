@@ -80,7 +80,7 @@ class TaskCreationController extends BaseController
             unset($values['screenshot']);
         }
 
-        list($valid, $errors) = $this->taskValidator->validateCreation($values);
+        [$valid, $errors] = $this->taskValidator->validateCreation($values);
 
         if (! $valid) {
             $this->flash->failure(t('Unable to create your task.'));

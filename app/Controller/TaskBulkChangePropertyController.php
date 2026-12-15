@@ -31,7 +31,7 @@ class TaskBulkChangePropertyController extends BaseController
         $taskIDs = explode(',', $values['task_ids']);
 
         if (isset($values['change_assignee']) && $values['change_assignee'] == 1) {
-            list($valid, ) = $this->taskValidator->validateAssignee(['project_id' => $project['id'], 'owner_id' => $values['owner_id'] ?? 0]);
+            [$valid] = $this->taskValidator->validateAssignee(['project_id' => $project['id'], 'owner_id' => $values['owner_id'] ?? 0]);
 
             if (! $valid) {
                 throw new AccessForbiddenException(t('This user cannot be assigned to tasks of this project'));

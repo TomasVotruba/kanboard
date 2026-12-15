@@ -44,7 +44,7 @@ class CommentController extends BaseController
         $values['task_id'] = $task['id'];
         $values['user_id'] = $this->userSession->getId();
 
-        list($valid, $errors) = $this->commentValidator->validateCreation($values);
+        [$valid, $errors] = $this->commentValidator->validateCreation($values);
 
         if ($valid) {
             if ($this->commentModel->create($values) !== false) {
@@ -100,7 +100,7 @@ class CommentController extends BaseController
         $values['task_id'] = $task['id'];
         $values['user_id'] = $comment['user_id'];
 
-        list($valid, $errors) = $this->commentValidator->validateModification($values);
+        [$valid, $errors] = $this->commentValidator->validateModification($values);
 
         if ($valid) {
             if ($this->commentModel->update($values)) {

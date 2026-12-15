@@ -99,11 +99,11 @@ class TaskValidator extends BaseValidator
         $errors = $v->getErrors();
 
         if ($result) {
-            list($result, $errors) = $this->validateStartAndDueDate($values);
+            [$result, $errors] = $this->validateStartAndDueDate($values);
         }
 
         if ($result) {
-            list($result, $errors) = $this->validateAssignee($values);
+            [$result, $errors] = $this->validateAssignee($values);
         }
 
         return [$result, $errors];
@@ -131,7 +131,7 @@ class TaskValidator extends BaseValidator
         $errors = $v->getErrors();
 
         if ($result) {
-            list($result, $errors) = $this->validateAssignee($values);
+            [$result, $errors] = $this->validateAssignee($values);
         }
 
         return [$result, $errors];
@@ -178,7 +178,7 @@ class TaskValidator extends BaseValidator
         $errors = $v->getErrors();
 
         if ($result) {
-            list($result, $errors) = $this->validateStartAndDueDate($values);
+            [$result, $errors] = $this->validateStartAndDueDate($values);
         }
 
         return [$result, $errors];
@@ -202,7 +202,7 @@ class TaskValidator extends BaseValidator
         $errors = $v->getErrors();
 
         if ($result) {
-            list($result, $errors) = $this->validateStartAndDueDate($values);
+            [$result, $errors] = $this->validateStartAndDueDate($values);
         }
 
         return [$result, $errors];

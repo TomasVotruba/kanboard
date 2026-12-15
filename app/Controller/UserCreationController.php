@@ -40,7 +40,7 @@ class UserCreationController extends BaseController
     public function save()
     {
         $values = $this->request->getValues();
-        list($valid, $errors) = $this->userValidator->validateCreation($values);
+        [$valid, $errors] = $this->userValidator->validateCreation($values);
 
         if ($valid) {
             $this->createUser($values);

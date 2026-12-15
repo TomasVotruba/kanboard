@@ -47,7 +47,7 @@ class CurrencyController extends BaseController
     public function save()
     {
         $values = $this->request->getValues();
-        list($valid, $errors) = $this->currencyValidator->validateCreation($values);
+        [$valid, $errors] = $this->currencyValidator->validateCreation($values);
 
         if ($valid) {
             if ($this->currencyModel->create($values['currency'], $values['rate'])) {

@@ -40,7 +40,7 @@ class ColumnMoveRestrictionController extends BaseController
         $project = $this->getProject();
         $values = $this->request->getValues();
 
-        list($valid, $errors) = $this->columnMoveRestrictionValidator->validateCreation($values);
+        [$valid, $errors] = $this->columnMoveRestrictionValidator->validateCreation($values);
 
         if ($valid) {
             $this->checkProjectRole($project, $values['role_id']);

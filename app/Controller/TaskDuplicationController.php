@@ -58,7 +58,7 @@ class TaskDuplicationController extends BaseController
 
         if ($this->request->isPost()) {
             $values = $this->request->getValues();
-            list($valid, ) = $this->taskValidator->validateProjectModification($values);
+            [$valid] = $this->taskValidator->validateProjectModification($values);
 
             if ($valid) {
                 $this->checkDestinationTaskCreation($values['project_id'], $values['column_id'] ?? $task['column_id']);
@@ -93,7 +93,7 @@ class TaskDuplicationController extends BaseController
 
         if ($this->request->isPost()) {
             $values = $this->request->getValues();
-            list($valid, ) = $this->taskValidator->validateProjectModification($values);
+            [$valid] = $this->taskValidator->validateProjectModification($values);
 
             if ($valid) {
                 $this->checkDestinationTaskCreation($values['project_id'], $values['column_id'] ?? $task['column_id']);

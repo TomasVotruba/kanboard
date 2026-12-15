@@ -64,7 +64,7 @@ class UserProcedure extends BaseProcedure
             'role' => $role,
         ];
 
-        list($valid, ) = $this->userValidator->validateCreation($values);
+        [$valid] = $this->userValidator->validateCreation($values);
 
         if ($valid) {
             $user_id = $this->userModel->create($values);
@@ -158,7 +158,7 @@ class UserProcedure extends BaseProcedure
             'role' => $role,
         ]);
 
-        list($valid, ) = $this->userValidator->validateApiModification($values);
+        [$valid] = $this->userValidator->validateApiModification($values);
         return $valid && $this->userModel->update($values);
     }
 }

@@ -49,7 +49,7 @@ class TaskInternalLinkController extends BaseController
         $values = $this->request->getValues();
         $values['task_id'] = $task['id'];
 
-        list($valid, $errors) = $this->taskLinkValidator->validateCreation($values);
+        [$valid, $errors] = $this->taskLinkValidator->validateCreation($values);
 
         if ($valid) {
             $opposite_task = $this->taskFinderModel->getById($values['opposite_task_id']);
@@ -126,7 +126,7 @@ class TaskInternalLinkController extends BaseController
         $values['task_id'] = $task['id'];
         $values['id'] = $task_link['id'];
 
-        list($valid, $errors) = $this->taskLinkValidator->validateModification($values);
+        [$valid, $errors] = $this->taskLinkValidator->validateModification($values);
 
         if ($valid) {
             $opposite_task = $this->taskFinderModel->getById($values['opposite_task_id']);

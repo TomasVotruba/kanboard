@@ -44,7 +44,7 @@ class SubtaskProcedure extends BaseProcedure
             'status' => $status,
         ];
 
-        list($valid, ) = $this->subtaskValidator->validateCreation($values);
+        [$valid] = $this->subtaskValidator->validateCreation($values);
         return $valid ? $this->subtaskModel->create($values) : false;
     }
 
@@ -74,7 +74,7 @@ class SubtaskProcedure extends BaseProcedure
             }
         }
 
-        list($valid, ) = $this->subtaskValidator->validateApiModification($values);
+        [$valid] = $this->subtaskValidator->validateApiModification($values);
         return $valid && $this->subtaskModel->update($values);
     }
 }

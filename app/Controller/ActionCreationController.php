@@ -126,7 +126,7 @@ class ActionCreationController extends BaseController
             throw new AccessForbiddenException();
         }
 
-        list($valid, ) = $this->actionValidator->validateCreation($values);
+        [$valid] = $this->actionValidator->validateCreation($values);
 
         if ($valid) {
             if ($this->actionModel->create($values) !== false) {

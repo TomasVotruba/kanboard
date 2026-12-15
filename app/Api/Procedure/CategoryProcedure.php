@@ -41,7 +41,7 @@ class CategoryProcedure extends BaseProcedure
             'color_id' => $color_id,
         ];
 
-        list($valid, ) = $this->categoryValidator->validateCreation($values);
+        [$valid] = $this->categoryValidator->validateCreation($values);
         return $valid ? $this->categoryModel->create($values) : false;
     }
 
@@ -55,7 +55,7 @@ class CategoryProcedure extends BaseProcedure
             'color_id' => $color_id,
         ];
 
-        list($valid, ) = $this->categoryValidator->validateModification($values);
+        [$valid] = $this->categoryValidator->validateModification($values);
         return $valid && $this->categoryModel->update($values);
     }
 }

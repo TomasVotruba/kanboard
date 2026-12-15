@@ -27,7 +27,7 @@ class TaskMailController extends BaseController
         $task = $this->getTask();
         $values = $this->request->getValues();
 
-        list($valid, $errors) = $this->taskValidator->validateEmailCreation($values);
+        [$valid, $errors] = $this->taskValidator->validateEmailCreation($values);
 
         if ($valid) {
             $this->sendByEmail($values, $task);

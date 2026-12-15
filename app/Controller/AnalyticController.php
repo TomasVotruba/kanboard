@@ -21,7 +21,7 @@ class AnalyticController extends BaseController
     public function leadAndCycleTime()
     {
         $project = $this->getProject();
-        list($from, $to) = $this->getDates();
+        [$from, $to] = $this->getDates();
 
         $this->response->html($this->helper->layout->analytic('analytic/lead_cycle_time', [
             'values' => [
@@ -158,7 +158,7 @@ class AnalyticController extends BaseController
     private function commonAggregateMetrics(string $template, string $column, $title): void
     {
         $project = $this->getProject();
-        list($from, $to) = $this->getDates();
+        [$from, $to] = $this->getDates();
 
         $displayGraph = $this->projectDailyColumnStatsModel->countDays($project['id'], $from, $to) >= 2;
         $metrics = $displayGraph ? $this->projectDailyColumnStatsModel->getAggregatedMetrics($project['id'], $from, $to, $column) : [];

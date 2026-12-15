@@ -92,7 +92,7 @@ class TaskRecurrenceModelTest extends Base
             ['2020-02-29 17:00', -1, TaskModel::RECURRING_TIMEFRAME_YEARS, '2019-02-28 17:00'],
         ];
 
-        foreach ($cases as list($date, $factor, $timeframe, $expected)) {
+        foreach ($cases as [$date, $factor, $timeframe, $expected]) {
             $values = ['date_due' => strtotime($date), 'recurrence_factor' => $factor, 'recurrence_basedate' => TaskModel::RECURRING_BASEDATE_DUEDATE, 'recurrence_timeframe' => $timeframe];
             $taskRecurrenceModel->calculateRecurringTaskDueDate($values);
             $this->assertEquals($expected, date('Y-m-d H:i', $values['date_due']), $date.' '.$factor);

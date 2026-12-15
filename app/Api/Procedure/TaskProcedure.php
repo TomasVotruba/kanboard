@@ -166,7 +166,7 @@ class TaskProcedure extends BaseProcedure
             'time_estimated' => $time_estimated,
         ];
 
-        list($valid, ) = $this->taskValidator->validateCreation($values);
+        [$valid] = $this->taskValidator->validateCreation($values);
 
         return $valid ? $this->taskCreationModel->create($values) : false;
     }
@@ -225,7 +225,7 @@ class TaskProcedure extends BaseProcedure
             'time_estimated' => $time_estimated,
         ]);
 
-        list($valid) = $this->taskValidator->validateApiModification($values);
+        [$valid] = $this->taskValidator->validateApiModification($values);
         return $valid && $this->taskModificationModel->update($values);
     }
 }

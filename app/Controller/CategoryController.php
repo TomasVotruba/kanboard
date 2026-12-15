@@ -56,7 +56,7 @@ class CategoryController extends BaseController
         $values = $this->request->getValues();
         $values['project_id'] = $project['id'];
 
-        list($valid, $errors) = $this->categoryValidator->validateCreation($values);
+        [$valid, $errors] = $this->categoryValidator->validateCreation($values);
 
         if ($valid) {
             if ($this->categoryModel->create($values) !== false) {
@@ -104,7 +104,7 @@ class CategoryController extends BaseController
         $values['project_id'] = $project['id'];
         $values['id'] = $category['id'];
 
-        list($valid, $errors) = $this->categoryValidator->validateModification($values);
+        [$valid, $errors] = $this->categoryValidator->validateModification($values);
 
         if ($valid) {
             if ($this->categoryModel->update($values)) {

@@ -34,7 +34,7 @@ class SubtaskValidatorTest extends Base
         $this->assertTrue($subtaskValidator->validateCreation(['task_id' => 1, 'title' => 'test', 'user_id' => 0])[0]);
 
         // Users that cannot be assigned to the project
-        list($valid, $errors) = $subtaskValidator->validateCreation(['task_id' => 1, 'title' => 'test', 'user_id' => 3]);
+        [$valid, $errors] = $subtaskValidator->validateCreation(['task_id' => 1, 'title' => 'test', 'user_id' => 3]);
         $this->assertFalse($valid);
         $this->assertArrayHasKey('user_id', $errors);
 

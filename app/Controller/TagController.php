@@ -37,7 +37,7 @@ class TagController extends BaseController
     public function save()
     {
         $values = $this->request->getValues();
-        list($valid, $errors) = $this->tagValidator->validateCreation($values);
+        [$valid, $errors] = $this->tagValidator->validateCreation($values);
 
         if ($valid) {
             if ($this->tagModel->create(0, $values['name'], $values['color_id']) > 0) {
@@ -74,7 +74,7 @@ class TagController extends BaseController
         $tag_id = $this->request->getIntegerParam('tag_id');
         $tag = $this->tagModel->getById($tag_id);
         $values = $this->request->getValues();
-        list($valid, $errors) = $this->tagValidator->validateModification($values);
+        [$valid, $errors] = $this->tagValidator->validateModification($values);
 
         if ($tag['project_id'] != 0) {
             throw new AccessForbiddenException();

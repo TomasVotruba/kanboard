@@ -15,7 +15,7 @@ class AuthValidatorTest extends Base
         $_SESSION['captcha'] = 'test';
 
         $authValidator = new AuthValidator($this->container);
-        list($valid, ) = $authValidator->validateForm([
+        [$valid] = $authValidator->validateForm([
             'username' => 'admin',
             'password' => 'admin',
             'captcha' => 'test',
@@ -33,7 +33,7 @@ class AuthValidatorTest extends Base
         $_SESSION['captcha'] = 'test';
 
         $authValidator = new AuthValidator($this->container);
-        list($valid, ) = $authValidator->validateForm([
+        [$valid] = $authValidator->validateForm([
             'username' => 'admin',
             'password' => 'admin',
             'captcha' => 'wrong',

@@ -109,7 +109,7 @@ class Template
         $template = $this->overrides[$template] ?? $template;
 
         if (str_contains($template, ':')) {
-            list($plugin, $template) = explode(':', $template);
+            [$plugin, $template] = explode(':', $template);
         }
 
         if ($plugin !== 'kanboard' && $plugin !== '') {

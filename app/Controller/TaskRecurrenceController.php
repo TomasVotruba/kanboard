@@ -64,7 +64,7 @@ class TaskRecurrenceController extends BaseController
         ]));
         $values['id'] = $task['id'];
 
-        list($valid, $errors) = $this->taskValidator->validateEditRecurrence($values);
+        [$valid, $errors] = $this->taskValidator->validateEditRecurrence($values);
 
         if ($valid) {
             if ($this->taskModificationModel->update($values)) {

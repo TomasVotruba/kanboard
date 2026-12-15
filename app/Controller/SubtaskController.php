@@ -72,7 +72,7 @@ class SubtaskController extends BaseController
                 $subtaskValues = $values;
                 $subtaskValues['title'] = $subtask;
 
-                list($valid, $errors) = $this->subtaskValidator->validateCreation($subtaskValues);
+                [$valid, $errors] = $this->subtaskValidator->validateCreation($subtaskValues);
 
                 if (! $valid) {
                     $this->create($values, $errors);
@@ -144,7 +144,7 @@ class SubtaskController extends BaseController
         $values['id'] = $subtask['id'];
         $values['task_id'] = $task['id'];
 
-        list($valid, $errors) = $this->subtaskValidator->validateModification($values);
+        [$valid, $errors] = $this->subtaskValidator->validateModification($values);
 
         if ($valid) {
             if ($this->subtaskModel->update($values)) {

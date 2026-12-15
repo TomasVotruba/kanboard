@@ -28,7 +28,7 @@ class PredefinedTaskDescriptionController extends BaseController
         $project = $this->getProject();
         $values = $this->request->getValues();
 
-        list($valid, $errors) = $this->predefinedTaskDescriptionValidator->validate($values);
+        [$valid, $errors] = $this->predefinedTaskDescriptionValidator->validate($values);
 
         if ($valid) {
             if ($this->predefinedTaskDescriptionModel->create($project['id'], $values['title'], $values['description']) !== false) {
@@ -62,7 +62,7 @@ class PredefinedTaskDescriptionController extends BaseController
         $template = $this->getTemplate($project);
         $values = $this->request->getValues();
 
-        list($valid, $errors) = $this->predefinedTaskDescriptionValidator->validate($values);
+        [$valid, $errors] = $this->predefinedTaskDescriptionValidator->validate($values);
 
         if ($valid) {
             if ($this->predefinedTaskDescriptionModel->update($project['id'], $template['id'], $values['title'], $values['description']) !== false) {

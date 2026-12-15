@@ -39,7 +39,7 @@ class UserCredentialController extends BaseController
         $user = $this->getUser();
         $values = $this->request->getValues();
 
-        list($valid, $errors) = $this->userValidator->validatePasswordModification($values);
+        [$valid, $errors] = $this->userValidator->validatePasswordModification($values);
 
         if (! $this->userSession->isAdmin()) {
             $values = [
@@ -96,7 +96,7 @@ class UserCredentialController extends BaseController
     {
         $user = $this->getUser();
         $values = $this->request->getValues() + ['disable_login_form' => 0, 'is_ldap_user' => 0];
-        list($valid, $errors) = $this->userValidator->validateModification($values);
+        [$valid, $errors] = $this->userValidator->validateModification($values);
 
         if ($valid) {
             if ($this->userModel->update($values)) {

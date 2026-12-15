@@ -261,7 +261,7 @@ class Client extends Base
         $peerName = null;
 
         if ($ipAddress !== null) {
-            list($requestUrl, $headers, $peerName) = $this->getPinnedSocketRequest($requestUrl, $headers, $ipAddress);
+            [$requestUrl, $headers, $peerName] = $this->getPinnedSocketRequest($requestUrl, $headers, $ipAddress);
         }
 
         $context = $this->getContext($method, $content, $headers, $raiseForErrors, $followRedirects);
@@ -710,7 +710,7 @@ class Client extends Base
     private function isPackedAddressInNetworks($packedAddress, array $networks): bool
     {
         foreach ($networks as $network) {
-            list($subnet, $prefixLength) = explode('/', $network);
+            [$subnet, $prefixLength] = explode('/', $network);
             $packedSubnet = inet_pton($subnet);
             $bytes = intdiv((int) $prefixLength, 8);
             $bits = (int) $prefixLength % 8;

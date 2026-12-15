@@ -49,7 +49,7 @@ class ConfigController extends BaseController
                 break;
         }
 
-        list($valid, $errors) = $this->configValidator->validate($values);
+        [$valid, $errors] = $this->configValidator->validate($values);
 
         if (!$valid) {
             switch ($redirect) {

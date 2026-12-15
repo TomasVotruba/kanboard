@@ -61,7 +61,7 @@ class ColumnController extends BaseController
         $values = $this->request->getValues() + ['hide_in_dashboard' => 0];
         $values['project_id'] = $project['id'];
 
-        list($valid, $errors) = $this->columnValidator->validateCreation($values);
+        [$valid, $errors] = $this->columnValidator->validateCreation($values);
 
         if ($valid) {
             $result = $this->columnModel->create(
@@ -116,7 +116,7 @@ class ColumnController extends BaseController
         $values['project_id'] = $project['id'];
         $values['id'] = $column['id'];
 
-        list($valid, $errors) = $this->columnValidator->validateModification($values);
+        [$valid, $errors] = $this->columnValidator->validateModification($values);
 
         if ($valid) {
             $result = $this->columnModel->update(

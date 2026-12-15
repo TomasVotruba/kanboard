@@ -43,7 +43,7 @@ class ResetPasswordCommand extends BaseCommand
 
     private function validatePassword(OutputInterface $output, $password, $confirmation)
     {
-        list($valid, $errors) = $this->passwordResetValidator->validateModification([
+        [$valid, $errors] = $this->passwordResetValidator->validateModification([
             'password' => $password,
             'confirmation' => $confirmation,
         ]);

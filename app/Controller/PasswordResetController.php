@@ -36,7 +36,7 @@ class PasswordResetController extends BaseController
         $this->checkActivation();
 
         $values = $this->request->getValues();
-        list($valid, $errors) = $this->passwordResetValidator->validateCreation($values);
+        [$valid, $errors] = $this->passwordResetValidator->validateCreation($values);
 
         if ($valid) {
             $this->sendEmail($values['username']);
@@ -79,7 +79,7 @@ class PasswordResetController extends BaseController
 
         $token = $this->request->getStringParam('token');
         $values = $this->request->getValues();
-        list($valid, $errors) = $this->passwordResetValidator->validateModification($values);
+        [$valid, $errors] = $this->passwordResetValidator->validateModification($values);
 
         if ($valid) {
             $user_id = $this->passwordResetModel->getUserIdByToken($token);

@@ -64,7 +64,7 @@ class ProjectCreationController extends BaseController
             $this->checkTeamProjectCreationAllowed();
         }
 
-        list($valid, $errors) = $this->projectValidator->validateCreation($values);
+        [$valid, $errors] = $this->projectValidator->validateCreation($values);
 
         if ($valid) {
             $project_id = $this->createOrDuplicate($values);

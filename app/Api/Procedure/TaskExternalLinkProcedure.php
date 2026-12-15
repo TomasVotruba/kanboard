@@ -67,7 +67,7 @@ class TaskExternalLinkProcedure extends BaseProcedure
                 'dependency' => $dependency,
             ];
 
-            list($valid, $errors) = $this->externalLinkValidator->validateCreation($values);
+            [$valid, $errors] = $this->externalLinkValidator->validateCreation($values);
 
             if (! $valid) {
                 $this->logger->error(__METHOD__.': '.var_export($errors));
@@ -99,7 +99,7 @@ class TaskExternalLinkProcedure extends BaseProcedure
         ]);
 
         $values = array_merge($link, $values);
-        list($valid, $errors) = $this->externalLinkValidator->validateModification($values);
+        [$valid, $errors] = $this->externalLinkValidator->validateModification($values);
 
         if (! $valid) {
             $this->logger->error(__METHOD__.': '.var_export($errors));

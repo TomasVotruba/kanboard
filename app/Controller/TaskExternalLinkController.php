@@ -74,7 +74,7 @@ class TaskExternalLinkController extends BaseController
         $values = $this->request->getValues();
         $values['task_id'] = $task['id'];
 
-        list($valid, $errors) = $this->externalLinkValidator->validateCreation($values);
+        [$valid, $errors] = $this->externalLinkValidator->validateCreation($values);
 
         if ($valid) {
             if ($this->taskExternalLinkModel->create($values) !== false) {
@@ -132,7 +132,7 @@ class TaskExternalLinkController extends BaseController
         $values['id'] = $link['id'];
         $values['task_id'] = $link['task_id'];
 
-        list($valid, $errors) = $this->externalLinkValidator->validateModification($values);
+        [$valid, $errors] = $this->externalLinkValidator->validateModification($values);
 
         if ($valid && $this->taskExternalLinkModel->update($values)) {
             $this->flash->success(t('Link updated successfully.'));

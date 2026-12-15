@@ -64,7 +64,7 @@ class CustomFilterController extends BaseController
             $values['is_shared'] = 0;
         }
 
-        list($valid, $errors) = $this->customFilterValidator->validateCreation($values);
+        [$valid, $errors] = $this->customFilterValidator->validateCreation($values);
 
         if ($valid) {
             if ($this->customFilterModel->create($values) !== false) {
@@ -170,7 +170,7 @@ class CustomFilterController extends BaseController
             $values += ['append' => 0];
         }
 
-        list($valid, $errors) = $this->customFilterValidator->validateModification($values);
+        [$valid, $errors] = $this->customFilterValidator->validateModification($values);
 
         if ($valid) {
             if ($this->customFilterModel->update($values)) {

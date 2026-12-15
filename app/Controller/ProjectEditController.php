@@ -39,7 +39,7 @@ class ProjectEditController extends BaseController
         $values = $this->request->getValues();
 
         $values = $this->prepareValues($project, $values);
-        list($valid, $errors) = $this->projectValidator->validateModification($values);
+        [$valid, $errors] = $this->projectValidator->validateModification($values);
 
         if ($valid) {
             if ($this->projectModel->update($values)) {

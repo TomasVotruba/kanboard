@@ -151,7 +151,7 @@ class TaskValidatorTest extends Base
         $this->assertTrue($taskValidator->validateAssignee(['project_id' => 1, 'owner_id' => 2])[0]);
 
         foreach ([3, 4, 5, 999] as $userId) {
-            list($valid, $errors) = $taskValidator->validateAssignee(['project_id' => 1, 'owner_id' => $userId]);
+            [$valid, $errors] = $taskValidator->validateAssignee(['project_id' => 1, 'owner_id' => $userId]);
             $this->assertFalse($valid);
             $this->assertArrayHasKey('owner_id', $errors);
         }

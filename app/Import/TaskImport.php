@@ -182,7 +182,7 @@ class TaskImport extends Base
                 'dependency' => key($dependencies),
             ];
 
-            list($valid, $errors) = $this->externalLinkValidator->validateCreation($values);
+            [$valid, $errors] = $this->externalLinkValidator->validateCreation($values);
 
             if ($valid) {
                 $this->taskExternalLinkModel->create($values);

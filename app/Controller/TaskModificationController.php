@@ -164,10 +164,10 @@ class TaskModificationController extends BaseController
         $values['id'] = $task['id'];
         $values['project_id'] = $task['project_id'];
 
-        list($valid, $errors) = $this->taskValidator->validateModification($values);
+        [$valid, $errors] = $this->taskValidator->validateModification($values);
 
         if ($valid && isset($values['owner_id']) && $values['owner_id'] != $task['owner_id']) {
-            list($valid, $errors) = $this->taskValidator->validateAssignee($values);
+            [$valid, $errors] = $this->taskValidator->validateAssignee($values);
         }
 
         if ($valid && $this->updateTask($task, $values, $errors)) {

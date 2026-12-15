@@ -50,7 +50,7 @@ class ProjectRoleController extends BaseController
         $project = $this->getProject();
         $values = $this->request->getValues();
 
-        list($valid, $errors) = $this->projectRoleValidator->validateCreation($values);
+        [$valid, $errors] = $this->projectRoleValidator->validateCreation($values);
 
         if ($valid) {
             $role_id = $this->projectRoleModel->create($project['id'], $values['role']);
@@ -99,7 +99,7 @@ class ProjectRoleController extends BaseController
 
         $values = $this->request->getValues();
 
-        list($valid, $errors) = $this->projectRoleValidator->validateModification($values);
+        [$valid, $errors] = $this->projectRoleValidator->validateModification($values);
 
         if ($valid) {
             if ($this->projectRoleModel->update($role['role_id'], $project['id'], $values['role'])) {

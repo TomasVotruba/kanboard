@@ -85,7 +85,7 @@ class CommentProcedure extends BaseProcedure
             'visibility' => $visibility,
         ];
 
-        list($valid, ) = $this->commentValidator->validateCreation($values);
+        [$valid] = $this->commentValidator->validateCreation($values);
 
         return $valid ? $this->commentModel->create($values) : false;
     }
@@ -107,7 +107,7 @@ class CommentProcedure extends BaseProcedure
             'comment' => $content,
         ];
 
-        list($valid, ) = $this->commentValidator->validateModification($values);
+        [$valid] = $this->commentValidator->validateModification($values);
         return $valid && $this->commentModel->update($values);
     }
 }

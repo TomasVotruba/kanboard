@@ -27,7 +27,7 @@ abstract class BaseValidator extends Base
         $errors = [];
 
         foreach ($validators as $method) {
-            list($result, $errors) = $this->$method($values);
+            [$result, $errors] = $this->$method($values);
 
             if (! $result) {
                 break;

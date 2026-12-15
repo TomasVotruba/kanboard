@@ -164,7 +164,7 @@ class LetterAvatarProvider extends Base implements AvatarProviderInterface
      */
     protected function getCharCode($c)
     {
-        list(, $ord) = unpack('N', mb_convert_encoding($c, 'UCS-4BE', 'UTF-8'));
+        [, $ord] = unpack('N', mb_convert_encoding($c, 'UCS-4BE', 'UTF-8'));
         return $ord;
     }
 }

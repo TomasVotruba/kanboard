@@ -29,7 +29,7 @@ class CommentMailController extends BaseController
         $values['task_id'] = $task['id'];
         $values['user_id'] = $this->userSession->getId();
 
-        list($valid, $errors) = $this->commentValidator->validateEmailCreation($values);
+        [$valid, $errors] = $this->commentValidator->validateEmailCreation($values);
 
         if ($valid) {
             $this->sendByEmail($values, $task);

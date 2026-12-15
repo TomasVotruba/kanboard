@@ -35,7 +35,7 @@ class GroupModificationController extends BaseController
     public function save()
     {
         $values = $this->request->getValues();
-        list($valid, $errors) = $this->groupValidator->validateModification($values);
+        [$valid, $errors] = $this->groupValidator->validateModification($values);
 
         if ($valid) {
             if ($this->groupModel->update($values) !== false) {

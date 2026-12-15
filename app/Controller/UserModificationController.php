@@ -65,7 +65,7 @@ class UserModificationController extends BaseController
             ];
         }
 
-        list($valid, $errors) = $this->userValidator->validateModification($values);
+        [$valid, $errors] = $this->userValidator->validateModification($values);
 
         if ($valid) {
             if ($this->userModel->update($values) && $this->userMetadataModel->save($user['id'], [

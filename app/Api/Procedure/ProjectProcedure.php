@@ -107,7 +107,7 @@ class ProjectProcedure extends BaseProcedure
             'email' => $email,
         ]);
 
-        list($valid, ) = $this->projectValidator->validateCreation($values);
+        [$valid] = $this->projectValidator->validateCreation($values);
         return $valid ? $this->projectModel->create($values, $owner_id, $this->userSession->isLogged()) : false;
     }
 
@@ -129,7 +129,7 @@ class ProjectProcedure extends BaseProcedure
             'email' => $email,
         ]);
 
-        list($valid, ) = $this->projectValidator->validateModification($values);
+        [$valid] = $this->projectValidator->validateModification($values);
         return $valid && $this->projectModel->update($values);
     }
 

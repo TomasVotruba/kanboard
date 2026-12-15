@@ -42,7 +42,7 @@ class TaskListController extends BaseController
             $formatter = $this->taskListFormatter;
         }
 
-        list($order, $direction) = $this->userSession->getListOrder($project['id']);
+        [$order, $direction] = $this->userSession->getListOrder($project['id']);
         $direction = $this->request->getStringParam('direction', $direction);
         $order = $this->request->getStringParam('order', $order);
         $this->userSession->setListOrder($project['id'], $order, $direction);

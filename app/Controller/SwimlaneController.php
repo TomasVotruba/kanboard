@@ -58,7 +58,7 @@ class SwimlaneController extends BaseController
         $values = $this->request->getValues();
         $values['project_id'] = $project['id'];
 
-        list($valid, $errors) = $this->swimlaneValidator->validateCreation($values);
+        [$valid, $errors] = $this->swimlaneValidator->validateCreation($values);
 
         if ($valid) {
             if ($this->swimlaneModel->create($project['id'], $values['name'], $values['description'], $values['task_limit']) !== false) {
@@ -104,7 +104,7 @@ class SwimlaneController extends BaseController
         $values['project_id'] = $project['id'];
         $values['id'] = $swimlane['id'];
 
-        list($valid, $errors) = $this->swimlaneValidator->validateModification($values);
+        [$valid, $errors] = $this->swimlaneValidator->validateModification($values);
 
         if ($valid) {
             if ($this->swimlaneModel->update($values['id'], $values)) {

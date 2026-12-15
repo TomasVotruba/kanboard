@@ -31,7 +31,7 @@ class GroupCreationController extends BaseController
     public function save()
     {
         $values = $this->request->getValues();
-        list($valid, $errors) = $this->groupValidator->validateCreation($values);
+        [$valid, $errors] = $this->groupValidator->validateCreation($values);
 
         if ($valid) {
             if ($this->groupModel->create($values['name']) !== false) {

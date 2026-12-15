@@ -29,7 +29,7 @@ class ProjectUserOverviewController extends BaseController
 
     private function role($role, string $action, $title, string $title_user): void
     {
-        list($user_id, $project_ids, $users) = $this->common();
+        [$user_id, $project_ids, $users] = $this->common();
 
         $query = $this->projectPermissionModel->getQueryByRole($project_ids, $role)->callback([$this->projectModel, 'applyColumnStats']);
 
@@ -55,7 +55,7 @@ class ProjectUserOverviewController extends BaseController
 
     private function tasks($is_active, string $action, $title, string $title_user): void
     {
-        list($user_id, $project_ids, $users) = $this->common();
+        [$user_id, $project_ids, $users] = $this->common();
 
         $query = $this->taskFinderModel->getProjectUserOverviewQuery($project_ids, $is_active);
 

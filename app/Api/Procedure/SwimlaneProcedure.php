@@ -71,7 +71,7 @@ class SwimlaneProcedure extends BaseProcedure
             $values['description'] = $description;
         }
 
-        list($valid, $errors) = $this->swimlaneValidator->validateModification($values);
+        [$valid, $errors] = $this->swimlaneValidator->validateModification($values);
 
         if (! $valid) {
             $this->logger->debug(__METHOD__.': Validation error: '.var_export($errors, true));
