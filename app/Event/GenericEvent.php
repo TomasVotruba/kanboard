@@ -16,11 +16,7 @@ class GenericEvent extends BaseEvent implements ArrayAccess
 
     public function getTaskId()
     {
-        if (isset($this->container['task']['id'])) {
-            return $this->container['task']['id'];
-        }
-
-        return $this->container['task_id'] ?? null;
+        return $this->container['task']['id'] ?? $this->container['task_id'] ?? null;
     }
 
     public function getProjectId()
