@@ -32,6 +32,17 @@ jobs:
         with:
           args: check --diff --verbose --show-progress none
 
+  phpstan:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install dependencies
+        run: composer install --prefer-dist --no-progress
+      - name: PHPStan
+        run: ./vendor/bin/phpstan analyse --no-progress
+
   commit-linter:
     if: github.event_name == 'pull_request'
     name: Commit Linter

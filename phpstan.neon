@@ -1,0 +1,22 @@
+parameters:
+    level: 1
+
+    paths:
+        - app
+
+    excludePaths:
+        # variables are passed to templates dynamically
+        - app/Template
+
+    bootstrapFiles:
+        - app/constants.php
+
+    treatPhpDocTypesAsCertain: false
+
+    ignoreErrors:
+        # plugins can extend these classes
+        - identifier: new.static
+        # called dynamically, together with filters that use both arguments
+        -
+            identifier: arguments.count
+            path: app/Model/UserNotificationFilterModel.php

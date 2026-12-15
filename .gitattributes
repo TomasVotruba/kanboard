@@ -6,6 +6,7 @@ app/constants.php export-subst
 .gitignore export-ignore
 .dockerignore export-ignore
 .php-cs-fixer.php export-ignore
+phpstan.neon export-ignore
 
 custom-hooks export-ignore
 docker export-ignore
