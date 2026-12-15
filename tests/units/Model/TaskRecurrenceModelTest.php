@@ -3,7 +3,6 @@
 namespace KanboardTests\units\Model;
 
 use KanboardTests\units\Base;
-use Kanboard\Core\DateParser;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFinderModel;
@@ -105,7 +104,6 @@ class TaskRecurrenceModelTest extends Base
         $taskCreationModel = new TaskCreationModel($this->container);
         $taskFinderModel = new TaskFinderModel($this->container);
         $projectModel = new ProjectModel($this->container);
-        $dateParser = new DateParser($this->container);
         $taskTagModel = new TaskTagModel($this->container);
 
         $this->assertEquals(1, $projectModel->create(['name' => 'test1']));

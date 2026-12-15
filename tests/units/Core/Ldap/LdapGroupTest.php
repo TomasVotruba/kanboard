@@ -114,8 +114,6 @@ class LdapGroupTest extends Base
 
     public function testGetGroupsWithNoResult()
     {
-        $entries = new Entries([]);
-
         $this->client
             ->method('getConnection')
             ->willReturn('my_ldap_resource');
