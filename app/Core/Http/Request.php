@@ -381,11 +381,7 @@ class Request extends Base
         }
 
         // Reject if it contains a scheme or host (partial or full URL)
-        if (isset($parsedUrl['scheme']) || isset($parsedUrl['host'])) {
-            return false;
-        }
-
-        return true;
+        return ! isset($parsedUrl['scheme']) && ! isset($parsedUrl['host']);
     }
 
     /**

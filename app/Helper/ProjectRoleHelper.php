@@ -189,11 +189,7 @@ class ProjectRoleHelper extends Base
             return true;
         }
 
-        if ($this->userSession->isAdmin() || $this->getProjectUserRole($task['project_id']) === Role::PROJECT_MANAGER) {
-            return true;
-        }
-
-        return false;
+        return $this->userSession->isAdmin() || $this->getProjectUserRole($task['project_id']) === Role::PROJECT_MANAGER;
     }
 
     /**
@@ -206,11 +202,7 @@ class ProjectRoleHelper extends Base
     {
         $role = $this->getProjectUserRole($task['project_id']);
 
-        if ($this->role->isCustomProjectRole($role) && $this->hasRestriction($task['project_id'], $role, ProjectRoleRestrictionModel::RULE_TASK_CHANGE_ASSIGNEE)) {
-            return false;
-        }
-
-        return true;
+        return !($this->role->isCustomProjectRole($role) && $this->hasRestriction($task['project_id'], $role, ProjectRoleRestrictionModel::RULE_TASK_CHANGE_ASSIGNEE));
     }
 
     /**

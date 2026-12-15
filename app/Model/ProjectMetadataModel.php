@@ -45,10 +45,6 @@ class ProjectMetadataModel extends MetadataModel
     {
         $metadata = $this->getAll($src_project_id);
 
-        if (! $this->save($dst_project_id, $metadata)) {
-            return false;
-        }
-
-        return true;
+        return (bool) $this->save($dst_project_id, $metadata);
     }
 }
