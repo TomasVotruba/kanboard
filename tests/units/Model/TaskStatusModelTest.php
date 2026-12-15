@@ -10,6 +10,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\TaskStatusModel;
 use Kanboard\Model\ProjectModel;
+use Kanboard\Event\TaskEvent;
 
 class TaskStatusModelTest extends Base
 {
@@ -106,14 +107,14 @@ class TaskStatusModelTest extends Base
 
     public function onTaskOpen($event)
     {
-        $this->assertInstanceOf('Kanboard\Event\TaskEvent', $event);
+        $this->assertInstanceOf(TaskEvent::class, $event);
         $this->assertArrayHasKey('task_id', $event);
         $this->assertNotEmpty($event['task_id']);
     }
 
     public function onTaskClose($event)
     {
-        $this->assertInstanceOf('Kanboard\Event\TaskEvent', $event);
+        $this->assertInstanceOf(TaskEvent::class, $event);
         $this->assertArrayHasKey('task_id', $event);
         $this->assertNotEmpty($event['task_id']);
     }
