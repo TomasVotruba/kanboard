@@ -10,7 +10,7 @@ use Kanboard\Core\ICalendar\Todo;
 use LogicException;
 use PHPUnit\Framework\TestCase;
 
-class CalendarTest extends TestCase
+final class CalendarTest extends TestCase
 {
     private DateTimeImmutable $stamp;
     private DateTimeZone $timezone;

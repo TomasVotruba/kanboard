@@ -8,7 +8,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFinderModel;
 
-class TaskStartsWithIdFilterTest extends Base
+final class TaskStartsWithIdFilterTest extends Base
 {
     public function testManyResults()
     {

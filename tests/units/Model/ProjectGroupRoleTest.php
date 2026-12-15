@@ -10,7 +10,7 @@ use Kanboard\Model\GroupMemberModel;
 use Kanboard\Model\ProjectGroupRoleModel;
 use Kanboard\Core\Security\Role;
 
-class ProjectGroupRoleTest extends Base
+final class ProjectGroupRoleTest extends Base
 {
     public function testGetUserRole()
     {

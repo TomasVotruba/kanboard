@@ -10,7 +10,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\TaskModel;
 
-class TaskCategoryFilterTest extends Base
+final class TaskCategoryFilterTest extends Base
 {
     public function testFilterByCategoryName()
     {

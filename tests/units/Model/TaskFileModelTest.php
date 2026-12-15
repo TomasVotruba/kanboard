@@ -8,7 +8,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\ProjectModel;
 
 #[\PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations]
-class TaskFileModelTest extends Base
+final class TaskFileModelTest extends Base
 {
     protected function setUp(): void
     {

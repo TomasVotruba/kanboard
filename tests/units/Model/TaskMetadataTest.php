@@ -7,7 +7,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskMetadataModel;
 
-class TaskMetadataTest extends Base
+final class TaskMetadataTest extends Base
 {
     public function testOperations()
     {

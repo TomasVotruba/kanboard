@@ -5,7 +5,7 @@ namespace KanboardTests\units\Model;
 use KanboardTests\units\Base;
 use Kanboard\Model\LanguageModel;
 
-class LanguageTest extends Base
+final class LanguageTest extends Base
 {
     public function testGetCodes()
     {

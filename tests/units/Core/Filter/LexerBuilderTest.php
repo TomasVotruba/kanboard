@@ -11,7 +11,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\UserModel;
 
-class LexerBuilderTest extends Base
+final class LexerBuilderTest extends Base
 {
     public function testBuilderThatReturnResult()
     {

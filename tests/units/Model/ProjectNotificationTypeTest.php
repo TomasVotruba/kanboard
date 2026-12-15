@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Model\ProjectNotificationTypeModel;
 
-class ProjectNotificationTypeTest extends Base
+final class ProjectNotificationTypeTest extends Base
 {
     public function testGetTypes()
     {

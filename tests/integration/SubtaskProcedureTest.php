@@ -2,7 +2,7 @@
 
 namespace KanboardTests\integration;
 
-class SubtaskProcedureTest extends BaseProcedureTest
+final class SubtaskProcedureTest extends BaseProcedureTest
 {
     protected $projectName = 'My project to test subtasks';
 

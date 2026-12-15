@@ -17,7 +17,7 @@ use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\TaskStatusModel;
 use Kanboard\Model\UserModel;
 
-class ProjectRoleHelperTest extends Base
+final class ProjectRoleHelperTest extends Base
 {
     public function testCanCreateTaskInColumnWithProjectViewer()
     {

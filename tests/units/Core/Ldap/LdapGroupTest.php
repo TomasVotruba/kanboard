@@ -7,7 +7,7 @@ use Kanboard\Core\Ldap\Group;
 use Kanboard\Core\Ldap\Entries;
 
 #[\PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations]
-class LdapGroupTest extends Base
+final class LdapGroupTest extends Base
 {
     private $query;
     private $client;

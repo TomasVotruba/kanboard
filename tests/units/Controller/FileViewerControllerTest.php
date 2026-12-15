@@ -14,7 +14,7 @@ use Kanboard\Model\TaskFileModel;
 use Kanboard\Model\UserModel;
 use KanboardTests\units\Base;
 
-class FileViewerControllerTest extends Base
+final class FileViewerControllerTest extends Base
 {
     public function testDownloadTaskFileWithTheProjectIdOfAnotherProject()
     {

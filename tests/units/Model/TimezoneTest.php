@@ -5,7 +5,7 @@ namespace KanboardTests\units\Model;
 use KanboardTests\units\Base;
 use Kanboard\Model\TimezoneModel;
 
-class TimezoneTest extends Base
+final class TimezoneTest extends Base
 {
     public function testGetTimezones()
     {

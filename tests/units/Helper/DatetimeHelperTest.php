@@ -5,7 +5,7 @@ namespace KanboardTests\units\Helper;
 use KanboardTests\units\Base;
 use Kanboard\Helper\DateHelper;
 
-class DatetimeHelperTest extends Base
+final class DatetimeHelperTest extends Base
 {
     public function testGetTime()
     {

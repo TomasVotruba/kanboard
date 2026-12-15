@@ -7,7 +7,7 @@ use Kanboard\Core\Security\Role;
 use Kanboard\Core\Security\AccessMap;
 use Kanboard\Core\Security\Authorization;
 
-class AuthorizationTest extends Base
+final class AuthorizationTest extends Base
 {
     public function testIsAllowed()
     {

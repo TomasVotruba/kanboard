@@ -9,7 +9,7 @@ use Kanboard\Model\ProjectUserRoleModel;
 use Kanboard\Model\UserModel;
 use Kanboard\Validator\TaskValidator;
 
-class TaskValidatorTest extends Base
+final class TaskValidatorTest extends Base
 {
     public function testValidationEmailCreation()
     {

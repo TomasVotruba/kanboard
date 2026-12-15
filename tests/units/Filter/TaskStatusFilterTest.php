@@ -9,7 +9,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\TaskModel;
 
-class TaskStatusFilterTest extends Base
+final class TaskStatusFilterTest extends Base
 {
     public function testWithOpenValue()
     {

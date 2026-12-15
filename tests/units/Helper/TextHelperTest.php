@@ -8,7 +8,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\UserModel;
 
-class TextHelperTest extends Base
+final class TextHelperTest extends Base
 {
     public function testImplode()
     {

@@ -9,7 +9,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskModel;
 use Kanboard\Pagination\TaskPagination;
 
-class TaskPaginationTest extends Base
+final class TaskPaginationTest extends Base
 {
     public function testDashboardPagination()
     {

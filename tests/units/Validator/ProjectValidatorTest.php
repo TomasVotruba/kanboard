@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Validator\ProjectValidator;
 use Kanboard\Model\ProjectModel;
 
-class ProjectValidatorTest extends Base
+final class ProjectValidatorTest extends Base
 {
     public function testValidateCreation()
     {

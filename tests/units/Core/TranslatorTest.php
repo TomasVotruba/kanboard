@@ -5,7 +5,7 @@ namespace KanboardTests\units\Core;
 use KanboardTests\units\Base;
 use Kanboard\Core\Translator;
 
-class TranslatorTest extends Base
+final class TranslatorTest extends Base
 {
     protected function setUp(): void
     {

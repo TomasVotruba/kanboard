@@ -9,7 +9,7 @@ use Kanboard\Model\GroupMemberModel;
 use Kanboard\Model\GroupModel;
 use Kanboard\User\LdapUserProvider;
 
-class UserProcedureTest extends Base
+final class UserProcedureTest extends Base
 {
     public function testCreateLdapUserSynchronizesGroups()
     {

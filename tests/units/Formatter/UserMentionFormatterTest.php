@@ -5,7 +5,7 @@ namespace KanboardTests\units\Formatter;
 use KanboardTests\units\Base;
 use Kanboard\Formatter\UserMentionFormatter;
 
-class UserMentionFormatterTest extends Base
+final class UserMentionFormatterTest extends Base
 {
     public function testFormat()
     {

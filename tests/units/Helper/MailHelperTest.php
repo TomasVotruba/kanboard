@@ -5,7 +5,7 @@ namespace KanboardTests\units\Helper;
 use KanboardTests\units\Base;
 use Kanboard\Helper\MailHelper;
 
-class MailHelperTest extends Base
+final class MailHelperTest extends Base
 {
     public function testFilterSubject()
     {

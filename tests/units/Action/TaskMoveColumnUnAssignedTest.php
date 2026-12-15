@@ -10,7 +10,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Action\TaskMoveColumnUnAssigned;
 
-class TaskMoveColumnUnAssignedTest extends Base
+final class TaskMoveColumnUnAssignedTest extends Base
 {
     public function testSuccess()
     {

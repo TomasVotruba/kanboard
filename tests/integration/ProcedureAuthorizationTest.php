@@ -2,7 +2,7 @@
 
 namespace KanboardTests\integration;
 
-class ProcedureAuthorizationTest extends BaseProcedureTest
+final class ProcedureAuthorizationTest extends BaseProcedureTest
 {
     public function testApiCredentialDoNotHaveAccessToUserCredentialProcedure()
     {

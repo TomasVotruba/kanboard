@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Model\UserModel;
 use Kanboard\Pagination\UserPagination;
 
-class UserPaginationTest extends Base
+final class UserPaginationTest extends Base
 {
     public function testListingPagination()
     {

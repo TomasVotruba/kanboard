@@ -12,7 +12,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\UserModel;
 use Kanboard\Pagination\DashboardPagination;
 
-class DashboardPaginationTest extends Base
+final class DashboardPaginationTest extends Base
 {
     public function testDashboardPagination()
     {

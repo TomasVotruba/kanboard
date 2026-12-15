@@ -5,7 +5,7 @@ namespace KanboardTests\units\Core\Security;
 use KanboardTests\units\Base;
 use Kanboard\Core\Security\Token;
 
-class TokenTest extends Base
+final class TokenTest extends Base
 {
     public function testGenerateToken()
     {

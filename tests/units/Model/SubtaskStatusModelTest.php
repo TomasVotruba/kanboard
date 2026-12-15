@@ -8,7 +8,7 @@ use Kanboard\Model\SubtaskModel;
 use Kanboard\Model\SubtaskStatusModel;
 use Kanboard\Model\TaskCreationModel;
 
-class SubtaskStatusModelTest extends Base
+final class SubtaskStatusModelTest extends Base
 {
     public function testToggleStatusWithoutSession()
     {

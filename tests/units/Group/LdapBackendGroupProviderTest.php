@@ -5,7 +5,7 @@ namespace KanboardTests\units\Group;
 use KanboardTests\units\Base;
 use Kanboard\Group\LdapBackendGroupProvider;
 
-class LdapBackendGroupProviderTest extends Base
+final class LdapBackendGroupProviderTest extends Base
 {
     public function testGetLdapGroupPatternWithEmptyFilter()
     {

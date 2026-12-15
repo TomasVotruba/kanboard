@@ -2,7 +2,7 @@
 
 namespace KanboardTests\integration;
 
-class GroupMemberProcedureTest extends BaseProcedureTest
+final class GroupMemberProcedureTest extends BaseProcedureTest
 {
     protected $username = 'user-group-member';
     protected $groupName1 = 'My group member A';

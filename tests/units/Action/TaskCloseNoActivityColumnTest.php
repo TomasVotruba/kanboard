@@ -10,7 +10,7 @@ use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskModel;
 
-class TaskCloseNoActivityColumnTest extends Base
+final class TaskCloseNoActivityColumnTest extends Base
 {
     public function testClose()
     {

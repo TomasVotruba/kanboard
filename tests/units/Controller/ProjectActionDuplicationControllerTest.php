@@ -9,7 +9,7 @@ use Kanboard\Core\Security\Role;
 use Kanboard\Model\TaskModel;
 use KanboardTests\units\Base;
 
-class ProjectActionDuplicationControllerTest extends Base
+final class ProjectActionDuplicationControllerTest extends Base
 {
     public function testSaveSkipsActionsWithDestinationProjectWhereUserCannotCreateTasks()
     {

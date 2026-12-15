@@ -2,7 +2,7 @@
 
 namespace KanboardTests\integration;
 
-class ProjectPermissionProcedureTest extends BaseProcedureTest
+final class ProjectPermissionProcedureTest extends BaseProcedureTest
 {
     protected $projectName = 'Project with permission';
     protected $username = 'user-project-permission';

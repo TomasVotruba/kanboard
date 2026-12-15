@@ -10,7 +10,7 @@ use Kanboard\Core\Http\Response;
 use Kanboard\Core\Security\Role;
 use KanboardTests\units\Base;
 
-class ICalendarControllerTest extends Base
+final class ICalendarControllerTest extends Base
 {
     private $calendar = '';
 

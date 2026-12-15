@@ -5,7 +5,7 @@ namespace KanboardTests\units\Auth;
 use KanboardTests\units\Base;
 use Kanboard\Auth\TotpAuth;
 
-class TotpAuthTest extends Base
+final class TotpAuthTest extends Base
 {
     public function testGetName()
     {

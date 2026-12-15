@@ -7,7 +7,7 @@ use Kanboard\Core\Http\Route;
 use Kanboard\Core\Http\Router;
 use Kanboard\Core\Http\Request;
 
-class RouterTest extends Base
+final class RouterTest extends Base
 {
     public function testSanitize()
     {

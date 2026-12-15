@@ -8,7 +8,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskLinkModel;
 
-class TaskLinkEventJobTest extends Base
+final class TaskLinkEventJobTest extends Base
 {
     public function testJobParams()
     {

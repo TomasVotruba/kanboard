@@ -9,7 +9,7 @@ use Kanboard\Model\SubtaskTaskConversionModel;
 use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFinderModel;
 
-class SubtaskTaskConversionModelTest extends Base
+final class SubtaskTaskConversionModelTest extends Base
 {
     public function testConvertToTask()
     {

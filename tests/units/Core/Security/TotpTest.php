@@ -5,7 +5,7 @@ namespace KanboardTests\units\Core\Security;
 use KanboardTests\units\Base;
 use Kanboard\Core\Security\Totp;
 
-class TotpTest extends Base
+final class TotpTest extends Base
 {
     const RFC_SECRET = 'GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ';
 

@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Core\Http\Route;
 use Kanboard\Core\Http\Router;
 
-class RouteTest extends Base
+final class RouteTest extends Base
 {
     public function testFindParams()
     {

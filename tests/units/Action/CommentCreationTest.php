@@ -12,7 +12,7 @@ use Kanboard\Model\UserModel;
 use Kanboard\Action\CommentCreation;
 use Kanboard\Core\Security\Role;
 
-class CommentCreationTest extends Base
+final class CommentCreationTest extends Base
 {
     public function testSuccess()
     {

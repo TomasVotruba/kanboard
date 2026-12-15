@@ -10,7 +10,7 @@ use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Action\TaskAssignCategoryLabel;
 
-class TaskAssignCategoryLabelTest extends Base
+final class TaskAssignCategoryLabelTest extends Base
 {
     public function testChangeCategory()
     {

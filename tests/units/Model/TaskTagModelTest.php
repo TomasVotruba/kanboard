@@ -8,7 +8,7 @@ use Kanboard\Model\TagModel;
 use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskTagModel;
 
-class TaskTagModelTest extends Base
+final class TaskTagModelTest extends Base
 {
     public function testAssociationAndDissociation()
     {

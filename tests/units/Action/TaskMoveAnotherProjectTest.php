@@ -11,7 +11,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Action\TaskMoveAnotherProject;
 
-class TaskMoveAnotherProjectTest extends Base
+final class TaskMoveAnotherProjectTest extends Base
 {
     public function testSuccess()
     {

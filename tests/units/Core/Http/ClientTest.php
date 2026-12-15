@@ -9,7 +9,7 @@ use Kanboard\Job\HttpAsyncJob;
 use Psr\Log\NullLogger;
 use ReflectionMethod;
 
-class ClientTest extends Base
+final class ClientTest extends Base
 {
     private function getClientWithResolver(array $ipAddresses, $hostname = null)
     {

@@ -5,7 +5,7 @@ namespace KanboardTests\units\Core\Cache;
 use KanboardTests\units\Base;
 use Kanboard\Core\Cache\MemoryCache;
 
-class MemoryCacheTest extends Base
+final class MemoryCacheTest extends Base
 {
     public function testKeyNotFound()
     {

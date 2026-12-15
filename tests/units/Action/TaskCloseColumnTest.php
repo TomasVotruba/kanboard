@@ -10,7 +10,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskModel;
 use Kanboard\Action\TaskCloseColumn;
 
-class TaskCloseColumnTest extends Base
+final class TaskCloseColumnTest extends Base
 {
     public function testClose()
     {

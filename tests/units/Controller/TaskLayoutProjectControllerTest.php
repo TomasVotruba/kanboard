@@ -20,7 +20,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
  * These forms are normally opened in a modal (AJAX). Opened as a page of their own (new tab, middle click),
  * they render the task layout, whose project header needs the project.
  */
-class TaskLayoutProjectControllerTest extends Base
+final class TaskLayoutProjectControllerTest extends Base
 {
     public static function controllers(): array
     {

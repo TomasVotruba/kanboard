@@ -12,7 +12,7 @@ use Kanboard\Model\UserModel;
 use Kanboard\Action\TaskEmail;
 
 #[\PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations]
-class TaskEmailTest extends Base
+final class TaskEmailTest extends Base
 {
     protected function setUp(): void
     {

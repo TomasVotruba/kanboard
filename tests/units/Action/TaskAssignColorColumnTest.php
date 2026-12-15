@@ -10,7 +10,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskModel;
 use Kanboard\Action\TaskAssignColorColumn;
 
-class TaskAssignColorColumnTest extends Base
+final class TaskAssignColorColumnTest extends Base
 {
     public function testChangeColumn()
     {

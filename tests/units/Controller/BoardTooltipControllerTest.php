@@ -15,7 +15,7 @@ use Kanboard\Model\TaskLinkModel;
 use Kanboard\Model\UserModel;
 use KanboardTests\units\Base;
 
-class BoardTooltipControllerTest extends Base
+final class BoardTooltipControllerTest extends Base
 {
     public function testTaskLinksDoNotExposeTasksOfInaccessibleProjects()
     {

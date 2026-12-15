@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Decorator\MetadataCacheDecorator;
 
 #[\PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations]
-class MetadataCacheDecoratorTest extends Base
+final class MetadataCacheDecoratorTest extends Base
 {
     protected $cachePrefix = 'cache_prefix';
     protected $entityId = 123;

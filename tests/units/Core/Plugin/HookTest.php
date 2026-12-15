@@ -5,7 +5,7 @@ namespace KanboardTests\units\Core\Plugin;
 use KanboardTests\units\Base;
 use Kanboard\Core\Plugin\Hook;
 
-class HookTest extends Base
+final class HookTest extends Base
 {
     public function testGetListeners()
     {

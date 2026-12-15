@@ -5,7 +5,7 @@ namespace KanboardTests\units\Core\Filter;
 use KanboardTests\units\Base;
 use Kanboard\Core\Filter\Lexer;
 
-class LexerTest extends Base
+final class LexerTest extends Base
 {
     public function testTokenizeWithNoDefaultToken()
     {

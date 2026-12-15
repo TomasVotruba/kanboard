@@ -7,7 +7,7 @@ use KanboardTests\units\Base;
 use Kanboard\Core\QrCode;
 use ReflectionMethod;
 
-class QrCodeTest extends Base
+final class QrCodeTest extends Base
 {
     /**
      * Valid format information strings for each level, indexed by mask (ISO/IEC 18004 Table C.1)

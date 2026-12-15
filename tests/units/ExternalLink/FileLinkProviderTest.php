@@ -5,7 +5,7 @@ namespace KanboardTests\units\ExternalLink;
 use KanboardTests\units\Base;
 use Kanboard\ExternalLink\FileLinkProvider;
 
-class FileLinkProviderTest extends Base
+final class FileLinkProviderTest extends Base
 {
     public function testGetName()
     {

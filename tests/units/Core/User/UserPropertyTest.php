@@ -7,7 +7,7 @@ use Kanboard\Core\Security\Role;
 use Kanboard\Core\User\UserProperty;
 use Kanboard\User\LdapUserProvider;
 
-class UserPropertyTest extends Base
+final class UserPropertyTest extends Base
 {
     public function testGetProperties()
     {

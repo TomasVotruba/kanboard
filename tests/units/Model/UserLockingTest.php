@@ -5,7 +5,7 @@ namespace KanboardTests\units\Model;
 use KanboardTests\units\Base;
 use Kanboard\Model\UserLockingModel;
 
-class UserLockingTest extends Base
+final class UserLockingTest extends Base
 {
     public function testFailedLogin()
     {

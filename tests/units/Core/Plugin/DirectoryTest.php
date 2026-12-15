@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Core\Plugin\Directory;
 
 #[\PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations]
-class DirectoryTest extends Base
+final class DirectoryTest extends Base
 {
     protected function setUp(): void
     {

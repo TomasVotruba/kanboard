@@ -31,7 +31,7 @@ class QueryFunctionsProxy
 }
 
 #[\PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations]
-class QueryTest extends Base
+final class QueryTest extends Base
 {
     public static $functions;
     private $client;

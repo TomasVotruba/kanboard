@@ -14,7 +14,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\ProjectUserRoleModel;
 use Kanboard\Core\Security\Role;
 
-class ActionManagerTest extends Base
+final class ActionManagerTest extends Base
 {
     public function testRegister()
     {

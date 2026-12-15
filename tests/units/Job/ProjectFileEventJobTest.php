@@ -7,7 +7,7 @@ use Kanboard\Job\ProjectFileEventJob;
 use Kanboard\Model\ProjectFileModel;
 use Kanboard\Model\ProjectModel;
 
-class ProjectFileEventJobTest extends Base
+final class ProjectFileEventJobTest extends Base
 {
     public function testJobParams()
     {

@@ -10,7 +10,7 @@ use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\TaskModel;
 use Kanboard\Model\TaskTagModel;
 
-class TaskListFormatterTest extends Base
+final class TaskListFormatterTest extends Base
 {
     public function testFormatWithTags()
     {

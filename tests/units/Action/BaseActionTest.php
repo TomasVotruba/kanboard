@@ -38,7 +38,7 @@ class DummyAction extends \Kanboard\Action\Base
     }
 }
 
-class BaseActionTest extends Base
+final class BaseActionTest extends Base
 {
     public function testGetName()
     {

@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Model\UserModel;
 use Kanboard\Model\UserMetadataModel;
 
-class UserMetadataTest extends Base
+final class UserMetadataTest extends Base
 {
     public function testOperations()
     {

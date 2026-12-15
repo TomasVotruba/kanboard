@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\ServiceProvider\ClassProvider;
 use Pimple\Container;
 
-class ModelProviderTest extends Base
+final class ModelProviderTest extends Base
 {
     public function testServiceInstance()
     {

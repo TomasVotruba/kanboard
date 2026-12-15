@@ -9,7 +9,7 @@ use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Action\TaskClose;
 
-class TaskCloseTest extends Base
+final class TaskCloseTest extends Base
 {
     public function testClose()
     {

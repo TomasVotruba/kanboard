@@ -7,7 +7,7 @@ use JsonRPC\Exception\AuthenticationFailureException;
 use JsonRPC\Server;
 use PHPUnit\Framework\TestCase;
 
-class BatchRequestTest extends TestCase
+final class BatchRequestTest extends TestCase
 {
     public function testForbiddenProcedureOnlyFailsItsOwnRequest()
     {

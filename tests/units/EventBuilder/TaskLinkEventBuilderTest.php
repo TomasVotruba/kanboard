@@ -8,7 +8,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskLinkModel;
 
-class TaskLinkEventBuilderTest extends Base
+final class TaskLinkEventBuilderTest extends Base
 {
     public function testWithMissingLink()
     {

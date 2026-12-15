@@ -5,7 +5,7 @@ namespace KanboardTests\units\Job;
 use KanboardTests\units\Base;
 use Kanboard\Job\HttpAsyncJob;
 
-class HttpAsyncJobTest extends Base
+final class HttpAsyncJobTest extends Base
 {
     protected function setUp(): void
     {

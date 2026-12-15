@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TagModel;
 
-class TagModelTest extends Base
+final class TagModelTest extends Base
 {
     public function testCreation()
     {

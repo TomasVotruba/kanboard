@@ -8,7 +8,7 @@ use Kanboard\Core\User\UserProfile;
 use Kanboard\User\LdapUserProvider;
 use Kanboard\User\DatabaseUserProvider;
 
-class UserProfileTest extends Base
+final class UserProfileTest extends Base
 {
     public function testInitializeLocalUser()
     {

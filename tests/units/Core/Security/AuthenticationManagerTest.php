@@ -11,7 +11,7 @@ use Kanboard\Auth\TotpAuth;
 use Kanboard\Auth\ReverseProxyAuth;
 
 #[\PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations]
-class AuthenticationManagerTest extends Base
+final class AuthenticationManagerTest extends Base
 {
     public function testRegister()
     {

@@ -13,7 +13,7 @@ use Kanboard\Model\TaskFinderModel;
 use Kanboard\Core\Security\Role;
 use Kanboard\Model\UserModel;
 
-class UserHelperTest extends Base
+final class UserHelperTest extends Base
 {
     public function testGetFullname()
     {

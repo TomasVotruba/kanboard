@@ -5,7 +5,7 @@ namespace KanboardTests\units\Model;
 use KanboardTests\units\Base;
 use Kanboard\Model\UserNotificationTypeModel;
 
-class UserNotificationTypeTest extends Base
+final class UserNotificationTypeTest extends Base
 {
     public function testGetTypes()
     {

@@ -5,7 +5,7 @@ namespace KanboardTests\units\Core\Plugin;
 use KanboardTests\units\Base;
 use Kanboard\Core\Plugin\Version;
 
-class VersionTest extends Base
+final class VersionTest extends Base
 {
     public function testIsCompatible()
     {

@@ -10,7 +10,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFinderModel;
 
-class TaskCommentFilterTest extends Base
+final class TaskCommentFilterTest extends Base
 {
     public function testMatch()
     {

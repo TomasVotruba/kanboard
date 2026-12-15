@@ -8,7 +8,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\SubtaskModel;
 use Kanboard\Model\TaskCreationModel;
 
-class SubtaskEventBuilderTest extends Base
+final class SubtaskEventBuilderTest extends Base
 {
     public function testWithMissingSubtask()
     {

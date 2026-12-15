@@ -8,7 +8,7 @@ use Kanboard\Core\Security\Role;
 use Kanboard\Model\UserModel;
 
 #[\PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations]
-class ReverseProxyAuthTest extends Base
+final class ReverseProxyAuthTest extends Base
 {
     protected function setUp(): void
     {

@@ -10,7 +10,7 @@ use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\TaskModel;
 use Kanboard\Model\TaskTagModel;
 
-class TaskTagFilterTest extends Base
+final class TaskTagFilterTest extends Base
 {
     public function testWithMultipleMatches()
     {

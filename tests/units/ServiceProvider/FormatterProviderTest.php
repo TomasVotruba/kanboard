@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\ServiceProvider\FormatterProvider;
 use Pimple\Container;
 
-class FormatterProviderTest extends Base
+final class FormatterProviderTest extends Base
 {
     public function testServiceInstance()
     {

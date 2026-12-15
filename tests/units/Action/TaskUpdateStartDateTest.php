@@ -10,7 +10,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskModel;
 use Kanboard\Action\TaskUpdateStartDate;
 
-class TaskUpdateStartDateTest extends Base
+final class TaskUpdateStartDateTest extends Base
 {
     public function testAction()
     {

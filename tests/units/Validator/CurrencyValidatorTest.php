@@ -5,7 +5,7 @@ namespace KanboardTests\units\Validator;
 use KanboardTests\units\Base;
 use Kanboard\Validator\CurrencyValidator;
 
-class CurrencyValidatorTest extends Base
+final class CurrencyValidatorTest extends Base
 {
     public function testValidation()
     {

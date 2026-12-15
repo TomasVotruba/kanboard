@@ -10,7 +10,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFinderModel;
 
-class TaskLinkFilterTest extends Base
+final class TaskLinkFilterTest extends Base
 {
     public function testMatchLabel()
     {

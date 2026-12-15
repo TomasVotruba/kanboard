@@ -5,7 +5,7 @@ namespace KanboardTests\units\Model;
 use KanboardTests\units\Base;
 use Kanboard\Model\CaptchaModel;
 
-class CaptchaModelTest extends Base
+final class CaptchaModelTest extends Base
 {
     public function testLockAfterFailedLogins()
     {

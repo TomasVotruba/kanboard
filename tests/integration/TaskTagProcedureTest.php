@@ -2,7 +2,7 @@
 
 namespace KanboardTests\integration;
 
-class TaskTagProcedureTest extends BaseProcedureTest
+final class TaskTagProcedureTest extends BaseProcedureTest
 {
     protected $projectName = 'My project with tasks and tags';
 

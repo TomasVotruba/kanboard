@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Core\Http\Request;
 use Kanboard\Core\Session\SessionManager;
 
-class SessionManagerTest extends Base
+final class SessionManagerTest extends Base
 {
     public function testCookiePathAtRoot()
     {

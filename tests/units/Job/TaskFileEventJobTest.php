@@ -8,7 +8,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFileModel;
 
-class TaskFileEventJobTest extends Base
+final class TaskFileEventJobTest extends Base
 {
     public function testJobParams()
     {

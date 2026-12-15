@@ -11,7 +11,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\CategoryModel;
 use Kanboard\Model\TaskTagModel;
 
-class TaskDuplicationModelTest extends Base
+final class TaskDuplicationModelTest extends Base
 {
     public function testThatDuplicateDefineCreator()
     {

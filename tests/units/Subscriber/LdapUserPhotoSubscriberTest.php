@@ -11,7 +11,7 @@ use Kanboard\User\DatabaseUserProvider;
 use Kanboard\User\LdapUserProvider;
 
 #[\PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations]
-class LdapUserPhotoSubscriberTest extends Base
+final class LdapUserPhotoSubscriberTest extends Base
 {
     protected function setUp(): void
     {

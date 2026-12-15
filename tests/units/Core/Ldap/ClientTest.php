@@ -75,7 +75,7 @@ class ClientFunctionsProxy
 }
 
 #[\PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations]
-class ClientTest extends Base
+final class ClientTest extends Base
 {
     public static $functions;
 

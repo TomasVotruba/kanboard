@@ -9,7 +9,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskModificationModel;
 use Kanboard\Model\TaskFinderModel;
 
-class TaskMovedDateFilterTest extends Base
+final class TaskMovedDateFilterTest extends Base
 {
     public function test()
     {

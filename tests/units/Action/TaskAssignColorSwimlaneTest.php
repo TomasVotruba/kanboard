@@ -10,7 +10,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskModel;
 use Kanboard\Action\TaskAssignColorSwimlane;
 
-class TaskAssignColorSwimlaneTest extends Base
+final class TaskAssignColorSwimlaneTest extends Base
 {
     public function testChangeSwimlane()
     {

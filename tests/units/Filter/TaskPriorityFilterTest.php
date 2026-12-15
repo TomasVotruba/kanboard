@@ -8,7 +8,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFinderModel;
 
-class TaskPriorityFilterTest extends Base
+final class TaskPriorityFilterTest extends Base
 {
     public function testWithDefinedPriority()
     {

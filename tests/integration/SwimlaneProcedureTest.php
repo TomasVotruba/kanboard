@@ -2,7 +2,7 @@
 
 namespace KanboardTests\integration;
 
-class SwimlaneProcedureTest extends BaseProcedureTest
+final class SwimlaneProcedureTest extends BaseProcedureTest
 {
     protected $projectName = 'My project to test swimlanes';
     private $swimlaneId = 0;

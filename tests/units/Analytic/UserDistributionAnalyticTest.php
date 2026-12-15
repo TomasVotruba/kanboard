@@ -10,7 +10,7 @@ use Kanboard\Model\UserModel;
 use Kanboard\Analytic\UserDistributionAnalytic;
 use Kanboard\Core\Security\Role;
 
-class UserDistributionAnalyticTest extends Base
+final class UserDistributionAnalyticTest extends Base
 {
     public function testBuild()
     {

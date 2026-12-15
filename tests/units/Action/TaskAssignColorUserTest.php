@@ -10,7 +10,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskModel;
 use Kanboard\Action\TaskAssignColorUser;
 
-class TaskAssignColorUserTest extends Base
+final class TaskAssignColorUserTest extends Base
 {
     public function testChangeColor()
     {

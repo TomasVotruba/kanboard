@@ -5,7 +5,7 @@ namespace KanboardTests\units\Model;
 use KanboardTests\units\Base;
 use Kanboard\Model\GroupModel;
 
-class GroupModelTest extends Base
+final class GroupModelTest extends Base
 {
     public function testCreation()
     {

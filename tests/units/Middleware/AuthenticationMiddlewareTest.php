@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Middleware\AuthenticationMiddleware;
 
 #[\PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations]
-class AuthenticationMiddlewareTest extends Base
+final class AuthenticationMiddlewareTest extends Base
 {
     private ?AuthenticationMiddleware $middleware = null;
     private $nextMiddleware;

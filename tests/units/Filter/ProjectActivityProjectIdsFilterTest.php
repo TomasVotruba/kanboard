@@ -10,7 +10,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\TaskModel;
 
-class ProjectActivityProjectIdsFilterTest extends Base
+final class ProjectActivityProjectIdsFilterTest extends Base
 {
     public function testFilterByProjectIds()
     {

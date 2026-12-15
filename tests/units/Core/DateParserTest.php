@@ -6,7 +6,7 @@ use DateTime;
 use KanboardTests\units\Base;
 use Kanboard\Core\DateParser;
 
-class DateParserTest extends Base
+final class DateParserTest extends Base
 {
     public function testGetTimeFormats()
     {

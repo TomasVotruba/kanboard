@@ -7,7 +7,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\UserModel;
 use Kanboard\Model\CustomFilterModel;
 
-class CustomFilterTest extends Base
+final class CustomFilterTest extends Base
 {
     public function testCreation()
     {

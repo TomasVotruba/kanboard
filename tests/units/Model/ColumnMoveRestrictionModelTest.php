@@ -7,7 +7,7 @@ use Kanboard\Model\ColumnMoveRestrictionModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Model\ProjectRoleModel;
 
-class ColumnMoveRestrictionModelTest extends Base
+final class ColumnMoveRestrictionModelTest extends Base
 {
     public function testCreation()
     {

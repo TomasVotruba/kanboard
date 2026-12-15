@@ -10,7 +10,7 @@ use Kanboard\Core\Security\Role;
 use Kanboard\Group\LdapGroupProvider;
 
 #[\PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations]
-class LdapUserTest extends Base
+final class LdapUserTest extends Base
 {
     private $query;
     private $client;

@@ -7,7 +7,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TransitionModel;
 use Kanboard\Model\ProjectModel;
 
-class TransitionTest extends Base
+final class TransitionTest extends Base
 {
     public function testSave()
     {

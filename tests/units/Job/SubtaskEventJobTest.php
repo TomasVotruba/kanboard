@@ -8,7 +8,7 @@ use Kanboard\Model\SubtaskModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskCreationModel;
 
-class SubtaskEventJobTest extends Base
+final class SubtaskEventJobTest extends Base
 {
     public function testJobParams()
     {

@@ -7,7 +7,7 @@ use Kanboard\Validator\TagValidator;
 use Kanboard\Validator\TaskValidator;
 use KanboardTests\units\Base;
 
-class ColorValidatorTest extends Base
+final class ColorValidatorTest extends Base
 {
     public function testTaskColorMustBeRegistered()
     {

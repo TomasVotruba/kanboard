@@ -11,7 +11,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskModel;
 use Kanboard\Action\TaskAssignColorCategory;
 
-class TaskAssignColorCategoryTest extends Base
+final class TaskAssignColorCategoryTest extends Base
 {
     public function testChangeColor()
     {

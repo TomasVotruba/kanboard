@@ -9,7 +9,7 @@ use Kanboard\Model\ProjectUserRoleModel;
 use Kanboard\Model\UserModel;
 use KanboardTests\units\Base;
 
-class TaskImportTest extends Base
+final class TaskImportTest extends Base
 {
     public function testImportOnlyAssignsProjectMembers()
     {

@@ -10,7 +10,7 @@ use Kanboard\Model\UserModel;
 use Kanboard\Validator\SubtaskValidator;
 use KanboardTests\units\Base;
 
-class SubtaskValidatorTest extends Base
+final class SubtaskValidatorTest extends Base
 {
     public function testValidateCreation()
     {

@@ -5,7 +5,7 @@ namespace KanboardTests\units\Validator;
 use KanboardTests\units\Base;
 use Kanboard\Validator\GroupValidator;
 
-class GroupValidatorTest extends Base
+final class GroupValidatorTest extends Base
 {
     public function testValidateCreation()
     {

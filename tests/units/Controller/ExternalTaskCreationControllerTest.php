@@ -12,7 +12,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\UserModel;
 use KanboardTests\units\Base;
 
-class ExternalTaskCreationControllerTest extends Base
+final class ExternalTaskCreationControllerTest extends Base
 {
     public function testStep3UsesAuthorizedProject()
     {

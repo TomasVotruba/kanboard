@@ -16,7 +16,7 @@ use Kanboard\Model\TaskProjectDuplicationModel;
 use Kanboard\Model\TaskTagModel;
 use Kanboard\Model\UserModel;
 
-class TaskProjectDuplicationModelTest extends Base
+final class TaskProjectDuplicationModelTest extends Base
 {
     public function testDuplicateAnotherProject()
     {

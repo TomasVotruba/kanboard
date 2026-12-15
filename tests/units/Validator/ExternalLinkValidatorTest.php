@@ -5,7 +5,7 @@ namespace KanboardTests\units\Validator;
 use KanboardTests\units\Base;
 use Kanboard\Validator\ExternalLinkValidator;
 
-class ExternalLinkValidatorTest extends Base
+final class ExternalLinkValidatorTest extends Base
 {
     public function testValidateCreation()
     {

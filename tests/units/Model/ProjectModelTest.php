@@ -18,7 +18,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\ConfigModel;
 use Kanboard\Model\CategoryModel;
 
-class ProjectModelTest extends Base
+final class ProjectModelTest extends Base
 {
     protected function tearDown(): void
     {

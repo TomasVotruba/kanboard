@@ -2,7 +2,7 @@
 
 namespace KanboardTests\integration;
 
-class LinkProcedureTest extends BaseProcedureTest
+final class LinkProcedureTest extends BaseProcedureTest
 {
     public function testGetAllLinks()
     {

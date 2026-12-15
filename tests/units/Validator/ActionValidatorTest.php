@@ -15,7 +15,7 @@ use Kanboard\Model\TaskModel;
 use Kanboard\Model\UserModel;
 use Kanboard\Validator\ActionValidator;
 
-class ActionValidatorTest extends Base
+final class ActionValidatorTest extends Base
 {
     public function testValidateCreation()
     {

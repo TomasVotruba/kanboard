@@ -7,7 +7,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Analytic\EstimatedTimeComparisonAnalytic;
 
-class EstimatedTimeComparisonAnalyticTest extends Base
+final class EstimatedTimeComparisonAnalyticTest extends Base
 {
     public function testBuild()
     {

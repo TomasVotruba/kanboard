@@ -7,7 +7,7 @@ use DateTimeZone;
 use Kanboard\Core\ICalendar\ContentLine;
 use PHPUnit\Framework\TestCase;
 
-class ContentLineTest extends TestCase
+final class ContentLineTest extends TestCase
 {
     public function testTextEscapesSpecialCharacters()
     {

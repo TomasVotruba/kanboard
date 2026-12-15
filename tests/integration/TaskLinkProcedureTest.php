@@ -2,7 +2,7 @@
 
 namespace KanboardTests\integration;
 
-class TaskLinkProcedureTest extends BaseProcedureTest
+final class TaskLinkProcedureTest extends BaseProcedureTest
 {
     protected $projectName = 'My project to test task links';
     protected $taskLinkId;

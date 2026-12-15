@@ -7,7 +7,7 @@ use Kanboard\Core\ExternalLink\ExternalLinkManager;
 use Kanboard\ExternalLink\WebLinkProvider;
 use Kanboard\ExternalLink\AttachmentLinkProvider;
 
-class ExternalLinkManagerTest extends Base
+final class ExternalLinkManagerTest extends Base
 {
     public function testRegister()
     {

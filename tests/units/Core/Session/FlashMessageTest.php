@@ -5,7 +5,7 @@ namespace KanboardTests\units\Core\Session;
 use KanboardTests\units\Base;
 use Kanboard\Core\Session\FlashMessage;
 
-class FlashMessageTest extends Base
+final class FlashMessageTest extends Base
 {
     public function testMessage()
     {

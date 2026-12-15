@@ -8,7 +8,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\SubtaskModel;
 use Kanboard\Model\ProjectModel;
 
-class SubtaskPositionModelTest extends Base
+final class SubtaskPositionModelTest extends Base
 {
     public function testChangePosition()
     {

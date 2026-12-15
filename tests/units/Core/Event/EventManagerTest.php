@@ -5,7 +5,7 @@ namespace KanboardTests\units\Core\Event;
 use KanboardTests\units\Base;
 use Kanboard\Core\Event\EventManager;
 
-class EventManagerTest extends Base
+final class EventManagerTest extends Base
 {
     public function testAddEvent()
     {

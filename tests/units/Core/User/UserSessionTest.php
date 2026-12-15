@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Core\User\UserSession;
 use Kanboard\Core\Security\Role;
 
-class UserSessionTest extends Base
+final class UserSessionTest extends Base
 {
     public function testInitialize()
     {

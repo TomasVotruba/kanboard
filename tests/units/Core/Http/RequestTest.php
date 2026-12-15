@@ -5,7 +5,7 @@ namespace KanboardTests\units\Core\Http;
 use KanboardTests\units\Base;
 use Kanboard\Core\Http\Request;
 
-class RequestTest extends Base
+final class RequestTest extends Base
 {
     public function testGetStringParam()
     {

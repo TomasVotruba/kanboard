@@ -11,7 +11,7 @@ use Kanboard\Model\ProjectUserRoleModel;
 use Kanboard\Model\UserModel;
 use KanboardTests\units\Base;
 
-class UserAjaxControllerTest extends Base
+final class UserAjaxControllerTest extends Base
 {
     public function testMentionWithProjectId()
     {

@@ -8,7 +8,7 @@ use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Action\TaskCreation as TaskCreationAction;
 
-class TaskCreationTest extends Base
+final class TaskCreationTest extends Base
 {
     public function testSuccess()
     {

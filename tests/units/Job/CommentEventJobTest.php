@@ -9,7 +9,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskCreationModel;
 
 #[\PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations]
-class CommentEventJobTest extends Base
+final class CommentEventJobTest extends Base
 {
     public function testJobParams()
     {

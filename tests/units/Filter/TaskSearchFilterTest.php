@@ -10,7 +10,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFinderModel;
 
-class TaskSearchFilterTest extends Base
+final class TaskSearchFilterTest extends Base
 {
     public function testMatchTitleDescriptionAndComment()
     {

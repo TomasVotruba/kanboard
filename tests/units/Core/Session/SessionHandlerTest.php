@@ -5,7 +5,7 @@ namespace KanboardTests\units\Core\Session;
 use KanboardTests\units\Base;
 use Kanboard\Core\Session\SessionHandler;
 
-class SessionHandlerTest extends Base
+final class SessionHandlerTest extends Base
 {
     public function testWriteCreatesSession()
     {

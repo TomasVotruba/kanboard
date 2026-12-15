@@ -5,7 +5,7 @@ namespace KanboardTests\units\ExternalLink;
 use KanboardTests\units\Base;
 use Kanboard\ExternalLink\AttachmentLinkProvider;
 
-class AttachmentLinkProviderTest extends Base
+final class AttachmentLinkProviderTest extends Base
 {
     public function testGetName()
     {

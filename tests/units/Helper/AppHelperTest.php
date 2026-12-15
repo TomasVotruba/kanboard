@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Core\Session\FlashMessage;
 use Kanboard\Helper\AppHelper;
 
-class AppHelperTest extends Base
+final class AppHelperTest extends Base
 {
     public function testJsLang()
     {

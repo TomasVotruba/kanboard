@@ -14,7 +14,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\NotificationModel;
 use Kanboard\Subscriber\NotificationSubscriber;
 
-class NotificationModelTest extends Base
+final class NotificationModelTest extends Base
 {
     public function testGetTitle()
     {

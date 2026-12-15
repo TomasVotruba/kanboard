@@ -5,7 +5,7 @@ namespace KanboardTests\units\Validator;
 use KanboardTests\units\Base;
 use Kanboard\Validator\ConfigValidator;
 
-class ConfigValidatorTest extends Base
+final class ConfigValidatorTest extends Base
 {
     public function testValidatePasswordModification()
     {

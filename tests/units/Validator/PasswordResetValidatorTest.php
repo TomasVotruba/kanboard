@@ -5,7 +5,7 @@ namespace KanboardTests\units\Validator;
 use KanboardTests\units\Base;
 use Kanboard\Validator\PasswordResetValidator;
 
-class PasswordResetValidatorTest extends Base
+final class PasswordResetValidatorTest extends Base
 {
     public function testValidateModification()
     {

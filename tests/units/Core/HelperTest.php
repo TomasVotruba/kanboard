@@ -5,7 +5,7 @@ namespace KanboardTests\units\Core;
 use KanboardTests\units\Base;
 use Kanboard\Core\Helper;
 
-class HelperTest extends Base
+final class HelperTest extends Base
 {
     public function testRegister()
     {

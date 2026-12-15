@@ -15,7 +15,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\UserModel;
 use KanboardTests\units\Base;
 
-class BoardAjaxControllerTest extends Base
+final class BoardAjaxControllerTest extends Base
 {
     public function testSaveMovesTask()
     {

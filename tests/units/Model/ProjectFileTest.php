@@ -7,7 +7,7 @@ use Kanboard\Model\ProjectFileModel;
 use Kanboard\Model\ProjectModel;
 
 #[\PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations]
-class ProjectFileTest extends Base
+final class ProjectFileTest extends Base
 {
     protected function setUp(): void
     {

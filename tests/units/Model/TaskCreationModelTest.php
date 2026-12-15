@@ -11,7 +11,7 @@ use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Model\UserModel;
 
-class TaskCreationModelTest extends Base
+final class TaskCreationModelTest extends Base
 {
     public function onCreate($event)
     {

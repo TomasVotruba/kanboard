@@ -8,7 +8,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFinderModel;
 
-class TaskReferenceFilterTest extends Base
+final class TaskReferenceFilterTest extends Base
 {
     public function testWithoutMatch()
     {

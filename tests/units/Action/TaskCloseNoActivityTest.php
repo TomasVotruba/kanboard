@@ -10,7 +10,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskModel;
 use Kanboard\Action\TaskCloseNoActivity;
 
-class TaskCloseNoActivityTest extends Base
+final class TaskCloseNoActivityTest extends Base
 {
     public function testClose()
     {

@@ -5,7 +5,7 @@ namespace KanboardTests\units\User;
 use KanboardTests\units\Base;
 use Kanboard\User\DatabaseUserProvider;
 
-class DatabaseUserProviderTest extends Base
+final class DatabaseUserProviderTest extends Base
 {
     public function testGetInternalId()
     {

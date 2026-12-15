@@ -5,7 +5,7 @@ namespace KanboardTests\units\Core;
 use KanboardTests\units\Base;
 use Kanboard\Core\Csv;
 
-class CsvTest extends Base
+final class CsvTest extends Base
 {
     public function testGetBooleanValue()
     {

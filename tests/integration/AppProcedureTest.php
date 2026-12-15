@@ -2,7 +2,7 @@
 
 namespace KanboardTests\integration;
 
-class AppProcedureTest extends BaseProcedureTest
+final class AppProcedureTest extends BaseProcedureTest
 {
     public function testGetTimezone()
     {

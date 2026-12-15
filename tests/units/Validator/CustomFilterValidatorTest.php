@@ -5,7 +5,7 @@ namespace KanboardTests\units\Validator;
 use KanboardTests\units\Base;
 use Kanboard\Validator\CustomFilterValidator;
 
-class CustomFilterValidatorTest extends Base
+final class CustomFilterValidatorTest extends Base
 {
     public function testValidateCreation()
     {

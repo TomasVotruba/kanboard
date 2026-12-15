@@ -11,7 +11,7 @@ use Kanboard\Model\ProjectUserRoleModel;
 use Kanboard\Model\TaskModel;
 use Kanboard\Model\UserModel;
 
-class UserMentionJobTest extends Base
+final class UserMentionJobTest extends Base
 {
     public function testGetMentionedUsersWithNoMentions()
     {

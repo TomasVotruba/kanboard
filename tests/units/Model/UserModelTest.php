@@ -11,7 +11,7 @@ use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Core\Security\Role;
 
-class UserModelTest extends Base
+final class UserModelTest extends Base
 {
     public function testRemovePrivateColumns()
     {

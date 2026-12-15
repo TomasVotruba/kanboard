@@ -5,7 +5,7 @@ namespace KanboardTests\units\Schema;
 use Kanboard\Model\ConfigModel;
 use KanboardTests\units\Base;
 
-class MigrationTest extends Base
+final class MigrationTest extends Base
 {
     public function testRotateLeakedTokens()
     {

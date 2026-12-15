@@ -5,7 +5,7 @@ namespace KanboardTests\units\Model;
 use KanboardTests\units\Base;
 use Kanboard\Model\LastLoginModel;
 
-class LastLoginTest extends Base
+final class LastLoginTest extends Base
 {
     public function testCreate()
     {

@@ -7,7 +7,7 @@ use Kanboard\Core\Http\Request;
 use Kanboard\Core\Security\Role;
 use Kanboard\Core\Template;
 
-class TemplateTest extends Base
+final class TemplateTest extends Base
 {
     public function testGetTemplateFile()
     {

@@ -2,7 +2,7 @@
 
 namespace KanboardTests\integration;
 
-class ColumnProcedureTest extends BaseProcedureTest
+final class ColumnProcedureTest extends BaseProcedureTest
 {
     protected $projectName = 'My project to test columns';
     private $columns = [];

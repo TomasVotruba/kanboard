@@ -9,7 +9,7 @@ use Kanboard\Model\ConfigModel;
 use Kanboard\Model\TaskModel;
 use Kanboard\Model\TaskCreationModel;
 
-class ProjectDailyColumnStatsTest extends Base
+final class ProjectDailyColumnStatsTest extends Base
 {
     public function testUpdateTotalsWithScoreAtNull()
     {

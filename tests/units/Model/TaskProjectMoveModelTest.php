@@ -17,7 +17,7 @@ use Kanboard\Model\TaskStatusModel;
 use Kanboard\Model\TaskTagModel;
 use Kanboard\Model\UserModel;
 
-class TaskProjectMoveModelTest extends Base
+final class TaskProjectMoveModelTest extends Base
 {
     public function onMoveProject($event)
     {

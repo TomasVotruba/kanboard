@@ -7,7 +7,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TagDuplicationModel;
 use Kanboard\Model\TagModel;
 
-class TagDuplicationModelTest extends Base
+final class TagDuplicationModelTest extends Base
 {
     public function testProjectDuplication()
     {

@@ -11,7 +11,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\TaskTagModel;
 
-class BoardFormatterTest extends Base
+final class BoardFormatterTest extends Base
 {
     public function testFormatWithSwimlanes()
     {

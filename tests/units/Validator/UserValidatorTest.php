@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Validator\UserValidator;
 use Kanboard\Core\Security\Role;
 
-class UserValidatorTest extends Base
+final class UserValidatorTest extends Base
 {
     public function testValidatePasswordModification()
     {

@@ -5,7 +5,7 @@ namespace KanboardTests\units\Helper;
 use KanboardTests\units\Base;
 use Kanboard\Helper\TaskHelper;
 
-class TaskHelperTest extends Base
+final class TaskHelperTest extends Base
 {
     public function testSelectPriority()
     {

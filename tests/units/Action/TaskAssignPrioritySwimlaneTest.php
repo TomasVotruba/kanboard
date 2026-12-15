@@ -10,7 +10,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskModel;
 use Kanboard\Action\TaskAssignPrioritySwimlane;
 
-class TaskAssignPrioritySwimlaneTest extends Base
+final class TaskAssignPrioritySwimlaneTest extends Base
 {
     public function testChangeSwimlane()
     {

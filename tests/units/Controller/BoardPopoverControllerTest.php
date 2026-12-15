@@ -17,7 +17,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\UserModel;
 use KanboardTests\units\Base;
 
-class BoardPopoverControllerTest extends Base
+final class BoardPopoverControllerTest extends Base
 {
     public function testCloseColumnTasksAsProjectMember()
     {

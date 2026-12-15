@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Model\UserModel;
 use Kanboard\Model\PasswordResetModel;
 
-class PasswordResetTest extends Base
+final class PasswordResetTest extends Base
 {
     public function testCreate()
     {

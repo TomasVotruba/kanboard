@@ -9,7 +9,7 @@ use Kanboard\Model\TaskCreationModel;
 use KanboardTests\units\Base;
 
 #[\PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations]
-class ProjectAuthorizationMiddlewareTest extends Base
+final class ProjectAuthorizationMiddlewareTest extends Base
 {
     private ?ProjectAuthorizationMiddleware $middleware = null;
     private $nextMiddleware;

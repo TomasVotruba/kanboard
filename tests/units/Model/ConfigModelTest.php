@@ -5,7 +5,7 @@ namespace KanboardTests\units\Model;
 use KanboardTests\units\Base;
 use Kanboard\Model\ConfigModel;
 
-class ConfigModelTest extends Base
+final class ConfigModelTest extends Base
 {
     public function testRegenerateToken()
     {

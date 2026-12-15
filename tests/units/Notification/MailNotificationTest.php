@@ -15,7 +15,7 @@ use Kanboard\Model\TaskModel;
 use Kanboard\Notification\MailNotification;
 use Kanboard\Subscriber\NotificationSubscriber;
 
-class MailNotificationTest extends Base
+final class MailNotificationTest extends Base
 {
     public function testGetMailContent()
     {

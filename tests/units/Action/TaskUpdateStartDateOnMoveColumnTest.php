@@ -10,7 +10,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskModel;
 use Kanboard\Action\TaskUpdateStartDateOnMoveColumn;
 
-class TaskUpdateStartDateOnMoveColumnTest extends Base
+final class TaskUpdateStartDateOnMoveColumnTest extends Base
 {
     public function testChangeColumn()
     {

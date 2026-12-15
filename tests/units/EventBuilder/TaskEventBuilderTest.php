@@ -7,7 +7,7 @@ use Kanboard\EventBuilder\TaskEventBuilder;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskCreationModel;
 
-class TaskEventBuilderTest extends Base
+final class TaskEventBuilderTest extends Base
 {
     public function testWithMissingTask()
     {

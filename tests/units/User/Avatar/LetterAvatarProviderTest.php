@@ -5,7 +5,7 @@ namespace KanboardTests\units\User\Avatar;
 use KanboardTests\units\Base;
 use Kanboard\User\Avatar\LetterAvatarProvider;
 
-class LetterAvatarProviderTest extends Base
+final class LetterAvatarProviderTest extends Base
 {
     public function testGetBackgroundColor()
     {

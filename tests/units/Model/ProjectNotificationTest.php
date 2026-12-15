@@ -10,7 +10,7 @@ use Kanboard\Model\ProjectNotificationTypeModel;
 use Kanboard\Model\TaskModel;
 use KanboardTests\units\Base;
 
-class ProjectNotificationTest extends Base
+final class ProjectNotificationTest extends Base
 {
     public function testSendNotificationsWithCommentVisibility()
     {

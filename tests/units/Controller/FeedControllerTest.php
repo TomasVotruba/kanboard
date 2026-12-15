@@ -15,7 +15,7 @@ use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\UserModel;
 use KanboardTests\units\Base;
 
-class FeedControllerTest extends Base
+final class FeedControllerTest extends Base
 {
     public function testProjectFeedHidesRestrictedComments()
     {

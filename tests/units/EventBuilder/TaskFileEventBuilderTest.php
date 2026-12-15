@@ -8,7 +8,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFileModel;
 
-class TaskFileEventBuilderTest extends Base
+final class TaskFileEventBuilderTest extends Base
 {
     public function testWithMissingFile()
     {

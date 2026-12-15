@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Core\ObjectStorage\FileStorage;
 use Kanboard\Core\ObjectStorage\ObjectStorageException;
 
-class FileStorageTest extends Base
+final class FileStorageTest extends Base
 {
     private ?string $tempDir = null;
     private ?FileStorage $storage = null;

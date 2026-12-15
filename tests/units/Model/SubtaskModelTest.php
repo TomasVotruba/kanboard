@@ -8,7 +8,7 @@ use Kanboard\Model\SubtaskModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskFinderModel;
 
-class SubtaskModelTest extends Base
+final class SubtaskModelTest extends Base
 {
     public function testCreation()
     {

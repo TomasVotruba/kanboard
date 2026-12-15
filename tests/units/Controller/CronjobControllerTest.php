@@ -9,7 +9,7 @@ use Kanboard\Core\Http\Response;
 use Kanboard\Model\ConfigModel;
 use KanboardTests\units\Base;
 
-class CronjobControllerTest extends Base
+final class CronjobControllerTest extends Base
 {
     public function testWrongTokenIsForbidden()
     {

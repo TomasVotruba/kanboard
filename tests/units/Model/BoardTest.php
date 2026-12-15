@@ -7,7 +7,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\ColumnModel;
 use Kanboard\Model\ConfigModel;
 
-class BoardTest extends Base
+final class BoardTest extends Base
 {
     public function testCreation()
     {

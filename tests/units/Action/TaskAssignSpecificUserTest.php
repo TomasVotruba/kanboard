@@ -10,7 +10,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskModel;
 use Kanboard\Action\TaskAssignSpecificUser;
 
-class TaskAssignSpecificUserTest extends Base
+final class TaskAssignSpecificUserTest extends Base
 {
     public function testChangeUser()
     {

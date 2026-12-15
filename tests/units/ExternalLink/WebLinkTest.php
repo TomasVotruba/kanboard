@@ -7,7 +7,7 @@ use Kanboard\Core\Http\Client;
 use Kanboard\ExternalLink\WebLink;
 use Psr\Log\NullLogger;
 
-class WebLinkTest extends Base
+final class WebLinkTest extends Base
 {
     protected function setUp(): void
     {

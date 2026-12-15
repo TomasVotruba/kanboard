@@ -14,7 +14,7 @@ use Kanboard\Model\TaskLinkModel;
 use Kanboard\Model\UserModel;
 use KanboardTests\units\Base;
 
-class TaskInternalLinkControllerTest extends Base
+final class TaskInternalLinkControllerTest extends Base
 {
     public function testEditLinkToAccessibleTask()
     {

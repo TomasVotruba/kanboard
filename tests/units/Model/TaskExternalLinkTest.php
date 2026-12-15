@@ -9,7 +9,7 @@ use Kanboard\Model\TaskExternalLinkModel;
 use Kanboard\Core\ExternalLink\ExternalLinkManager;
 use Kanboard\ExternalLink\WebLinkProvider;
 
-class TaskExternalLinkTest extends Base
+final class TaskExternalLinkTest extends Base
 {
     public function testCreate()
     {

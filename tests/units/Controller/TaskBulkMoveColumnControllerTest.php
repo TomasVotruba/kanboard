@@ -16,7 +16,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\UserModel;
 use KanboardTests\units\Base;
 
-class TaskBulkMoveColumnControllerTest extends Base
+final class TaskBulkMoveColumnControllerTest extends Base
 {
     public function testMoveTasks()
     {

@@ -4,7 +4,7 @@ namespace KanboardTests\integration;
 
 use Kanboard\Core\Security\Role;
 
-class CommentProcedureTest extends BaseProcedureTest
+final class CommentProcedureTest extends BaseProcedureTest
 {
     protected $projectName = 'My project to test comments';
     private $commentId = 0;

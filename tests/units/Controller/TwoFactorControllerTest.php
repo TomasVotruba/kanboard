@@ -9,7 +9,7 @@ use Kanboard\Core\Security\Totp;
 use Kanboard\Subscriber\AuthSubscriber;
 use KanboardTests\units\Base;
 
-class TwoFactorControllerTest extends Base
+final class TwoFactorControllerTest extends Base
 {
     private const SECRET = 'JBSWY3DPEHPK3PXP';
     private const INVALID_CODE = 'invalid';

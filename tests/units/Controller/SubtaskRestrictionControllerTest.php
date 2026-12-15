@@ -13,7 +13,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\UserModel;
 use KanboardTests\units\Base;
 
-class SubtaskRestrictionControllerTest extends Base
+final class SubtaskRestrictionControllerTest extends Base
 {
     public function testSaveIgnoresForgedSubtaskId()
     {

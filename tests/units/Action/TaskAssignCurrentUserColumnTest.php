@@ -10,7 +10,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskModel;
 use Kanboard\Action\TaskAssignCurrentUserColumn;
 
-class TaskAssignCurrentUserColumnTest extends Base
+final class TaskAssignCurrentUserColumnTest extends Base
 {
     public function testChangeUser()
     {

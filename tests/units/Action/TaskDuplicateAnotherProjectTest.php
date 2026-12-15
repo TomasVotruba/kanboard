@@ -10,7 +10,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Action\TaskDuplicateAnotherProject;
 
-class TaskDuplicateAnotherProjectTest extends Base
+final class TaskDuplicateAnotherProjectTest extends Base
 {
     public function testSuccess()
     {

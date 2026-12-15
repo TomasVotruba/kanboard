@@ -10,7 +10,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\TaskModel;
 
-class TaskMoveColumnOnDueDateTest extends Base
+final class TaskMoveColumnOnDueDateTest extends Base
 {
     public function testAction()
     {

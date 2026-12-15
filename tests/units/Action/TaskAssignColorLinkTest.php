@@ -10,7 +10,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskLinkModel;
 use Kanboard\Action\TaskAssignColorLink;
 
-class TaskAssignColorLinkTest extends Base
+final class TaskAssignColorLinkTest extends Base
 {
     public function testChangeColor()
     {

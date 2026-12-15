@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Model\InviteModel;
 
 #[\PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations]
-class InviteModelTest extends Base
+final class InviteModelTest extends Base
 {
     protected function setUp(): void
     {

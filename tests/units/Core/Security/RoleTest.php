@@ -5,7 +5,7 @@ namespace KanboardTests\units\Core\Security;
 use KanboardTests\units\Base;
 use Kanboard\Core\Security\Role;
 
-class RoleTest extends Base
+final class RoleTest extends Base
 {
     public function testIsCustomRole()
     {

@@ -11,7 +11,7 @@ use Kanboard\Model\TaskModel;
 use Kanboard\Model\TaskRecurrenceModel;
 use Kanboard\Model\TaskTagModel;
 
-class TaskRecurrenceModelTest extends Base
+final class TaskRecurrenceModelTest extends Base
 {
     public function testRecurrenceSettings()
     {

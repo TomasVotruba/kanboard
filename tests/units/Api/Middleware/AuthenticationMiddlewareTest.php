@@ -7,7 +7,7 @@ use Kanboard\Api\Middleware\AuthenticationMiddleware;
 use Kanboard\Model\ConfigModel;
 use KanboardTests\units\Base;
 
-class AuthenticationMiddlewareTest extends Base
+final class AuthenticationMiddlewareTest extends Base
 {
     public function testAppAuthenticationWithValidToken()
     {

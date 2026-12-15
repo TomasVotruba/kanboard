@@ -11,7 +11,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Action\TaskMoveColumnCategoryChange;
 
-class TaskMoveColumnCategoryChangeTest extends Base
+final class TaskMoveColumnCategoryChangeTest extends Base
 {
     public function testSuccess()
     {

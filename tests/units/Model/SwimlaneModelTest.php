@@ -7,7 +7,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\SwimlaneModel;
 
-class SwimlaneModelTest extends Base
+final class SwimlaneModelTest extends Base
 {
     public function testCreation()
     {

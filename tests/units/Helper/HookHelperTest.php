@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Helper\HookHelper;
 
 #[\PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations]
-class HookHelperTest extends Base
+final class HookHelperTest extends Base
 {
     public function testAttachCallable()
     {

@@ -11,7 +11,7 @@ use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\TaskModel;
 use Kanboard\Model\TaskStatusModel;
 
-class ProjectActivityTaskStatusFilterTest extends Base
+final class ProjectActivityTaskStatusFilterTest extends Base
 {
     public function testFilterByTaskStatus()
     {

@@ -2,7 +2,7 @@
 
 namespace KanboardTests\integration;
 
-class ProjectFileProcedureTest extends BaseProcedureTest
+final class ProjectFileProcedureTest extends BaseProcedureTest
 {
     protected $projectName = 'My project to test project files';
     protected $fileId;

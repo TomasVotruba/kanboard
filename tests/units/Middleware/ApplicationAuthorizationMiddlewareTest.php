@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Middleware\ApplicationAuthorizationMiddleware;
 use stdClass;
 
-class ApplicationAuthorizationMiddlewareTest extends Base
+final class ApplicationAuthorizationMiddlewareTest extends Base
 {
     private ?ApplicationAuthorizationMiddleware $middleware = null;
     private $nextMiddleware;

@@ -11,7 +11,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\ProjectRoleModel;
 use Kanboard\Model\ProjectUserRoleModel;
 
-class ProjectRoleModelTest extends Base
+final class ProjectRoleModelTest extends Base
 {
     public function testCreation()
     {

@@ -17,7 +17,7 @@ use Kanboard\Model\UserModel;
 use Kanboard\User\LdapUserProvider;
 use KanboardTests\units\Base;
 
-class ProjectPermissionControllerTest extends Base
+final class ProjectPermissionControllerTest extends Base
 {
     public function testAddUserIgnoresPostedApiTokenColumn()
     {

@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Core\ExternalTask\ExternalTaskManager;
 
 #[\PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations]
-class ExternalTaskManagerTest extends Base
+final class ExternalTaskManagerTest extends Base
 {
     public function testProviderNotFound()
     {

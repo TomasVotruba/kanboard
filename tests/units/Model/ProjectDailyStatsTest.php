@@ -8,7 +8,7 @@ use Kanboard\Model\ProjectDailyStatsModel;
 use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskStatusModel;
 
-class ProjectDailyStatsTest extends Base
+final class ProjectDailyStatsTest extends Base
 {
     public function testUpdateTotals()
     {

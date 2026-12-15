@@ -13,7 +13,7 @@ use Kanboard\Model\TaskModel;
 use Kanboard\Model\UserModel;
 use KanboardTests\units\Base;
 
-class TaskRecurrenceControllerTest extends Base
+final class TaskRecurrenceControllerTest extends Base
 {
     public function testUpdateOnlyChangesRecurrenceFields()
     {

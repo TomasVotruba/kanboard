@@ -5,7 +5,7 @@ namespace KanboardTests\units\ExternalLink;
 use KanboardTests\units\Base;
 use Kanboard\ExternalLink\WebLinkProvider;
 
-class WebLinkProviderTest extends Base
+final class WebLinkProviderTest extends Base
 {
     public function testGetName()
     {

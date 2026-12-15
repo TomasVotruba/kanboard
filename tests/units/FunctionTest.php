@@ -2,7 +2,7 @@
 
 namespace KanboardTests\units;
 
-class FunctionTest extends Base
+final class FunctionTest extends Base
 {
     public function testConvertPHPSizeToBytes()
     {

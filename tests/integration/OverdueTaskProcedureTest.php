@@ -2,7 +2,7 @@
 
 namespace KanboardTests\integration;
 
-class OverdueTaskProcedureTest extends BaseProcedureTest
+final class OverdueTaskProcedureTest extends BaseProcedureTest
 {
     protected $projectName = 'My project to test overdue tasks';
 

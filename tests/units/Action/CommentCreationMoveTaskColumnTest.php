@@ -10,7 +10,7 @@ use Kanboard\Model\CommentModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Action\CommentCreationMoveTaskColumn;
 
-class CommentCreationMoveTaskColumnTest extends Base
+final class CommentCreationMoveTaskColumnTest extends Base
 {
     public function testSuccess()
     {

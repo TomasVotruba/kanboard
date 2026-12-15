@@ -12,7 +12,7 @@ use Kanboard\Model\ProjectGroupRoleModel;
 use Kanboard\Model\ProjectUserRoleModel;
 use Kanboard\Core\Security\Role;
 
-class ProjectPermissionModelTest extends Base
+final class ProjectPermissionModelTest extends Base
 {
     public function testFindByUsernames()
     {

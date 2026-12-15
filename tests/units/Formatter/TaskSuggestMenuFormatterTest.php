@@ -7,7 +7,7 @@ use Kanboard\Formatter\TaskSuggestMenuFormatter;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskCreationModel;
 
-class TaskSuggestMenuFormatterTest extends Base
+final class TaskSuggestMenuFormatterTest extends Base
 {
     public function testFormat()
     {

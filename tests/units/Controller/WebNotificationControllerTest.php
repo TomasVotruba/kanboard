@@ -8,7 +8,7 @@ use Kanboard\Core\Http\Response;
 use Kanboard\Model\TaskModel;
 use KanboardTests\units\Base;
 
-class WebNotificationControllerTest extends Base
+final class WebNotificationControllerTest extends Base
 {
     public function testRedirectRejectsNotificationFromAnotherUser()
     {

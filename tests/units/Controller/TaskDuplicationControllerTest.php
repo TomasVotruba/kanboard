@@ -18,7 +18,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\UserModel;
 use KanboardTests\units\Base;
 
-class TaskDuplicationControllerTest extends Base
+final class TaskDuplicationControllerTest extends Base
 {
     public function testCopyToProjectWhereUserIsMember()
     {

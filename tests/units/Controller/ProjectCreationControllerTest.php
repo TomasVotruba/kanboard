@@ -9,7 +9,7 @@ use Kanboard\Core\Http\Response;
 use Kanboard\Core\Security\Role;
 use KanboardTests\units\Base;
 
-class ProjectCreationControllerTest extends Base
+final class ProjectCreationControllerTest extends Base
 {
     public function testSaveRejectsTeamProjectForRegularUser()
     {

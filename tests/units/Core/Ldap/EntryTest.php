@@ -5,7 +5,7 @@ namespace KanboardTests\units\Core\Ldap;
 use KanboardTests\units\Base;
 use Kanboard\Core\Ldap\Entry;
 
-class EntryTest extends Base
+final class EntryTest extends Base
 {
     private array $entry = [
         'count' => 2,

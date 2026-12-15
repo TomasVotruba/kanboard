@@ -10,7 +10,7 @@ use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskModel;
 
-class TaskAssignColorOnDueDateTest extends Base
+final class TaskAssignColorOnDueDateTest extends Base
 {
     public function testChangeColor()
     {

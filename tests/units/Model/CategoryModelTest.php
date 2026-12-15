@@ -9,7 +9,7 @@ use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Model\CategoryModel;
 
-class CategoryModelTest extends Base
+final class CategoryModelTest extends Base
 {
     public function testCreation()
     {

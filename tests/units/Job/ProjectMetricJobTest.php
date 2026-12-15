@@ -5,7 +5,7 @@ namespace KanboardTests\units\Job;
 use KanboardTests\units\Base;
 use Kanboard\Job\ProjectMetricJob;
 
-class ProjectMetricJobTest extends Base
+final class ProjectMetricJobTest extends Base
 {
     public function testJobParams()
     {

@@ -2,7 +2,7 @@
 
 namespace KanboardTests\integration;
 
-class SubtaskTimeTrackingProcedureTest extends BaseProcedureTest
+final class SubtaskTimeTrackingProcedureTest extends BaseProcedureTest
 {
     protected $projectName = 'My project to test subtask time tracking';
 

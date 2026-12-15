@@ -10,7 +10,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\TaskModel;
 
-class TaskAssignDueDateOnCreationTest extends Base
+final class TaskAssignDueDateOnCreationTest extends Base
 {
     public function testAction()
     {

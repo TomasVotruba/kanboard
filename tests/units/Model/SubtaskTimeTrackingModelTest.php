@@ -11,7 +11,7 @@ use Kanboard\Model\SubtaskTimeTrackingModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Model\UserModel;
 
-class SubtaskTimeTrackingModelTest extends Base
+final class SubtaskTimeTrackingModelTest extends Base
 {
     public function testToggleTimer()
     {

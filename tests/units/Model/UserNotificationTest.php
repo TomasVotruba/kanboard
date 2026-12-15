@@ -20,7 +20,7 @@ use Kanboard\Model\UserNotificationFilterModel;
 use Kanboard\Core\Security\Role;
 
 #[\PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations]
-class UserNotificationTest extends Base
+final class UserNotificationTest extends Base
 {
     protected function setUp(): void
     {

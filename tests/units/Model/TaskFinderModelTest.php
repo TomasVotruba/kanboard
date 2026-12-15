@@ -16,7 +16,7 @@ use Kanboard\Model\TaskStatusModel;
 use Kanboard\Model\UserMetadataModel;
 use Kanboard\Model\UserModel;
 
-class TaskFinderModelTest extends Base
+final class TaskFinderModelTest extends Base
 {
     public function testGetDetails()
     {

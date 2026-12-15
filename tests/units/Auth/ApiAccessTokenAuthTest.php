@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Auth\ApiAccessTokenAuth;
 use Kanboard\Model\UserModel;
 
-class ApiAccessTokenAuthTest extends Base
+final class ApiAccessTokenAuthTest extends Base
 {
     public function testGetName()
     {

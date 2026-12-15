@@ -11,7 +11,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\UserNotificationFilterModel;
 use Kanboard\Model\UserNotificationModel;
 
-class UserNotificationFilterTest extends Base
+final class UserNotificationFilterTest extends Base
 {
     public function testGetFilters()
     {

@@ -7,7 +7,7 @@ use Kanboard\Model\GroupModel;
 use Kanboard\Core\Group\GroupManager;
 use Kanboard\Group\DatabaseBackendGroupProvider;
 
-class GroupManagerTest extends Base
+final class GroupManagerTest extends Base
 {
     public function testFind()
     {

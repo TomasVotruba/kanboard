@@ -11,7 +11,7 @@ use Kanboard\Model\TaskModel;
 use Kanboard\Model\UserModel;
 use Kanboard\Action\TaskEmailNoActivity;
 
-class TaskEmailNoActivityTest extends Base
+final class TaskEmailNoActivityTest extends Base
 {
     protected function setUp(): void
     {

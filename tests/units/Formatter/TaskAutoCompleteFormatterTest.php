@@ -8,7 +8,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFinderModel;
 
-class TaskAutoCompleteFormatterTest extends Base
+final class TaskAutoCompleteFormatterTest extends Base
 {
     public function testFormat()
     {

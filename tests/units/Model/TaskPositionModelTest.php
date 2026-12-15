@@ -12,7 +12,7 @@ use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Model\SwimlaneModel;
 
-class TaskPositionModelTest extends Base
+final class TaskPositionModelTest extends Base
 {
     public function testGetTaskProgression()
     {

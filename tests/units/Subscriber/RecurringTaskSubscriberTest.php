@@ -10,7 +10,7 @@ use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\TaskModel;
 use Kanboard\Subscriber\RecurringTaskSubscriber;
 
-class RecurringTaskSubscriberTest extends Base
+final class RecurringTaskSubscriberTest extends Base
 {
     public function testWithNoRecurrence()
     {

@@ -7,7 +7,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\ColumnModel;
 use Kanboard\Model\TaskCreationModel;
 
-class ColumnModelTest extends Base
+final class ColumnModelTest extends Base
 {
     public function testGetColumn()
     {

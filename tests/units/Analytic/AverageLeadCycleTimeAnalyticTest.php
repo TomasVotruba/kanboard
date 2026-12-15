@@ -8,7 +8,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskModel;
 use Kanboard\Analytic\AverageLeadCycleTimeAnalytic;
 
-class AverageLeadCycleTimeAnalyticTest extends Base
+final class AverageLeadCycleTimeAnalyticTest extends Base
 {
     public function testBuild()
     {

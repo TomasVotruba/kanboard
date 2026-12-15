@@ -8,7 +8,7 @@ use Kanboard\Model\TransitionModel;
 use Kanboard\Export\TransitionExport;
 use Kanboard\Model\ProjectModel;
 
-class TransitionExportTest extends Base
+final class TransitionExportTest extends Base
 {
     public function testExport()
     {

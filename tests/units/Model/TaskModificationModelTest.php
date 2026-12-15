@@ -11,7 +11,7 @@ use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskTagModel;
 
-class TaskModificationModelTest extends Base
+final class TaskModificationModelTest extends Base
 {
     public function onCreateUpdate($event)
     {

@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Model\ProjectTaskPriorityModel;
 
-class ProjectTaskPriorityModelTest extends Base
+final class ProjectTaskPriorityModelTest extends Base
 {
     public function testPriority()
     {

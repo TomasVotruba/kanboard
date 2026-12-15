@@ -8,7 +8,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Model\CommentModel;
 
-class CommentModelTest extends Base
+final class CommentModelTest extends Base
 {
     public function testCreate()
     {

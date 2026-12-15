@@ -5,7 +5,7 @@ namespace KanboardTests\units\Helper;
 use KanboardTests\units\Base;
 use Kanboard\Helper\FileHelper;
 
-class FileHelperTest extends Base
+final class FileHelperTest extends Base
 {
     public function testIcon()
     {

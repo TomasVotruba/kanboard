@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Core\Http\OAuth2;
 
 #[\PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations]
-class OAuth2Test extends Base
+final class OAuth2Test extends Base
 {
     protected function setUp(): void
     {

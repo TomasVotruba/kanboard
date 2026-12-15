@@ -5,7 +5,7 @@ namespace KanboardTests\units\ExternalLink;
 use KanboardTests\units\Base;
 use Kanboard\ExternalLink\FileLink;
 
-class FileLinkTest extends Base
+final class FileLinkTest extends Base
 {
     public function testGetTitleFromUrlWithUnixPath()
     {

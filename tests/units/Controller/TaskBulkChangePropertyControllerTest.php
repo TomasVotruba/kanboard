@@ -17,7 +17,7 @@ use Kanboard\Model\TaskLinkModel;
 use Kanboard\Model\UserModel;
 use KanboardTests\units\Base;
 
-class TaskBulkChangePropertyControllerTest extends Base
+final class TaskBulkChangePropertyControllerTest extends Base
 {
     public function testChangeAssigneeWithAssigneeRestriction()
     {

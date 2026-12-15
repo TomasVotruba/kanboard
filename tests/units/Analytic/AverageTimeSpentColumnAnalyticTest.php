@@ -10,7 +10,7 @@ use Kanboard\Model\TaskModel;
 use Kanboard\Model\TaskFinderModel;
 use Kanboard\Analytic\AverageTimeSpentColumnAnalytic;
 
-class AverageTimeSpentColumnAnalyticTest extends Base
+final class AverageTimeSpentColumnAnalyticTest extends Base
 {
     public function testAverageWithNoTransitions()
     {

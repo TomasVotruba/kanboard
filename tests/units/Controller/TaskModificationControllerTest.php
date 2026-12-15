@@ -13,7 +13,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\UserModel;
 use KanboardTests\units\Base;
 
-class TaskModificationControllerTest extends Base
+final class TaskModificationControllerTest extends Base
 {
     public function testUpdateIgnoresFieldsOutsideTheForm()
     {

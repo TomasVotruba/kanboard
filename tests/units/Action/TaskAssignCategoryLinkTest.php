@@ -11,7 +11,7 @@ use Kanboard\Model\TaskLinkModel;
 use Kanboard\Model\CategoryModel;
 use Kanboard\Action\TaskAssignCategoryLink;
 
-class TaskAssignCategoryLinkTest extends Base
+final class TaskAssignCategoryLinkTest extends Base
 {
     public function testAssignCategory()
     {

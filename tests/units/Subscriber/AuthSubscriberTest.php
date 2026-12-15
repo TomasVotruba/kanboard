@@ -8,7 +8,7 @@ use Kanboard\Event\AuthSuccessEvent;
 use Kanboard\Subscriber\AuthSubscriber;
 use KanboardTests\units\Base;
 
-class AuthSubscriberTest extends Base
+final class AuthSubscriberTest extends Base
 {
     protected function setUp(): void
     {

@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Model\ColorModel;
 use Kanboard\Model\ConfigModel;
 
-class ColorModelTest extends Base
+final class ColorModelTest extends Base
 {
     public function testFind()
     {

@@ -12,7 +12,7 @@ use Kanboard\Model\ProjectUserRoleModel;
 use Kanboard\Model\ProjectPermissionModel;
 use Kanboard\Core\Security\Role;
 
-class ProjectUserRoleTest extends Base
+final class ProjectUserRoleTest extends Base
 {
     public function testAddUser()
     {

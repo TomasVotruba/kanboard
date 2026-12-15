@@ -10,7 +10,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\TaskModel;
 
-class ProjectActivityCreationDateFilterTest extends Base
+final class ProjectActivityCreationDateFilterTest extends Base
 {
     public function testWithToday()
     {

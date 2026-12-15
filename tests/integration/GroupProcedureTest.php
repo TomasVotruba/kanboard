@@ -2,7 +2,7 @@
 
 namespace KanboardTests\integration;
 
-class GroupProcedureTest extends BaseProcedureTest
+final class GroupProcedureTest extends BaseProcedureTest
 {
     public function testAll()
     {

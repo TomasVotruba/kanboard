@@ -10,7 +10,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Subscriber\NotificationSubscriber;
 use Psr\Log\LoggerInterface;
 
-class WebhookNotificationTest extends Base
+final class WebhookNotificationTest extends Base
 {
     protected function setUp(): void
     {

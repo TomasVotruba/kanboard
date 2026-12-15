@@ -5,7 +5,7 @@ namespace KanboardTests\units\Core\Security;
 use KanboardTests\units\Base;
 use Kanboard\Core\Security\AccessMap;
 
-class AccessMapTest extends Base
+final class AccessMapTest extends Base
 {
     public function testRoleHierarchy()
     {

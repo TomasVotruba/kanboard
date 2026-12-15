@@ -2,7 +2,7 @@
 
 namespace KanboardTests\integration;
 
-class MeProcedureTest extends BaseProcedureTest
+final class MeProcedureTest extends BaseProcedureTest
 {
     protected $projectName = 'My private project';
 

@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Helper\AssetHelper;
 use Kanboard\Model\ConfigModel;
 
-class AssetHelperTest extends Base
+final class AssetHelperTest extends Base
 {
     public function testCustomCss()
     {

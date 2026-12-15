@@ -14,7 +14,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\UserModel;
 use KanboardTests\units\Base;
 
-class SubtaskConverterControllerTest extends Base
+final class SubtaskConverterControllerTest extends Base
 {
     public function testSaveWithoutCSRFToken()
     {

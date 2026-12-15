@@ -7,7 +7,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\ProjectRoleModel;
 use Kanboard\Model\ProjectRoleRestrictionModel;
 
-class ProjectRoleRestrictionModelTest extends Base
+final class ProjectRoleRestrictionModelTest extends Base
 {
     public function testCreation()
     {

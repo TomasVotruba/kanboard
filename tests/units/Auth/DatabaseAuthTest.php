@@ -7,7 +7,7 @@ use Kanboard\Auth\DatabaseAuth;
 use Kanboard\Core\User\UserSession;
 use Kanboard\Model\UserModel;
 
-class DatabaseAuthTest extends Base
+final class DatabaseAuthTest extends Base
 {
     public function testGetName()
     {

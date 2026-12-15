@@ -8,7 +8,7 @@ use Kanboard\Model\CommentModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskCreationModel;
 
-class CommentEventBuilderTest extends Base
+final class CommentEventBuilderTest extends Base
 {
     public function testWithMissingComment()
     {

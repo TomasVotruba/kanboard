@@ -5,7 +5,7 @@ namespace KanboardTests\units\Validator;
 use KanboardTests\units\Base;
 use Kanboard\Validator\AuthValidator;
 
-class AuthValidatorTest extends Base
+final class AuthValidatorTest extends Base
 {
     public function testValidateFormWithValidCaptchaRemovesCaptcha()
     {

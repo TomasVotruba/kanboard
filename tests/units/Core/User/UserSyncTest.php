@@ -10,7 +10,7 @@ use Kanboard\Model\UserModel;
 use Kanboard\User\LdapUserProvider;
 use Kanboard\User\ReverseProxyUserProvider;
 
-class UserSyncTest extends Base
+final class UserSyncTest extends Base
 {
     public function testSynchronizeNewUserEnablesNotifications()
     {

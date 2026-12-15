@@ -4,7 +4,7 @@ namespace KanboardTests\units\Core;
 
 use KanboardTests\units\Base;
 
-class SqliteLikeTest extends Base
+final class SqliteLikeTest extends Base
 {
     protected function setUp(): void
     {

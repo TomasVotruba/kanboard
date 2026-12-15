@@ -9,7 +9,7 @@ use Kanboard\Model\ProjectUserRoleModel;
 use Kanboard\Model\UserModel;
 use Kanboard\Pagination\ProjectPagination;
 
-class ProjectPaginationTest extends Base
+final class ProjectPaginationTest extends Base
 {
     public function testDashboardPagination()
     {

@@ -12,7 +12,7 @@ use Kanboard\Model\CategoryModel;
 use Kanboard\Model\ProjectUserRoleModel;
 use Kanboard\Core\Security\Role;
 
-class ActionModelTest extends Base
+final class ActionModelTest extends Base
 {
     public function testCreate()
     {

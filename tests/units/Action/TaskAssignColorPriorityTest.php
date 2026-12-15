@@ -11,7 +11,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskModel;
 use Kanboard\Action\TaskAssignColorPriority;
 
-class TaskAssignColorPriorityTest extends Base
+final class TaskAssignColorPriorityTest extends Base
 {
     public function testChangeColor()
     {

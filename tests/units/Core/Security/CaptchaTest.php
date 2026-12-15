@@ -5,7 +5,7 @@ namespace KanboardTests\units\Core\Security;
 use KanboardTests\units\Base;
 use Kanboard\Core\Security\Captcha;
 
-class CaptchaTest extends Base
+final class CaptchaTest extends Base
 {
     public function testGeneratePhrase()
     {

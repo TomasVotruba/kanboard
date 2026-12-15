@@ -12,7 +12,7 @@ use Kanboard\Model\TaskModel;
 use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFinderModel;
 
-class ProjectActivityHelperTest extends Base
+final class ProjectActivityHelperTest extends Base
 {
     public function testGetProjectEvents()
     {

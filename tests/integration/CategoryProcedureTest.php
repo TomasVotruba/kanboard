@@ -2,7 +2,7 @@
 
 namespace KanboardTests\integration;
 
-class CategoryProcedureTest extends BaseProcedureTest
+final class CategoryProcedureTest extends BaseProcedureTest
 {
     protected $projectName = 'My project to test categories';
     private $categoryId = 0;

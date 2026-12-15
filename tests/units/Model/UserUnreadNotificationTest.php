@@ -9,7 +9,7 @@ use Kanboard\Model\TaskModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Model\UserUnreadNotificationModel;
 
-class UserUnreadNotificationTest extends Base
+final class UserUnreadNotificationTest extends Base
 {
     public function testHasNotification()
     {

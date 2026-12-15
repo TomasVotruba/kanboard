@@ -9,7 +9,7 @@ use Kanboard\Core\Session\FlashMessage;
 use Kanboard\Model\UserMetadataModel;
 use KanboardTests\units\Base;
 
-class UserModificationControllerTest extends Base
+final class UserModificationControllerTest extends Base
 {
     public function testSavePersistsTaskSearchPreference()
     {

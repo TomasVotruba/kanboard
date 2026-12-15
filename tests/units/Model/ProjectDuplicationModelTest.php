@@ -21,7 +21,7 @@ use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\CustomFilterModel;
 use Kanboard\Core\Security\Role;
 
-class ProjectDuplicationModelTest extends Base
+final class ProjectDuplicationModelTest extends Base
 {
     public function testGetSelections()
     {

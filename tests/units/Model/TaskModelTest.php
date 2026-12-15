@@ -8,7 +8,7 @@ use Kanboard\Model\CategoryModel;
 use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\ProjectModel;
 
-class TaskModelTest extends Base
+final class TaskModelTest extends Base
 {
     public function testRemove()
     {

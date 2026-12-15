@@ -14,7 +14,7 @@ use Kanboard\Model\TaskProjectMoveModel;
 use Kanboard\Model\TaskStatusModel;
 
 #[\PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations]
-class TaskEventJobTest extends Base
+final class TaskEventJobTest extends Base
 {
     public function testJobParams()
     {

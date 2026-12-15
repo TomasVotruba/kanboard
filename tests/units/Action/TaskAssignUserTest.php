@@ -12,7 +12,7 @@ use Kanboard\Model\UserModel;
 use Kanboard\Action\TaskAssignUser;
 use Kanboard\Core\Security\Role;
 
-class TaskAssignUserTest extends Base
+final class TaskAssignUserTest extends Base
 {
     public function testChangeUser()
     {

@@ -4,7 +4,7 @@ namespace KanboardTests\units\Locale;
 
 use KanboardTests\units\Base;
 
-class LocaleTest extends Base
+final class LocaleTest extends Base
 {
     public function testLocales()
     {

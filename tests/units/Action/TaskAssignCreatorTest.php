@@ -10,7 +10,7 @@ use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Model\TaskModel;
 
-class TaskAssignCreatorTest extends Base
+final class TaskAssignCreatorTest extends Base
 {
     public function testChangeUser()
     {

@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Model\RememberMeSessionModel;
 use Kanboard\Model\UserModel;
 
-class RememberMeSessionModelTest extends Base
+final class RememberMeSessionModelTest extends Base
 {
     public function testRemoveAll()
     {

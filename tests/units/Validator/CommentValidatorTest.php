@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Validator\CommentValidator;
 use Kanboard\Core\Security\Role;
 
-class CommentValidatorTest extends Base
+final class CommentValidatorTest extends Base
 {
     public function testValidateMailCreation()
     {

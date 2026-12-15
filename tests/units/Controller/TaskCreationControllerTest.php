@@ -14,7 +14,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\UserModel;
 use KanboardTests\units\Base;
 
-class TaskCreationControllerTest extends Base
+final class TaskCreationControllerTest extends Base
 {
     public function testSaveIgnoresFieldsOutsideTheForm()
     {

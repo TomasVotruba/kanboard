@@ -15,7 +15,7 @@ use Kanboard\Model\ProjectUserRoleModel;
 use Kanboard\Model\UserModel;
 use KanboardTests\units\Base;
 
-class UserViewControllerTest extends Base
+final class UserViewControllerTest extends Base
 {
     public function testProfileIsVisibleToAdmin()
     {

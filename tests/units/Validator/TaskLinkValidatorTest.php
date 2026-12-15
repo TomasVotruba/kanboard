@@ -8,7 +8,7 @@ use Kanboard\Model\TaskLinkModel;
 use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\ProjectModel;
 
-class TaskLinkValidatorTest extends Base
+final class TaskLinkValidatorTest extends Base
 {
     public function testValidateCreation()
     {

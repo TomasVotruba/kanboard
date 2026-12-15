@@ -11,7 +11,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\ProjectRoleModel;
 use KanboardTests\units\Base;
 
-class ColumnMoveRestrictionControllerTest extends Base
+final class ColumnMoveRestrictionControllerTest extends Base
 {
     public function testSave()
     {

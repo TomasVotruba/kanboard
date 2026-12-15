@@ -9,7 +9,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\UserModel;
 
-class TaskAssigneeFilterTest extends Base
+final class TaskAssigneeFilterTest extends Base
 {
     public function testWithIntegerAssigneeId()
     {

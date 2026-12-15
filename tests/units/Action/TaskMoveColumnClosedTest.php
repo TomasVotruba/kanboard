@@ -10,7 +10,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\TaskModel;
 
-class TaskMoveColumnClosedTest extends Base
+final class TaskMoveColumnClosedTest extends Base
 {
     public function testSuccess()
     {

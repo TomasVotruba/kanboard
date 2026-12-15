@@ -16,7 +16,7 @@ use Kanboard\Model\TaskStatusModel;
 use Kanboard\Model\UserModel;
 use KanboardTests\units\Base;
 
-class TaskViewControllerTest extends Base
+final class TaskViewControllerTest extends Base
 {
     public function testShowDoesNotExposeLinksToInaccessibleProjects()
     {

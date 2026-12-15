@@ -6,7 +6,7 @@ use KanboardTests\units\Base;
 use Kanboard\Filter\UserNameFilter;
 use Kanboard\Model\UserModel;
 
-class UserNameFilterTest extends Base
+final class UserNameFilterTest extends Base
 {
     public function testFilterByUsernameOrName()
     {

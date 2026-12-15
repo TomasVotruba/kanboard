@@ -10,7 +10,7 @@ use Kanboard\Model\ProjectModel;
 use Kanboard\Model\UserModel;
 use KanboardTests\units\Base;
 
-class ProcedureAuthorizationTest extends Base
+final class ProcedureAuthorizationTest extends Base
 {
     public function testUserSpecificProceduresAreDeniedWithApiCredentialsWhateverTheCase()
     {

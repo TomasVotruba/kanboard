@@ -7,7 +7,7 @@ use Kanboard\Core\User\GroupSync;
 use Kanboard\Model\GroupModel;
 use Kanboard\Model\GroupMemberModel;
 
-class GroupSyncTest extends Base
+final class GroupSyncTest extends Base
 {
     public function testAddGroups()
     {

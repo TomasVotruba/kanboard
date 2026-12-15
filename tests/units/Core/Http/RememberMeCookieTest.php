@@ -23,7 +23,7 @@ class RememberMeFunctionsProxy
 }
 
 #[\PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations]
-class RememberMeCookieTest extends Base
+final class RememberMeCookieTest extends Base
 {
     public static $functions;
 

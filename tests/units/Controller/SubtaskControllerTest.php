@@ -13,7 +13,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\UserModel;
 use KanboardTests\units\Base;
 
-class SubtaskControllerTest extends Base
+final class SubtaskControllerTest extends Base
 {
     public function testSaveWithAssigneeNotMemberOfTheProject()
     {

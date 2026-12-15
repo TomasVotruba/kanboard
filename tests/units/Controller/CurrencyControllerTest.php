@@ -7,7 +7,7 @@ use Kanboard\Core\Http\Request;
 use Kanboard\Core\Http\Response;
 use KanboardTests\units\Base;
 
-class CurrencyControllerTest extends Base
+final class CurrencyControllerTest extends Base
 {
     public function testChangingTheCurrencyDoesNotSaveOtherSettings()
     {

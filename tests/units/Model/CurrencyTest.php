@@ -5,7 +5,7 @@ namespace KanboardTests\units\Model;
 use KanboardTests\units\Base;
 use Kanboard\Model\CurrencyModel;
 
-class CurrencyTest extends Base
+final class CurrencyTest extends Base
 {
     public function testGetCurrencies()
     {

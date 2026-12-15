@@ -11,7 +11,7 @@ use Kanboard\Core\Template;
 use Kanboard\Model\TaskModel;
 use KanboardTests\units\Base;
 
-class ActionCreationControllerTest extends Base
+final class ActionCreationControllerTest extends Base
 {
     public function testSaveWithDestinationProjectNotAccessible()
     {

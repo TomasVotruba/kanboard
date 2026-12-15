@@ -11,7 +11,7 @@ use Kanboard\Model\TaskLinkModel;
 use Kanboard\Model\UserModel;
 use KanboardTests\units\Base;
 
-class TaskLinkProcedureTest extends Base
+final class TaskLinkProcedureTest extends Base
 {
     public function testGetAllTaskLinksHidesTasksOfInaccessibleProjectsForUsers()
     {

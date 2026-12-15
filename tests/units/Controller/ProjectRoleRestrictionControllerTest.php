@@ -11,7 +11,7 @@ use Kanboard\Model\ProjectRoleModel;
 use Kanboard\Model\ProjectRoleRestrictionModel;
 use KanboardTests\units\Base;
 
-class ProjectRoleRestrictionControllerTest extends Base
+final class ProjectRoleRestrictionControllerTest extends Base
 {
     public function testSave()
     {

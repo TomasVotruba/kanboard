@@ -9,7 +9,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\TaskFinderModel;
 use KanboardTests\units\Base;
 
-class SubtaskTimerMoveTaskColumnTest extends Base
+final class SubtaskTimerMoveTaskColumnTest extends Base
 {
     public function testCreateSubtaskWithoutChangingTaskEstimate()
     {

@@ -4,7 +4,7 @@ namespace KanboardTests\configtest;
 
 use PHPUnit\Framework\TestCase;
 
-class DefaultConfigFileTest extends TestCase
+final class DefaultConfigFileTest extends TestCase
 {
     public function testThatFileCanBeImported()
     {

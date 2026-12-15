@@ -7,7 +7,7 @@ use Kanboard\Model\GroupModel;
 use Kanboard\Model\UserModel;
 use Kanboard\Model\GroupMemberModel;
 
-class GroupMemberTest extends Base
+final class GroupMemberTest extends Base
 {
     public function testAddRemove()
     {

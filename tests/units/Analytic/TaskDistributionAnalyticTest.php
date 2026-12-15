@@ -7,7 +7,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Analytic\TaskDistributionAnalytic;
 
-class TaskDistributionAnalyticTest extends Base
+final class TaskDistributionAnalyticTest extends Base
 {
     public function testBuild()
     {

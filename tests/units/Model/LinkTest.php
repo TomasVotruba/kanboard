@@ -5,7 +5,7 @@ namespace KanboardTests\units\Model;
 use KanboardTests\units\Base;
 use Kanboard\Model\LinkModel;
 
-class LinkTest extends Base
+final class LinkTest extends Base
 {
     public function testCreateLink()
     {

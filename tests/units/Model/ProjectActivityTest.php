@@ -9,7 +9,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\ProjectActivityModel;
 use Kanboard\Model\ProjectModel;
 
-class ProjectActivityTest extends Base
+final class ProjectActivityTest extends Base
 {
     public function testCreation()
     {

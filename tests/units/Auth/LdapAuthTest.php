@@ -5,7 +5,7 @@ namespace KanboardTests\units\Auth;
 use KanboardTests\units\Base;
 use Kanboard\Auth\LdapAuth;
 
-class LdapAuthTest extends Base
+final class LdapAuthTest extends Base
 {
     public function testGetName()
     {

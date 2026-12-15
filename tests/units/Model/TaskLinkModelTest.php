@@ -14,7 +14,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\ProjectModel;
 use Kanboard\Model\UserModel;
 
-class TaskLinkModelTest extends Base
+final class TaskLinkModelTest extends Base
 {
     public function testGeyById()
     {

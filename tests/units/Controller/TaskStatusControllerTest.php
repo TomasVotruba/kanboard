@@ -16,7 +16,7 @@ use Kanboard\Model\TaskCreationModel;
 use Kanboard\Model\UserModel;
 use KanboardTests\units\Base;
 
-class TaskStatusControllerTest extends Base
+final class TaskStatusControllerTest extends Base
 {
     public function testCloseTaskAsProjectMember()
     {

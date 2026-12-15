@@ -7,7 +7,7 @@ use Kanboard\Helper\UrlHelper;
 use Kanboard\Model\ConfigModel;
 use Kanboard\Core\Http\Request;
 
-class UrlHelperTest extends Base
+final class UrlHelperTest extends Base
 {
     public function testPluginLink()
     {

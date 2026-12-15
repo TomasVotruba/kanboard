@@ -11,7 +11,7 @@ use Kanboard\Model\TaskFinderModel;
 use Kanboard\Model\TaskStatusModel;
 use Kanboard\Model\ProjectModel;
 
-class TaskStatusModelTest extends Base
+final class TaskStatusModelTest extends Base
 {
     public function testCloseBySwimlaneAndColumn()
     {

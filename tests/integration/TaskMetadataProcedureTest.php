@@ -2,7 +2,7 @@
 
 namespace KanboardTests\integration;
 
-class TaskMetadataProcedureTest extends BaseProcedureTest
+final class TaskMetadataProcedureTest extends BaseProcedureTest
 {
     protected $projectName = 'My project to test tasks metadata';
     protected $metaKey = 'MyTestMetaKey';

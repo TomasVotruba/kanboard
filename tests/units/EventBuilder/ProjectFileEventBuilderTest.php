@@ -7,7 +7,7 @@ use Kanboard\EventBuilder\ProjectFileEventBuilder;
 use Kanboard\Model\ProjectFileModel;
 use Kanboard\Model\ProjectModel;
 
-class ProjectFileEventBuilderTest extends Base
+final class ProjectFileEventBuilderTest extends Base
 {
     public function testWithMissingFile()
     {
