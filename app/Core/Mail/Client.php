@@ -66,13 +66,11 @@ class Client extends Base
      */
     public function getAuthorName()
     {
-        $author = 'Kanboard';
-
         if ($this->userSession->isLogged()) {
-            $author = e('%s via Kanboard', $this->helper->user->getFullname());
+            return e('%s via Kanboard', $this->helper->user->getFullname());
         }
 
-        return $author;
+        return 'Kanboard';
     }
 
     /**

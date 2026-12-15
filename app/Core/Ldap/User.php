@@ -66,13 +66,12 @@ class User
     public function find($query)
     {
         $this->query->execute($this->getBaseDn(), $query, $this->getAttributes());
-        $user = null;
 
         if ($this->query->hasResult()) {
-            $user = $this->build();
+            return $this->build();
         }
 
-        return $user;
+        return null;
     }
 
     /**

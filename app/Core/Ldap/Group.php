@@ -55,13 +55,12 @@ class Group
     public function find($query)
     {
         $this->query->execute($this->getBaseDn(), $query, $this->getAttributes());
-        $groups = [];
 
         if ($this->query->hasResult()) {
-            $groups = $this->build();
+            return $this->build();
         }
 
-        return $groups;
+        return [];
     }
 
     /**
