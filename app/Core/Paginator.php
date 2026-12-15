@@ -117,7 +117,7 @@ class Paginator
     /**
      * @var FormatterInterface
      */
-    protected $formatter = null;
+    protected $formatter;
 
     /**
      * Constructor
