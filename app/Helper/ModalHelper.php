@@ -20,7 +20,7 @@ class ModalHelper extends Base
             'cancelLabel' => t('cancel'),
             'color'       => $params['color'] ?? 'blue',
             'tabindex'    => $params['tabindex'] ?? null,
-            'disabled'    => isset($params['disabled']) ? true : false,
+            'disabled'    => isset($params['disabled']),
         ]);
     }
 
