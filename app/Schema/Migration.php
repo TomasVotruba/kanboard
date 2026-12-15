@@ -18,7 +18,7 @@ function migrate_default_swimlane(PDO $pdo): void
         $rq->execute([$project['default_swimlane'], $project['id']]);
 
         if ($rq->fetchColumn()) {
-            $project['default_swimlane'] = $project['default_swimlane'].' (Default swimlane)';
+            $project['default_swimlane'] .= ' (Default swimlane)';
         }
 
         // Create new default swimlane
