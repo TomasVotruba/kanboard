@@ -22,7 +22,7 @@ class InviteModel extends Base
      */
     const DURATION = 604800;
 
-    public function createInvites(array $emails, $projectId)
+    public function createInvites(array $emails, $projectId): int
     {
         $emails = array_unique($emails);
         $nb = 0;

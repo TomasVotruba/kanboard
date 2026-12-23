@@ -89,7 +89,7 @@ class Csv
      * @param  mixed $value
      * @return int
      */
-    public static function getBooleanValue($value)
+    public static function getBooleanValue($value): int
     {
         if (! empty($value)) {
             $value = trim(strtolower($value));

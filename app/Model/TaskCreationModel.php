@@ -19,7 +19,7 @@ class TaskCreationModel extends Base
      * @param  array    $values   Form values
      * @return integer
      */
-    public function create(array $values)
+    public function create(array $values): int
     {
         $position = empty($values['position']) ? 0 : $values['position'];
         $tags = [];

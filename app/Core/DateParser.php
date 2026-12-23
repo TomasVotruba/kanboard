@@ -197,7 +197,7 @@ class DateParser extends Base
      * @param  string   $format Date format
      * @return integer
      */
-    private function getValidDate($value, $format)
+    private function getValidDate($value, $format): int
     {
         $date = DateTime::createFromFormat($format, $value);
 
@@ -231,7 +231,7 @@ class DateParser extends Base
      * @access public
      * @return float
      */
-    public function getHours(DateTime $d1, DateTime $d2)
+    public function getHours(DateTime $d1, DateTime $d2): float
     {
         $seconds = abs($d1->getTimestamp() - $d2->getTimestamp());
         return round($seconds / 3600, 2);

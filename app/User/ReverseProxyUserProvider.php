@@ -77,7 +77,7 @@ class ReverseProxyUserProvider implements UserProviderInterface
      * @access public
      * @return integer
      */
-    public function getInternalId()
+    public function getInternalId(): int
     {
         return 0;
     }

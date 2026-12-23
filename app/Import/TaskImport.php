@@ -157,7 +157,7 @@ class TaskImport extends Base
      * @param  string $username
      * @return integer
      */
-    protected function getAssignableUserId($username)
+    protected function getAssignableUserId($username): int
     {
         $userId = (int) $this->userModel->getIdByUsername($username);
 

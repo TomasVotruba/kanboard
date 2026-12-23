@@ -43,7 +43,7 @@ class EventIteratorBuilder implements Iterator
     }
 
     #[\ReturnTypeWillChange]
-    public function key()
+    public function key(): int
     {
         return $this->position;
     }

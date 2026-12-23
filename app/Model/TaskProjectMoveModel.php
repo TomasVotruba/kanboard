@@ -55,7 +55,7 @@ class TaskProjectMoveModel extends TaskDuplicationModel
      * @param  integer $swimlane_id
      * @return integer
      */
-    protected function getBottomPosition($project_id, $column_id, $swimlane_id)
+    protected function getBottomPosition($project_id, $column_id, $swimlane_id): int
     {
         $result = $this->db->table(TaskModel::TABLE)
             ->eq('project_id', $project_id)
