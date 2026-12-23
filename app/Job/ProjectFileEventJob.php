@@ -31,7 +31,7 @@ class ProjectFileEventJob extends BaseJob
      * @param  int    $fileId
      * @param  string $eventName
      */
-    public function execute($fileId, $eventName)
+    public function execute($fileId, $eventName): void
     {
         $event = ProjectFileEventBuilder::getInstance($this->container)
             ->withFileId($fileId)

@@ -13,7 +13,7 @@ class ProjectStatusController extends BaseController
     /**
      * Enable a project (confirmation dialog box)
      */
-    public function confirmEnable()
+    public function confirmEnable(): void
     {
         $project = $this->getProject();
 
@@ -25,7 +25,7 @@ class ProjectStatusController extends BaseController
     /**
      * Enable the project
      */
-    public function enable()
+    public function enable(): void
     {
         $project = $this->getProject();
         $this->checkCSRFParam();
@@ -42,7 +42,7 @@ class ProjectStatusController extends BaseController
     /**
      * Disable a project (confirmation dialog box)
      */
-    public function confirmDisable()
+    public function confirmDisable(): void
     {
         $project = $this->getProject();
 
@@ -54,7 +54,7 @@ class ProjectStatusController extends BaseController
     /**
      * Disable a project
      */
-    public function disable()
+    public function disable(): void
     {
         $project = $this->getProject();
         $this->checkCSRFParam();
@@ -71,7 +71,7 @@ class ProjectStatusController extends BaseController
     /**
      * Remove a project (confirmation dialog box)
      */
-    public function confirmRemove()
+    public function confirmRemove(): void
     {
         $project = $this->getProject();
 
@@ -84,7 +84,7 @@ class ProjectStatusController extends BaseController
     /**
      * Remove a project
      */
-    public function remove()
+    public function remove(): void
     {
         $project = $this->getProject();
         $this->checkCSRFParam();

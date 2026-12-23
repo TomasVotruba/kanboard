@@ -15,7 +15,7 @@ class UserStatusController extends BaseController
      *
      * @access public
      */
-    public function confirmRemove()
+    public function confirmRemove(): void
     {
         $user = $this->getUser();
 
@@ -29,7 +29,7 @@ class UserStatusController extends BaseController
      *
      * @access public
      */
-    public function remove()
+    public function remove(): void
     {
         $user = $this->getUser();
         $this->checkCSRFParam();
@@ -48,7 +48,7 @@ class UserStatusController extends BaseController
      *
      * @access public
      */
-    public function confirmEnable()
+    public function confirmEnable(): void
     {
         $user = $this->getUser();
 
@@ -62,7 +62,7 @@ class UserStatusController extends BaseController
      *
      * @access public
      */
-    public function enable()
+    public function enable(): void
     {
         $user = $this->getUser();
         $this->checkCSRFParam();
@@ -81,7 +81,7 @@ class UserStatusController extends BaseController
      *
      * @access public
      */
-    public function confirmDisable()
+    public function confirmDisable(): void
     {
         $user = $this->getUser();
 
@@ -95,7 +95,7 @@ class UserStatusController extends BaseController
      *
      * @access public
      */
-    public function disable()
+    public function disable(): void
     {
         $user = $this->getUser();
         $this->checkCSRFParam();

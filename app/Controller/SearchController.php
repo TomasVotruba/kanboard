@@ -14,7 +14,7 @@ use Kanboard\Pagination\TaskPagination;
  */
 class SearchController extends BaseController
 {
-    public function index()
+    public function index(): void
     {
         $projects = $this->projectUserRoleModel->getActiveProjectsByUser($this->userSession->getId());
         $search = urldecode($this->request->getStringParam('search'));
@@ -52,7 +52,7 @@ class SearchController extends BaseController
         ]));
     }
 
-    public function activity()
+    public function activity(): void
     {
         $search = urldecode($this->request->getStringParam('search'));
         $events = $this->helper->projectActivity->searchEvents($search);

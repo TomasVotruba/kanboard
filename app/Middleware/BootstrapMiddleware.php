@@ -16,7 +16,7 @@ class BootstrapMiddleware extends BaseMiddleware
     /**
      * Execute middleware
      */
-    public function execute()
+    public function execute(): void
     {
         $this->sessionManager->open();
         $this->dispatcher->dispatch(new Event, 'app.bootstrap');

@@ -17,7 +17,7 @@ class PasswordResetController extends BaseController
      *
      * @throws \Kanboard\Core\Controller\BaseException
      */
-    public function create(array $values = [], array $errors = [])
+    public function create(array $values = [], array $errors = []): void
     {
         $this->checkActivation();
 
@@ -31,7 +31,7 @@ class PasswordResetController extends BaseController
     /**
      * Validate and send the email
      */
-    public function save()
+    public function save(): void
     {
         $this->checkActivation();
 
@@ -51,7 +51,7 @@ class PasswordResetController extends BaseController
      *
      * @throws \Kanboard\Core\Controller\BaseException
      */
-    public function change(array $values = [], array $errors = [])
+    public function change(array $values = [], array $errors = []): void
     {
         $this->checkActivation();
 

@@ -40,7 +40,7 @@ class CommentModel extends Base
      * @param  string|null $role
      * @return string[]
      */
-    public static function getVisibilitiesByRole($role)
+    public static function getVisibilitiesByRole($role): array
     {
         if ($role === Role::APP_ADMIN) {
             return [Role::APP_USER, Role::APP_MANAGER, Role::APP_ADMIN];

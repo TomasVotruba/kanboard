@@ -16,7 +16,7 @@ class UserImportController extends BaseController
     /**
      * Upload the file and ask settings
      */
-    public function show(array $values = [], array $errors = [])
+    public function show(array $values = [], array $errors = []): void
     {
         $this->response->html($this->template->render('user_import/show', [
             'values' => $values,
@@ -30,7 +30,7 @@ class UserImportController extends BaseController
     /**
      * Submit form
      */
-    public function save()
+    public function save(): void
     {
         $values = $this->request->getValues();
 
@@ -54,7 +54,7 @@ class UserImportController extends BaseController
      * Generate template
      *
      */
-    public function template()
+    public function template(): void
     {
         $this->response->withFileDownload('users.csv');
         $this->response->csv([$this->userImport->getColumnMapping()]);

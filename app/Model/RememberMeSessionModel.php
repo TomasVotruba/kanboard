@@ -69,7 +69,7 @@ class RememberMeSessionModel extends Base
      * @param  string   $user_agent  User Agent
      * @return array
      */
-    public function create($user_id, $ip, $user_agent)
+    public function create($user_id, $ip, $user_agent): array
     {
         $token = hash('sha256', $user_id.$user_agent.$ip.Token::getToken());
         $sequence = Token::getToken();

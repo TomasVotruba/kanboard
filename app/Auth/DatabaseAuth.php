@@ -112,7 +112,7 @@ class DatabaseAuth extends Base implements PasswordAuthenticationProviderInterfa
      * @access public
      * @param  string $username
      */
-    public function setUsername($username)
+    public function setUsername($username): void
     {
         $this->username = $username;
     }
@@ -123,7 +123,7 @@ class DatabaseAuth extends Base implements PasswordAuthenticationProviderInterfa
      * @access public
      * @param  string $password
      */
-    public function setPassword($password)
+    public function setPassword($password): void
     {
         $this->password = $password;
     }

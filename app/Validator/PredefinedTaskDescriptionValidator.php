@@ -7,7 +7,7 @@ use SimpleValidator\Validators;
 
 class PredefinedTaskDescriptionValidator extends BaseValidator
 {
-    public function validate(array $values)
+    public function validate(array $values): array
     {
         $v = new Validator($values, [
             new Validators\Required('title', t('This value is required')),

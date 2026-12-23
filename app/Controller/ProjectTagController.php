@@ -12,7 +12,7 @@ use Kanboard\Core\Controller\AccessForbiddenException;
  */
 class ProjectTagController extends BaseController
 {
-    public function index()
+    public function index(): void
     {
         $project = $this->getProject();
 
@@ -24,7 +24,7 @@ class ProjectTagController extends BaseController
         ]));
     }
 
-    public function create(array $values = [], array $errors = [])
+    public function create(array $values = [], array $errors = []): void
     {
         $project = $this->getProject();
 
@@ -36,7 +36,7 @@ class ProjectTagController extends BaseController
         ]));
     }
 
-    public function save()
+    public function save(): void
     {
         $project = $this->getProject();
         $values = $this->request->getValues();
@@ -57,7 +57,7 @@ class ProjectTagController extends BaseController
         }
     }
 
-    public function edit(array $values = [], array $errors = [])
+    public function edit(array $values = [], array $errors = []): void
     {
         $project = $this->getProject();
         $tag = $this->getProjectTag($project);
@@ -75,7 +75,7 @@ class ProjectTagController extends BaseController
         ]));
     }
 
-    public function update()
+    public function update(): void
     {
         $project = $this->getProject();
         $tag = $this->getProjectTag($project);
@@ -98,7 +98,7 @@ class ProjectTagController extends BaseController
         }
     }
 
-    public function confirm()
+    public function confirm(): void
     {
         $project = $this->getProject();
         $tag = $this->getProjectTag($project);
@@ -109,7 +109,7 @@ class ProjectTagController extends BaseController
         ]));
     }
 
-    public function remove()
+    public function remove(): void
     {
         $this->checkCSRFParam();
         $project = $this->getProject();
@@ -129,7 +129,7 @@ class ProjectTagController extends BaseController
      *
      * @return void
      */
-    public function confirmMakeGlobalTag()
+    public function confirmMakeGlobalTag(): void
     {
         $project = $this->getProject();
         $tag = $this->getProjectTag($project);
@@ -145,7 +145,7 @@ class ProjectTagController extends BaseController
      *
      * @return void
      */
-    public function makeGlobalTag()
+    public function makeGlobalTag(): void
     {
         $this->checkCSRFParam();
 

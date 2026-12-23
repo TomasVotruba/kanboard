@@ -12,7 +12,7 @@ use Kanboard\Core\Controller\PageNotFoundException;
  */
 class PredefinedTaskDescriptionController extends BaseController
 {
-    public function create(array $values = [], array $errors = [])
+    public function create(array $values = [], array $errors = []): void
     {
         $project = $this->getProject();
 
@@ -23,7 +23,7 @@ class PredefinedTaskDescriptionController extends BaseController
         ]));
     }
 
-    public function save()
+    public function save(): void
     {
         $project = $this->getProject();
         $values = $this->request->getValues();
@@ -43,7 +43,7 @@ class PredefinedTaskDescriptionController extends BaseController
         }
     }
 
-    public function edit(array $values = [], array $errors = [])
+    public function edit(array $values = [], array $errors = []): void
     {
         $project = $this->getProject();
         $template = $this->predefinedTaskDescriptionModel->getById($project['id'], $this->request->getIntegerParam('id'));
@@ -56,7 +56,7 @@ class PredefinedTaskDescriptionController extends BaseController
         ]));
     }
 
-    public function update()
+    public function update(): void
     {
         $project = $this->getProject();
         $template = $this->getTemplate($project);
@@ -77,7 +77,7 @@ class PredefinedTaskDescriptionController extends BaseController
         }
     }
 
-    public function confirm()
+    public function confirm(): void
     {
         $project = $this->getProject();
         $template = $this->getTemplate($project);
@@ -88,7 +88,7 @@ class PredefinedTaskDescriptionController extends BaseController
         ]));
     }
 
-    public function remove()
+    public function remove(): void
     {
         $this->checkCSRFParam();
         $project = $this->getProject();

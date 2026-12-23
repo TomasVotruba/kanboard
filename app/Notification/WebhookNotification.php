@@ -29,7 +29,7 @@ class WebhookNotification extends Base implements NotificationInterface
      * @access public
      * @param  string    $event_name
      */
-    public function notifyProject(array $project, $event_name, array $event_data)
+    public function notifyProject(array $project, $event_name, array $event_data): void
     {
         $url = $this->configModel->get('webhook_url');
         $token = $this->configModel->get('webhook_token');

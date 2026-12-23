@@ -39,7 +39,7 @@ class RememberMeCookie extends Base
      * @param  string   $value    Raw cookie data
      * @return array
      */
-    public function decode($value)
+    public function decode($value): array
     {
         list($token, $sequence) = explode('|', $value);
 

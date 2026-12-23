@@ -18,7 +18,7 @@ class BoardPopoverController extends BaseController
      *
      * @access public
      */
-    public function confirmCloseColumnTasks()
+    public function confirmCloseColumnTasks(): void
     {
         $project = $this->getProject();
         $column = $this->getColumn($project);
@@ -39,7 +39,7 @@ class BoardPopoverController extends BaseController
      *
      * @access public
      */
-    public function closeColumnTasks()
+    public function closeColumnTasks(): void
     {
         $project = $this->getProject();
         $values = $this->request->getValues();

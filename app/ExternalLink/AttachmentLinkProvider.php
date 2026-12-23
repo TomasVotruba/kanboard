@@ -59,7 +59,7 @@ class AttachmentLinkProvider extends BaseLinkProvider implements ExternalLinkPro
      * @access public
      * @return array
      */
-    public function getDependencies()
+    public function getDependencies(): array
     {
         return [
             'related' => t('Related'),

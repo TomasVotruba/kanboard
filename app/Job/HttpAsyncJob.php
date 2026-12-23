@@ -37,7 +37,7 @@ class HttpAsyncJob extends BaseJob
      * @param bool   $raiseForErrors
      * @param bool   $blockPrivateNetworks
      */
-    public function execute($method, $url, $content, array $headers, $raiseForErrors = false, $blockPrivateNetworks = false)
+    public function execute($method, $url, $content, array $headers, $raiseForErrors = false, $blockPrivateNetworks = false): void
     {
         $httpClient = $blockPrivateNetworks ? $this->httpClient->withPrivateNetworksBlocked() : $this->httpClient;
         $httpClient->doRequest($method, $url, $content, $headers, $raiseForErrors);

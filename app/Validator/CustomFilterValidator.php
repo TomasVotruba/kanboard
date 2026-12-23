@@ -40,7 +40,7 @@ class CustomFilterValidator extends BaseValidator
      * @param  array   $values           Form values
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    public function validateCreation(array $values)
+    public function validateCreation(array $values): array
     {
         $v = new Validator($values, $this->commonValidationRules());
 
@@ -57,7 +57,7 @@ class CustomFilterValidator extends BaseValidator
      * @param  array   $values           Form values
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    public function validateModification(array $values)
+    public function validateModification(array $values): array
     {
         $rules = [
             new Validators\Required('id', t('Field required')),

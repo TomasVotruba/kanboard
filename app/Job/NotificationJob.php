@@ -29,7 +29,7 @@ class NotificationJob extends BaseJob
      *
      * @param string $eventName
      */
-    public function execute(array $eventData, $eventName)
+    public function execute(array $eventData, $eventName): void
     {
         if (! empty($eventData['mention'])) {
             $this->userNotificationModel->sendUserNotification($eventData['mention'], $eventName, $eventData);

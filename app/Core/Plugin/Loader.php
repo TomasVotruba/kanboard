@@ -52,7 +52,7 @@ class Loader extends \Kanboard\Core\Base
      *
      * @access public
      */
-    public function scan()
+    public function scan(): void
     {
         if (file_exists(PLUGINS_DIR)) {
             $loader = new ClassLoader();
@@ -76,7 +76,7 @@ class Loader extends \Kanboard\Core\Base
      * @access public
      * @param  string $pluginName
      */
-    public function loadSchema($pluginName)
+    public function loadSchema($pluginName): void
     {
         if (SchemaHandler::hasSchema($pluginName)) {
             $schemaHandler = new SchemaHandler($this->container);
@@ -109,7 +109,7 @@ class Loader extends \Kanboard\Core\Base
      * @access public
      * @param  string $pluginName
      */
-    public function initializePlugin($pluginName)
+    public function initializePlugin($pluginName): void
     {
         try {
             $plugin = $this->loadPlugin($pluginName);

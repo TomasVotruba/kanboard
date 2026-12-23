@@ -20,7 +20,7 @@ class ProjectDuplicationModel extends Base
      * @access public
      * @return string[]
      */
-    public function getOptionalSelection()
+    public function getOptionalSelection(): array
     {
         return [
             'categoryModel',
@@ -40,7 +40,7 @@ class ProjectDuplicationModel extends Base
      * @access public
      * @return string[]
      */
-    public function getPossibleSelection()
+    public function getPossibleSelection(): array
     {
         return [
             'swimlaneModel',

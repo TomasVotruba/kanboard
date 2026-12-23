@@ -32,7 +32,7 @@ class UserMentionJob extends BaseJob
      * @param string       $text
      * @param string       $eventName
      */
-    public function execute($text, $eventName, array $eventData)
+    public function execute($text, $eventName, array $eventData): void
     {
         $event = new GenericEvent($eventData);
         $users = $this->getMentionedUsers($text);

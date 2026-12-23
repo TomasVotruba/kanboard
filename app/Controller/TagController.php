@@ -12,7 +12,7 @@ use Kanboard\Core\Controller\AccessForbiddenException;
  */
 class TagController extends BaseController
 {
-    public function index()
+    public function index(): void
     {
         $this->response->html($this->helper->layout->config('tag/index', [
             'tags' => $this->tagModel->getAllByProject(0),
@@ -21,7 +21,7 @@ class TagController extends BaseController
         ]));
     }
 
-    public function create(array $values = [], array $errors = [])
+    public function create(array $values = [], array $errors = []): void
     {
         if (empty($values)) {
             $values['project_id'] = 0;
@@ -34,7 +34,7 @@ class TagController extends BaseController
         ]));
     }
 
-    public function save()
+    public function save(): void
     {
         $values = $this->request->getValues();
         list($valid, $errors) = $this->tagValidator->validateCreation($values);
@@ -52,7 +52,7 @@ class TagController extends BaseController
         }
     }
 
-    public function edit(array $values = [], array $errors = [])
+    public function edit(array $values = [], array $errors = []): void
     {
         $tag_id = $this->request->getIntegerParam('tag_id');
         $tag = $this->tagModel->getById($tag_id);
@@ -69,7 +69,7 @@ class TagController extends BaseController
         ]));
     }
 
-    public function update()
+    public function update(): void
     {
         $tag_id = $this->request->getIntegerParam('tag_id');
         $tag = $this->tagModel->getById($tag_id);
@@ -93,7 +93,7 @@ class TagController extends BaseController
         }
     }
 
-    public function confirm()
+    public function confirm(): void
     {
         $tag_id = $this->request->getIntegerParam('tag_id');
         $tag = $this->tagModel->getById($tag_id);
@@ -103,7 +103,7 @@ class TagController extends BaseController
         ]));
     }
 
-    public function remove()
+    public function remove(): void
     {
         $this->checkCSRFParam();
         $tag_id = $this->request->getIntegerParam('tag_id');

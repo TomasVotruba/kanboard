@@ -21,7 +21,7 @@ class TaskViewController extends BaseController
      *
      * @access public
      */
-    public function readonly()
+    public function readonly(): void
     {
         $project = $this->projectModel->getByToken($this->request->getStringParam('token'));
 
@@ -66,7 +66,7 @@ class TaskViewController extends BaseController
      *
      * @access public
      */
-    public function show()
+    public function show(): void
     {
         $task = $this->getTask();
         $subtasks = $this->subtaskModel->getAll($task['id']);
@@ -91,7 +91,7 @@ class TaskViewController extends BaseController
      *
      * @access public
      */
-    public function analytics()
+    public function analytics(): void
     {
         $task = $this->getTask();
 
@@ -110,7 +110,7 @@ class TaskViewController extends BaseController
      *
      * @access public
      */
-    public function timetracking()
+    public function timetracking(): void
     {
         $task = $this->getTask();
 
@@ -136,7 +136,7 @@ class TaskViewController extends BaseController
      *
      * @access public
      */
-    public function transitions()
+    public function transitions(): void
     {
         $task = $this->getTask();
 

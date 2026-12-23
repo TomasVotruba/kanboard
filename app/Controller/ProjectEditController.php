@@ -15,7 +15,7 @@ class ProjectEditController extends BaseController
      *
      * @access public
      */
-    public function show(array $values = [], array $errors = [])
+    public function show(array $values = [], array $errors = []): void
     {
         $project = $this->getProject();
 

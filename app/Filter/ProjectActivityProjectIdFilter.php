@@ -19,7 +19,7 @@ class ProjectActivityProjectIdFilter extends BaseFilter implements FilterInterfa
      * @access public
      * @return string[]
      */
-    public function getAttributes()
+    public function getAttributes(): array
     {
         return ['project_id'];
     }

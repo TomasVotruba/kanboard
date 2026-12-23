@@ -15,7 +15,7 @@ class GroupModificationController extends BaseController
      *
      * @access public
      */
-    public function show(array $values = [], array $errors = [])
+    public function show(array $values = [], array $errors = []): void
     {
         if (empty($values)) {
             $values = $this->groupModel->getById($this->request->getIntegerParam('group_id'));

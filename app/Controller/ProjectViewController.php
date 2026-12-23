@@ -15,7 +15,7 @@ class ProjectViewController extends BaseController
      *
      * @access public
      */
-    public function show()
+    public function show(): void
     {
         $project = $this->getProject();
         $columns = $this->columnModel->getAllWithTaskCount($project['id']);
@@ -32,7 +32,7 @@ class ProjectViewController extends BaseController
      *
      * @access public
      */
-    public function share()
+    public function share(): void
     {
         $project = $this->getProject();
 
@@ -48,7 +48,7 @@ class ProjectViewController extends BaseController
      * @throws \Kanboard\Core\Controller\AccessForbiddenException
      * @throws \Kanboard\Core\Controller\PageNotFoundException
      */
-    public function updateSharing()
+    public function updateSharing(): void
     {
         $project = $this->getProject();
         $this->checkCSRFParam();
@@ -68,7 +68,7 @@ class ProjectViewController extends BaseController
      *
      * @access public
      */
-    public function integrations()
+    public function integrations(): void
     {
         $project = $this->getProject();
 
@@ -86,7 +86,7 @@ class ProjectViewController extends BaseController
      *
      * @throws \Kanboard\Core\Controller\PageNotFoundException
      */
-    public function updateIntegrations()
+    public function updateIntegrations(): void
     {
         $project = $this->getProject();
 
@@ -100,7 +100,7 @@ class ProjectViewController extends BaseController
      *
      * @access public
      */
-    public function notifications()
+    public function notifications(): void
     {
         $project = $this->getProject();
 
@@ -117,7 +117,7 @@ class ProjectViewController extends BaseController
      *
      * @throws \Kanboard\Core\Controller\PageNotFoundException
      */
-    public function updateNotifications()
+    public function updateNotifications(): void
     {
         $this->checkCSRFForm();
 
@@ -136,7 +136,7 @@ class ProjectViewController extends BaseController
      * @author Michael Lüpkes
      * @access public
      */
-    public function duplicate()
+    public function duplicate(): void
     {
         $project = $this->getProject();
 
@@ -149,7 +149,7 @@ class ProjectViewController extends BaseController
     /**
      * Do project duplication
      */
-    public function doDuplication()
+    public function doDuplication(): void
     {
         $this->checkCSRFForm();
 
@@ -174,7 +174,7 @@ class ProjectViewController extends BaseController
      * @throws \Kanboard\Core\Controller\AccessForbiddenException
      * @throws \Kanboard\Core\Controller\PageNotFoundException
      */
-    public function importTasks()
+    public function importTasks(): void
     {
         $project = $this->getProject();
 
@@ -204,7 +204,7 @@ class ProjectViewController extends BaseController
      * @throws \Kanboard\Core\Controller\AccessForbiddenException
      * @throws \Kanboard\Core\Controller\PageNotFoundException
      */
-    public function doTasksImport()
+    public function doTasksImport(): void
     {
         $this->checkCSRFForm();
 

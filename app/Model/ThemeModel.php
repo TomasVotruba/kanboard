@@ -18,7 +18,7 @@ class ThemeModel extends Base
      * @access public
      * @return array
      */
-    public function getThemes()
+    public function getThemes(): array
     {
         return [
             'light' => t('Light theme'),

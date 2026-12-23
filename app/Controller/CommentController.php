@@ -20,7 +20,7 @@ class CommentController extends BaseController
      * @throws AccessForbiddenException
      * @throws PageNotFoundException
      */
-    public function create(array $values = [], array $errors = [])
+    public function create(array $values = [], array $errors = []): void
     {
         $task = $this->getTask();
         $values['project_id'] = $task['project_id'];
@@ -37,7 +37,7 @@ class CommentController extends BaseController
      *
      * @access public
      */
-    public function save()
+    public function save(): void
     {
         $task = $this->getTask();
         $values = $this->request->getValues();
@@ -66,7 +66,7 @@ class CommentController extends BaseController
      * @throws AccessForbiddenException
      * @throws PageNotFoundException
      */
-    public function edit(array $values = [], array $errors = [])
+    public function edit(array $values = [], array $errors = []): void
     {
         $task = $this->getTask();
         $comment = $this->getComment($task);
@@ -90,7 +90,7 @@ class CommentController extends BaseController
      *
      * @access public
      */
-    public function update()
+    public function update(): void
     {
         $task = $this->getTask();
         $comment = $this->getComment($task);
@@ -121,7 +121,7 @@ class CommentController extends BaseController
      *
      * @access public
      */
-    public function confirm()
+    public function confirm(): void
     {
         $task = $this->getTask();
         $comment = $this->getComment($task);
@@ -138,7 +138,7 @@ class CommentController extends BaseController
      *
      * @access public
      */
-    public function remove()
+    public function remove(): void
     {
         $this->checkCSRFParam();
         $task = $this->getTask();
@@ -158,7 +158,7 @@ class CommentController extends BaseController
      *
      * @access public
      */
-    public function toggleSorting()
+    public function toggleSorting(): void
     {
         $this->checkReusableGETCSRFParam();
         $task = $this->getTask();

@@ -21,7 +21,7 @@ use PicoDb\Table;
  */
 class ICalendarController extends BaseController
 {
-    public function user()
+    public function user(): void
     {
         $token = $this->request->getStringParam('token');
         $user = $this->userModel->getByToken($token);
@@ -71,7 +71,7 @@ class ICalendarController extends BaseController
         $this->response->ical($formatter->format());
     }
 
-    public function project()
+    public function project(): void
     {
         $token = $this->request->getStringParam('token');
         $project = $this->projectModel->getByToken($token);

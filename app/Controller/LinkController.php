@@ -36,7 +36,7 @@ class LinkController extends BaseController
      *
      * @access public
      */
-    public function show()
+    public function show(): void
     {
         $this->response->html($this->helper->layout->config('link/show', [
             'links' => $this->linkModel->getMergedList(),
@@ -49,7 +49,7 @@ class LinkController extends BaseController
      *
      * @access public
      */
-    public function create(array $values = [], array $errors = [])
+    public function create(array $values = [], array $errors = []): void
     {
         $this->response->html($this->template->render('link/create', [
             'links'  => $this->linkModel->getMergedList(),
@@ -63,7 +63,7 @@ class LinkController extends BaseController
      *
      * @access public
      */
-    public function save()
+    public function save(): void
     {
         $values = $this->request->getValues();
         list($valid, $errors) = $this->linkValidator->validateCreation($values);
@@ -87,7 +87,7 @@ class LinkController extends BaseController
      * @access public
      * @throws PageNotFoundException
      */
-    public function edit(array $values = [], array $errors = [])
+    public function edit(array $values = [], array $errors = []): void
     {
         $link = $this->getLink();
         $link['label'] = t($link['label']);
@@ -105,7 +105,7 @@ class LinkController extends BaseController
      *
      * @access public
      */
-    public function update()
+    public function update(): void
     {
         $values = $this->request->getValues();
         list($valid, $errors) = $this->linkValidator->validateModification($values);
@@ -128,7 +128,7 @@ class LinkController extends BaseController
      *
      * @access public
      */
-    public function confirm()
+    public function confirm(): void
     {
         $link = $this->getLink();
 
@@ -142,7 +142,7 @@ class LinkController extends BaseController
      *
      * @access public
      */
-    public function remove()
+    public function remove(): void
     {
         $this->checkCSRFParam();
         $link = $this->getLink();

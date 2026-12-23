@@ -19,7 +19,7 @@ class GroupListController extends BaseController
      *
      * @access public
      */
-    public function index()
+    public function index(): void
     {
         $search = $this->request->getStringParam('search');
         $query = $this->groupModel->getQuery();
@@ -50,7 +50,7 @@ class GroupListController extends BaseController
      *
      * @access public
      */
-    public function users()
+    public function users(): void
     {
         $group_id = $this->request->getIntegerParam('group_id');
         $group = $this->groupModel->getById($group_id);
@@ -75,7 +75,7 @@ class GroupListController extends BaseController
      *
      * @access public
      */
-    public function associate(array $values = [], array $errors = [])
+    public function associate(array $values = [], array $errors = []): void
     {
         $group_id = $this->request->getIntegerParam('group_id');
         $group = $this->groupModel->getById($group_id);
@@ -118,7 +118,7 @@ class GroupListController extends BaseController
      *
      * @access public
      */
-    public function dissociate()
+    public function dissociate(): void
     {
         $group_id = $this->request->getIntegerParam('group_id');
         $user_id = $this->request->getIntegerParam('user_id');
@@ -136,7 +136,7 @@ class GroupListController extends BaseController
      *
      * @access public
      */
-    public function removeUser()
+    public function removeUser(): void
     {
         $this->checkCSRFParam();
         $group_id = $this->request->getIntegerParam('group_id');
@@ -156,7 +156,7 @@ class GroupListController extends BaseController
      *
      * @access public
      */
-    public function confirm()
+    public function confirm(): void
     {
         $group_id = $this->request->getIntegerParam('group_id');
         $group = $this->groupModel->getById($group_id);
@@ -171,7 +171,7 @@ class GroupListController extends BaseController
      *
      * @access public
      */
-    public function remove()
+    public function remove(): void
     {
         $this->checkCSRFParam();
         $group_id = $this->request->getIntegerParam('group_id');

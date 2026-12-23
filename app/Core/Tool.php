@@ -22,7 +22,7 @@ class Tool
      * @param  string $directory
      * @param  bool   $removeDirectory
      */
-    public static function removeAllFiles($directory, $removeDirectory = true)
+    public static function removeAllFiles($directory, $removeDirectory = true): void
     {
         $it = new RecursiveDirectoryIterator($directory, RecursiveDirectoryIterator::SKIP_DOTS);
         $files = new RecursiveIteratorIterator($it, RecursiveIteratorIterator::CHILD_FIRST);

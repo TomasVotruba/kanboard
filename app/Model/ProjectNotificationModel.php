@@ -20,7 +20,7 @@ class ProjectNotificationModel extends Base
      * @param  integer  $project_id
      * @param  string   $event_name
      */
-    public function sendNotifications($project_id, $event_name, array $event_data)
+    public function sendNotifications($project_id, $event_name, array $event_data): void
     {
         $project = $this->projectModel->getById($project_id);
         $types = $this->projectNotificationTypeModel->getHiddenTypes();
@@ -53,7 +53,7 @@ class ProjectNotificationModel extends Base
      * @access public
      * @param  integer   $project_id
      */
-    public function saveSettings($project_id, array $values)
+    public function saveSettings($project_id, array $values): void
     {
         $this->db->startTransaction();
 
@@ -70,7 +70,7 @@ class ProjectNotificationModel extends Base
      * @param  integer   $project_id
      * @return array
      */
-    public function readSettings($project_id)
+    public function readSettings($project_id): array
     {
         return [
             'notification_types' => $this->projectNotificationTypeModel->getSelectedTypes($project_id),

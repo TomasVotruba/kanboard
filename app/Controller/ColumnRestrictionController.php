@@ -17,7 +17,7 @@ class ColumnRestrictionController extends BaseController
      *
      * @throws AccessForbiddenException
      */
-    public function create(array $values = [], array $errors = [])
+    public function create(array $values = [], array $errors = []): void
     {
         $project = $this->getProject();
         $role_id = $this->request->getIntegerParam('role_id');
@@ -36,7 +36,7 @@ class ColumnRestrictionController extends BaseController
     /**
      * Save new column restriction
      */
-    public function save()
+    public function save(): void
     {
         $project = $this->getProject();
         $values = $this->request->getValues();
@@ -71,7 +71,7 @@ class ColumnRestrictionController extends BaseController
      *
      * @access public
      */
-    public function confirm()
+    public function confirm(): void
     {
         $project = $this->getProject();
         $restriction_id = $this->request->getIntegerParam('restriction_id');
@@ -87,7 +87,7 @@ class ColumnRestrictionController extends BaseController
      *
      * @access public
      */
-    public function remove()
+    public function remove(): void
     {
         $project = $this->getProject();
         $this->checkCSRFParam();

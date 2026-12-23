@@ -55,7 +55,7 @@ class Csv
      * @access public
      * @return array
      */
-    public static function getDelimiters()
+    public static function getDelimiters(): array
     {
         return [
             ',' => t('Comma'),
@@ -72,7 +72,7 @@ class Csv
      * @access public
      * @return array
      */
-    public static function getEnclosures()
+    public static function getEnclosures(): array
     {
         return [
             '"' => t('Double Quote'),
@@ -106,7 +106,7 @@ class Csv
      * @access public
      * @param  bool   $addBOM
      */
-    public static function output(array $rows, $addBOM = false)
+    public static function output(array $rows, $addBOM = false): void
     {
         $csv = new static;
         $csv->write('php://output', $rows, $addBOM);

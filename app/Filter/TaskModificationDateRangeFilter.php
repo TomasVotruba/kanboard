@@ -19,7 +19,7 @@ class TaskModificationDateRangeFilter extends BaseDateRangeFilter implements Fil
      * @access public
      * @return string[]
      */
-    public function getAttributes()
+    public function getAttributes(): array
     {
         return ['updatedRange', 'modifiedRange'];
     }

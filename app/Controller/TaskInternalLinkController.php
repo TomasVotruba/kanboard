@@ -21,7 +21,7 @@ class TaskInternalLinkController extends BaseController
      * @throws PageNotFoundException
      * @throws \Kanboard\Core\Controller\AccessForbiddenException
      */
-    public function create(array $values = [], array $errors = [])
+    public function create(array $values = [], array $errors = []): void
     {
         $task = $this->getTask();
 
@@ -85,7 +85,7 @@ class TaskInternalLinkController extends BaseController
      * @throws PageNotFoundException
      * @throws \Kanboard\Core\Controller\AccessForbiddenException
      */
-    public function edit(array $values = [], array $errors = [])
+    public function edit(array $values = [], array $errors = []): void
     {
         $task = $this->getTask();
         $task_link = $this->getInternalTaskLink($task);
@@ -142,7 +142,7 @@ class TaskInternalLinkController extends BaseController
      *
      * @access public
      */
-    public function confirm()
+    public function confirm(): void
     {
         $task = $this->getTask();
         $link = $this->getInternalTaskLink($task);
@@ -158,7 +158,7 @@ class TaskInternalLinkController extends BaseController
      *
      * @access public
      */
-    public function remove()
+    public function remove(): void
     {
         $this->checkCSRFParam();
         $task = $this->getTask();

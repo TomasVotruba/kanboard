@@ -27,7 +27,7 @@ class TaskOpen extends Base
      * @access public
      * @return array
      */
-    public function getCompatibleEvents()
+    public function getCompatibleEvents(): array
     {
         return [];
     }
@@ -38,7 +38,7 @@ class TaskOpen extends Base
      * @access public
      * @return array
      */
-    public function getActionRequiredParameters()
+    public function getActionRequiredParameters(): array
     {
         return [];
     }
@@ -49,7 +49,7 @@ class TaskOpen extends Base
      * @access public
      * @return string[]
      */
-    public function getEventRequiredParameters()
+    public function getEventRequiredParameters(): array
     {
         return ['task_id'];
     }

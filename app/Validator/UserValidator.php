@@ -20,7 +20,7 @@ class UserValidator extends BaseValidator
      * @access protected
      * @return array
      */
-    protected function commonValidationRules()
+    protected function commonValidationRules(): array
     {
         return [
             new Validators\MaxLength('username', t('The maximum length is %d characters', 191), 191),
@@ -41,7 +41,7 @@ class UserValidator extends BaseValidator
      * @param  array   $values           Form values
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    public function validateCreation(array $values)
+    public function validateCreation(array $values): array
     {
         $rules = [
             new Validators\Required('username', t('The username is required')),
@@ -66,7 +66,7 @@ class UserValidator extends BaseValidator
      * @param  array   $values           Form values
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    public function validateModification(array $values)
+    public function validateModification(array $values): array
     {
         $rules = [
             new Validators\Required('id', t('The user id is required')),
@@ -88,7 +88,7 @@ class UserValidator extends BaseValidator
      * @param  array   $values           Form values
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    public function validateApiModification(array $values)
+    public function validateApiModification(array $values): array
     {
         $rules = [
             new Validators\Required('id', t('The user id is required')),
@@ -109,7 +109,7 @@ class UserValidator extends BaseValidator
      * @param  array   $values           Form values
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    public function validatePasswordModification(array $values)
+    public function validatePasswordModification(array $values): array
     {
         $rules = [
             new Validators\Required('id', t('The user id is required')),

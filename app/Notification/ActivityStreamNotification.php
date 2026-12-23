@@ -29,7 +29,7 @@ class ActivityStreamNotification extends Base implements NotificationInterface
      * @access public
      * @param  string    $event_name
      */
-    public function notifyProject(array $project, $event_name, array $event_data)
+    public function notifyProject(array $project, $event_name, array $event_data): void
     {
         if ($this->userSession->isLogged()) {
             $this->projectActivityModel->createEvent(

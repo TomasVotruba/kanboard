@@ -32,7 +32,7 @@ class TaskImport extends Base
         return $this->nbImportedTasks;
     }
 
-    public function getColumnMapping()
+    public function getColumnMapping(): array
     {
         return [
             'reference'         => e('Reference'),
@@ -56,7 +56,7 @@ class TaskImport extends Base
         ];
     }
 
-    public function importTask(array $row, $lineNumber)
+    public function importTask(array $row, $lineNumber): void
     {
         $task = $this->prepareTask($row);
 

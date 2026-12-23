@@ -13,7 +13,7 @@ use SimpleValidator\Validators;
  */
 class ConfigValidator extends BaseValidator
 {
-    public function validate(array $values)
+    public function validate(array $values): array
     {
         $v = new Validator($values, [
             new Validators\URL('application_url', t('This URL is invalid')),

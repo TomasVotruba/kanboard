@@ -36,7 +36,7 @@ class JobHandler extends Base
      *
      * @access public
      */
-    public function executeJob(Job $job)
+    public function executeJob(Job $job): void
     {
         $payload = $job->getBody();
 

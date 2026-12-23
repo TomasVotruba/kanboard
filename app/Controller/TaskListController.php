@@ -19,7 +19,7 @@ class TaskListController extends BaseController
      *
      * @access public
      */
-    public function show()
+    public function show(): void
     {
         $project = $this->getProject();
         $search = $this->helper->projectHeader->getSearchQuery($project);

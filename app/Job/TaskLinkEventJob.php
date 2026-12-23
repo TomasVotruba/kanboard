@@ -31,7 +31,7 @@ class TaskLinkEventJob extends BaseJob
      * @param  int    $taskLinkId
      * @param  string $eventName
      */
-    public function execute($taskLinkId, $eventName)
+    public function execute($taskLinkId, $eventName): void
     {
         $event = TaskLinkEventBuilder::getInstance($this->container)
             ->withTaskLinkId($taskLinkId)

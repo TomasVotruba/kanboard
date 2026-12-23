@@ -6,7 +6,7 @@ use Kanboard\Core\Base;
 
 class TaskReorderModel extends Base
 {
-    public function reorderByTaskId($projectID, $swimlaneID, $columnID, $direction)
+    public function reorderByTaskId($projectID, $swimlaneID, $columnID, $direction): void
     {
         $this->db->startTransaction();
 
@@ -22,7 +22,7 @@ class TaskReorderModel extends Base
         $this->db->closeTransaction();
     }
 
-    public function reorderByPriority($projectID, $swimlaneID, $columnID, $direction)
+    public function reorderByPriority($projectID, $swimlaneID, $columnID, $direction): void
     {
         $this->db->startTransaction();
 
@@ -39,7 +39,7 @@ class TaskReorderModel extends Base
         $this->db->closeTransaction();
     }
 
-    public function reorderByAssigneeAndPriority($projectID, $swimlaneID, $columnID, $direction)
+    public function reorderByAssigneeAndPriority($projectID, $swimlaneID, $columnID, $direction): void
     {
         $this->db->startTransaction();
 
@@ -58,7 +58,7 @@ class TaskReorderModel extends Base
         $this->db->closeTransaction();
     }
 
-    public function reorderByAssignee($projectID, $swimlaneID, $columnID, $direction)
+    public function reorderByAssignee($projectID, $swimlaneID, $columnID, $direction): void
     {
         $this->db->startTransaction();
 
@@ -77,7 +77,7 @@ class TaskReorderModel extends Base
         $this->db->closeTransaction();
     }
 
-    public function reorderByDueDate($projectID, $swimlaneID, $columnID, $direction)
+    public function reorderByDueDate($projectID, $swimlaneID, $columnID, $direction): void
     {
         $this->db->startTransaction();
 

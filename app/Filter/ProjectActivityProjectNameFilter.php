@@ -19,7 +19,7 @@ class ProjectActivityProjectNameFilter extends BaseFilter implements FilterInter
      * @access public
      * @return string[]
      */
-    public function getAttributes()
+    public function getAttributes(): array
     {
         return ['project'];
     }

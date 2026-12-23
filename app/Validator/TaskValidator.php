@@ -50,7 +50,7 @@ class TaskValidator extends BaseValidator
         ];
     }
 
-    public function validateStartAndDueDate(array $values)
+    public function validateStartAndDueDate(array $values): array
     {
         if (!empty($values['date_started']) && !empty($values['date_due'])) {
             $startDate = $this->dateParser->getTimestamp($values['date_started']);
@@ -71,7 +71,7 @@ class TaskValidator extends BaseValidator
      * @param  array    $values           Form values
      * @return array    $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    public function validateAssignee(array $values)
+    public function validateAssignee(array $values): array
     {
         if (! empty($values['owner_id']) && (empty($values['project_id']) || ! $this->projectPermissionModel->isAssignable($values['project_id'], $values['owner_id']))) {
             return [false, ['owner_id' => [t('This user cannot be assigned to tasks of this project')]]];
@@ -87,7 +87,7 @@ class TaskValidator extends BaseValidator
      * @param  array    $values           Form values
      * @return array    $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    public function validateCreation(array $values)
+    public function validateCreation(array $values): array
     {
         $rules = [
             new Validators\Required('project_id', t('The project is required')),
@@ -116,7 +116,7 @@ class TaskValidator extends BaseValidator
      * @param  array    $values           Form values
      * @return array    $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    public function validateBulkCreation(array $values)
+    public function validateBulkCreation(array $values): array
     {
         $rules = [
             new Validators\Required('tasks', t('Field required')),
@@ -144,7 +144,7 @@ class TaskValidator extends BaseValidator
      * @param  array   $values           Form values
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    public function validateEditRecurrence(array $values)
+    public function validateEditRecurrence(array $values): array
     {
         $rules = [
             new Validators\Required('id', t('The id is required')),
@@ -166,7 +166,7 @@ class TaskValidator extends BaseValidator
      * @param  array   $values           Form values
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    public function validateModification(array $values)
+    public function validateModification(array $values): array
     {
         $rules = [
             new Validators\Required('id', t('The id is required')),
@@ -191,7 +191,7 @@ class TaskValidator extends BaseValidator
      * @param  array   $values           Form values
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    public function validateApiModification(array $values)
+    public function validateApiModification(array $values): array
     {
         $rules = [
             new Validators\Required('id', t('The id is required')),
@@ -215,7 +215,7 @@ class TaskValidator extends BaseValidator
      * @param  array   $values           Form values
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    public function validateProjectModification(array $values)
+    public function validateProjectModification(array $values): array
     {
         $rules = [
             new Validators\Required('id', t('The id is required')),
@@ -237,7 +237,7 @@ class TaskValidator extends BaseValidator
      * @param  array   $values           Required parameters to save an action
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    public function validateEmailCreation(array $values)
+    public function validateEmailCreation(array $values): array
     {
         $rules = [
             new Validators\Required('subject', t('This field is required')),

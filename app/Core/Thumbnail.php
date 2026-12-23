@@ -164,7 +164,7 @@ class Thumbnail
      *
      * @access public
      */
-    public function toOutput()
+    public function toOutput(): void
     {
         imagepng($this->dstImage, null, $this->compression);
     }

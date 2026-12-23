@@ -9,7 +9,7 @@ use Symfony\Component\EventDispatcher\EventSubscriberInterface;
 
 class ProjectModificationDateSubscriber extends BaseSubscriber implements EventSubscriberInterface
 {
-    public static function getSubscribedEvents()
+    public static function getSubscribedEvents(): array
     {
         return [
             TaskModel::EVENT_CREATE_UPDATE    => 'execute',
@@ -25,7 +25,7 @@ class ProjectModificationDateSubscriber extends BaseSubscriber implements EventS
         ];
     }
 
-    public function execute(GenericEvent $event)
+    public function execute(GenericEvent $event): void
     {
         $this->logger->debug('Subscriber executed: '.__METHOD__);
         $this->projectModel->updateModificationDate($event['task']['project_id']);

@@ -19,7 +19,7 @@ class GroupSync extends Base
      * @param  integer  $userId
      * @param  string[] $externalGroupIds
      */
-    public function synchronize($userId, array $externalGroupIds)
+    public function synchronize($userId, array $externalGroupIds): void
     {
         $userGroups = $this->groupMemberModel->getGroups($userId);
         $this->addGroups($userId, $userGroups, $externalGroupIds);

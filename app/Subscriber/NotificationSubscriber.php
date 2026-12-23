@@ -12,7 +12,7 @@ use Symfony\Component\EventDispatcher\EventSubscriberInterface;
 
 class NotificationSubscriber extends BaseSubscriber implements EventSubscriberInterface
 {
-    public static function getSubscribedEvents()
+    public static function getSubscribedEvents(): array
     {
         return [
             TaskModel::EVENT_USER_MENTION      => 'handleEvent',
@@ -39,7 +39,7 @@ class NotificationSubscriber extends BaseSubscriber implements EventSubscriberIn
         ];
     }
 
-    public function handleEvent(GenericEvent $event, $eventName)
+    public function handleEvent(GenericEvent $event, $eventName): void
     {
         $this->logger->debug('Subscriber executed: ' . __METHOD__);
         $this->queueManager->push($this->notificationJob->withParams($event, $eventName));

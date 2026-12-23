@@ -22,7 +22,7 @@ class UserApiAccessController extends BaseController
         ]));
     }
 
-    public function generate()
+    public function generate(): void
     {
         $user = $this->getUser();
         $this->checkCSRFParam();
@@ -35,7 +35,7 @@ class UserApiAccessController extends BaseController
         $this->renderResponse($user);
     }
 
-    public function remove()
+    public function remove(): void
     {
         $user = $this->getUser();
         $this->checkCSRFParam();

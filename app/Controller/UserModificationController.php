@@ -43,7 +43,7 @@ class UserModificationController extends BaseController
     /**
      * Save user information
      */
-    public function save()
+    public function save(): void
     {
         $user = $this->getUser();
         $values = $this->request->getValues();

@@ -40,7 +40,7 @@ class WebLinkProvider extends BaseLinkProvider implements ExternalLinkProviderIn
      * @access public
      * @return array
      */
-    public function getDependencies()
+    public function getDependencies(): array
     {
         return [
             'related' => t('Related'),

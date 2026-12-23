@@ -15,7 +15,7 @@ class ProjectRoleController extends BaseController
     /**
      * Show roles and permissions
      */
-    public function show()
+    public function show(): void
     {
         $project = $this->getProject();
 
@@ -31,7 +31,7 @@ class ProjectRoleController extends BaseController
      *
      * @throws AccessForbiddenException
      */
-    public function create(array $values = [], array $errors = [])
+    public function create(array $values = [], array $errors = []): void
     {
         $project = $this->getProject();
 
@@ -45,7 +45,7 @@ class ProjectRoleController extends BaseController
     /**
      * Save new role
      */
-    public function save()
+    public function save(): void
     {
         $project = $this->getProject();
         $values = $this->request->getValues();
@@ -72,7 +72,7 @@ class ProjectRoleController extends BaseController
      *
      * @throws AccessForbiddenException
      */
-    public function edit(array $values = [], array $errors = [])
+    public function edit(array $values = [], array $errors = []): void
     {
         $project = $this->getProject();
         $role = $this->getRole($project['id']);
@@ -92,7 +92,7 @@ class ProjectRoleController extends BaseController
     /**
      * Update role
      */
-    public function update()
+    public function update(): void
     {
         $project = $this->getProject();
         $role = $this->getRole($project['id']);
@@ -119,7 +119,7 @@ class ProjectRoleController extends BaseController
      *
      * @access public
      */
-    public function confirm()
+    public function confirm(): void
     {
         $project = $this->getProject();
         $role = $this->getRole($project['id']);
@@ -135,7 +135,7 @@ class ProjectRoleController extends BaseController
      *
      * @access public
      */
-    public function remove()
+    public function remove(): void
     {
         $project = $this->getProject();
         $this->checkCSRFParam();

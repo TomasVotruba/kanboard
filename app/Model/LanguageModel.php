@@ -20,7 +20,7 @@ class LanguageModel extends Base
      * @access public
      * @return string[]
      */
-    public static function getCodes()
+    public static function getCodes(): array
     {
         return [
             'id_ID',
@@ -233,7 +233,7 @@ class LanguageModel extends Base
      *
      * @access public
      */
-    public function loadCurrentLanguage()
+    public function loadCurrentLanguage(): void
     {
         Translator::load($this->getCurrentLanguage());
     }

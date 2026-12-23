@@ -6,7 +6,7 @@ use Kanboard\Core\Controller\AccessForbiddenException;
 
 class TaskReorderController extends BaseController
 {
-    public function reorderColumn()
+    public function reorderColumn(): void
     {
         $this->checkCSRFParam();
         $project = $this->getProject();

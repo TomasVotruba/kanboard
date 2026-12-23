@@ -17,7 +17,7 @@ class ActionCreationController extends BaseController
      *
      * @access public
      */
-    public function create()
+    public function create(): void
     {
         $project = $this->getProject();
 
@@ -56,7 +56,7 @@ class ActionCreationController extends BaseController
      *
      * @access public
      */
-    public function params()
+    public function params(): void
     {
         $project = $this->getProject();
         $values = $this->request->getValues();
@@ -104,7 +104,7 @@ class ActionCreationController extends BaseController
      *
      * @access public
      */
-    public function save()
+    public function save(): void
     {
         $this->doCreation($this->getProject(), $this->request->getValues());
     }

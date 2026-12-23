@@ -15,7 +15,7 @@ use Kanboard\Notification\WebNotification;
  */
 class UserInviteController extends BaseController
 {
-    public function show(array $values = [], array $errors = [])
+    public function show(array $values = [], array $errors = []): void
     {
         $this->response->html($this->template->render('user_invite/show', [
             'projects' => $this->projectModel->getList(),
@@ -24,7 +24,7 @@ class UserInviteController extends BaseController
         ]));
     }
 
-    public function save()
+    public function save(): void
     {
         $values = $this->request->getValues();
 
@@ -37,7 +37,7 @@ class UserInviteController extends BaseController
         $this->response->redirect($this->helper->url->to('UserListController', 'show'));
     }
 
-    public function signup(array $values = [], array $errors = [])
+    public function signup(array $values = [], array $errors = []): void
     {
         $invite = $this->getInvite();
 
@@ -53,7 +53,7 @@ class UserInviteController extends BaseController
         ]));
     }
 
-    public function register()
+    public function register(): void
     {
         $invite = $this->getInvite();
 

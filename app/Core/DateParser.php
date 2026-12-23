@@ -54,7 +54,7 @@ class DateParser extends Base
      * @access public
      * @return string[]
      */
-    public function getTimeFormats()
+    public function getTimeFormats(): array
     {
         return [
             'H:i',
@@ -153,7 +153,7 @@ class DateParser extends Base
      * @access public
      * @return array
      */
-    public function getParserFormats()
+    public function getParserFormats(): array
     {
         return [
             $this->getUserDateFormat(),

@@ -77,7 +77,7 @@ class Logger extends AbstractLogger implements LoggerAwareInterface
      *
      * @param mixed $variable
      */
-    public function dump($variable)
+    public function dump($variable): void
     {
         foreach ($this->loggers as $logger) {
             if ($this->getLevelPriority(LogLevel::DEBUG) >= $this->getLevelPriority($logger->getLevel())) {

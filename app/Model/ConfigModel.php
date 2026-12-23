@@ -92,7 +92,7 @@ class ConfigModel extends SettingModel
      * @access public
      * @return array
      */
-    public function getDatabaseOptions()
+    public function getDatabaseOptions(): array
     {
         if (DB_DRIVER === 'sqlite') {
             return [
@@ -123,7 +123,7 @@ class ConfigModel extends SettingModel
      *
      * @access public
      */
-    public function generateMissingTokens()
+    public function generateMissingTokens(): void
     {
         $generated = false;
 

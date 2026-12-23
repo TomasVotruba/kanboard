@@ -17,7 +17,7 @@ class CaptchaController extends BaseController
      *
      * @access public
      */
-    public function image()
+    public function image(): void
     {
         $captcha = new Captcha;
         $phrase = $captcha->generatePhrase();

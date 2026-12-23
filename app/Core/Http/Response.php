@@ -208,7 +208,7 @@ class Response extends Base
      *
      * @access public
      */
-    public function send()
+    public function send(): void
     {
         $this->responseSent = true;
 
@@ -232,7 +232,7 @@ class Response extends Base
      * @access public
      * @param  integer $statusCode
      */
-    public function status($statusCode)
+    public function status($statusCode): void
     {
         $this->withStatusCode($statusCode);
         $this->send();
@@ -245,7 +245,7 @@ class Response extends Base
      * @param  string   $url   Redirection URL
      * @param  boolean  $self  If Ajax request and true: refresh the current page
      */
-    public function redirect($url, $self = false)
+    public function redirect($url, $self = false): void
     {
         if ($this->request->isAjax()) {
             $this->withHeader('X-Ajax-Redirect', $self ? 'self' : $url);
@@ -263,7 +263,7 @@ class Response extends Base
      * @param  string  $data
      * @param  integer $statusCode
      */
-    public function html($data, $statusCode = 200)
+    public function html($data, $statusCode = 200): void
     {
         $this->withStatusCode($statusCode);
         $this->withContentType('text/html; charset=utf-8');
@@ -278,7 +278,7 @@ class Response extends Base
      * @param  string   $data
      * @param  integer  $statusCode
      */
-    public function text($data, $statusCode = 200)
+    public function text($data, $statusCode = 200): void
     {
         $this->withStatusCode($statusCode);
         $this->withContentType('text/plain; charset=utf-8');
@@ -293,7 +293,7 @@ class Response extends Base
      * @param  array  $data    Data to serialize in csv
      * @param  bool   $addBOM  Add BOM header
      */
-    public function csv(array $data, $addBOM = false)
+    public function csv(array $data, $addBOM = false): void
     {
         $this->withoutCache();
         $this->withContentType('text/csv; charset=utf-8');
@@ -308,7 +308,7 @@ class Response extends Base
      * @param  array    $data         Data to serialize in json
      * @param  integer  $statusCode   HTTP status code
      */
-    public function json(array $data, $statusCode = 200)
+    public function json(array $data, $statusCode = 200): void
     {
         $this->withStatusCode($statusCode);
         $this->withContentType('application/json');
@@ -324,7 +324,7 @@ class Response extends Base
      * @param  string   $data
      * @param  integer  $statusCode
      */
-    public function xml($data, $statusCode = 200)
+    public function xml($data, $statusCode = 200): void
     {
         $this->withStatusCode($statusCode);
         $this->withContentType('text/xml; charset=utf-8');
@@ -340,7 +340,7 @@ class Response extends Base
      * @param  string  $data
      * @param  integer $statusCode
      */
-    public function js($data, $statusCode = 200)
+    public function js($data, $statusCode = 200): void
     {
         $this->withStatusCode($statusCode);
         $this->withContentType('text/javascript; charset=utf-8');
@@ -355,7 +355,7 @@ class Response extends Base
      * @param  string  $data
      * @param  integer $statusCode
      */
-    public function css($data, $statusCode = 200)
+    public function css($data, $statusCode = 200): void
     {
         $this->withStatusCode($statusCode);
         $this->withContentType('text/css; charset=utf-8');
@@ -370,7 +370,7 @@ class Response extends Base
      * @param  string  $data
      * @param  integer $statusCode
      */
-    public function binary($data, $statusCode = 200)
+    public function binary($data, $statusCode = 200): void
     {
         $this->withStatusCode($statusCode);
         $this->withoutCache();
@@ -387,7 +387,7 @@ class Response extends Base
      * @param  string  $data
      * @param  integer $statusCode
      */
-    public function ical($data, $statusCode = 200)
+    public function ical($data, $statusCode = 200): void
     {
         $this->withStatusCode($statusCode);
         $this->withContentType('text/calendar; charset=utf-8');
@@ -402,7 +402,7 @@ class Response extends Base
      * @param  string  $data
      * @param  integer $statusCode
      */
-    public function pdf($data, int $statusCode = 200, string $fileName = "")
+    public function pdf($data, int $statusCode = 200, string $fileName = ""): void
     {
         $this->withStatusCode($statusCode);
         $this->withContentType('application/pdf');

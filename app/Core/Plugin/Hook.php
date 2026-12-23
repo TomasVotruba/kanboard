@@ -24,7 +24,7 @@ class Hook
      * @param  string   $hook
      * @param  mixed    $value
      */
-    public function on($hook, $value)
+    public function on($hook, $value): void
     {
         $this->hooks[$hook] ??= [];
 

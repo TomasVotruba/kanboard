@@ -17,7 +17,7 @@ class ProjectCreationController extends BaseController
      *
      * @access public
      */
-    public function create(array $values = [], array $errors = [])
+    public function create(array $values = [], array $errors = []): void
     {
         $is_private = isset($values['is_private']) && $values['is_private'] == 1;
         $projects_list = [0 => t('Do not duplicate anything')] + $this->projectUserRoleModel->getActiveProjectsByUser($this->userSession->getId());
@@ -36,7 +36,7 @@ class ProjectCreationController extends BaseController
      *
      * @access public
      */
-    public function createPrivate(array $values = [], array $errors = [])
+    public function createPrivate(array $values = [], array $errors = []): void
     {
         $this->checkPrivateProjectCreationAllowed();
 

@@ -23,7 +23,7 @@ class ProcedureAuthorization extends Base
         'getMyOverdueTasks',
     ];
 
-    public function check($procedure)
+    public function check($procedure): void
     {
         $userSpecificProcedures = array_map('strtolower', $this->userSpecificProcedures);
 

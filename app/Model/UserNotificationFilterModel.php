@@ -35,7 +35,7 @@ class UserNotificationFilterModel extends Base
      * @access public
      * @return array
      */
-    public function getFilters()
+    public function getFilters(): array
     {
         return [
             self::FILTER_NONE => t('All tasks'),

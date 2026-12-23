@@ -19,7 +19,7 @@ class BoardViewController extends BaseController
      *
      * @access public
      */
-    public function readonly()
+    public function readonly(): void
     {
         $token = $this->request->getStringParam('token');
         $project = $this->projectModel->getByToken($token);
@@ -53,7 +53,7 @@ class BoardViewController extends BaseController
      *
      * @access public
      */
-    public function show()
+    public function show(): void
     {
         $project = $this->getProject();
         $search = $this->helper->projectHeader->getSearchQuery($project);

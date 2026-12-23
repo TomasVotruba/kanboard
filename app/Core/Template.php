@@ -88,7 +88,7 @@ class Template
      * @param  string  $original_template
      * @param  string  $new_template
      */
-    public function setTemplateOverride($original_template, $new_template)
+    public function setTemplateOverride($original_template, $new_template): void
     {
         $this->overrides[$original_template] = $new_template;
     }

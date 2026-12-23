@@ -152,7 +152,7 @@ class ActionManager extends Base
      *
      * @access public
      */
-    public function removeEvents()
+    public function removeEvents(): void
     {
         foreach ($this->dispatcher->getListeners() as $eventName => $listeners) {
             foreach ($listeners as $listener) {

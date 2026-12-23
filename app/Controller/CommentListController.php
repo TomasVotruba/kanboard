@@ -12,7 +12,7 @@ use Kanboard\Model\UserMetadataModel;
  */
 class CommentListController extends BaseController
 {
-    public function show()
+    public function show(): void
     {
         $task = $this->getTask();
         $commentSortingDirection = $this->userMetadataCacheDecorator->get(UserMetadataModel::KEY_COMMENT_SORTING_DIRECTION, 'ASC');
@@ -24,7 +24,7 @@ class CommentListController extends BaseController
         ]));
     }
 
-    public function save()
+    public function save(): void
     {
         $task = $this->getTask();
         $values = $this->request->getValues();
@@ -40,7 +40,7 @@ class CommentListController extends BaseController
         $this->show();
     }
 
-    public function toggleSorting()
+    public function toggleSorting(): void
     {
         $this->checkReusableGETCSRFParam();
         $this->helper->comment->toggleSorting();

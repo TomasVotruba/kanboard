@@ -19,7 +19,7 @@ class ProjectGroupRoleProjectFilter extends BaseFilter implements FilterInterfac
      * @access public
      * @return string[]
      */
-    public function getAttributes()
+    public function getAttributes(): array
     {
         return [];
     }

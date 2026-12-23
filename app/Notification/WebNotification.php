@@ -26,7 +26,7 @@ class WebNotification extends Base implements NotificationInterface
      * @access public
      * @param  string    $event_name
      */
-    public function notifyUser(array $user, $event_name, array $event_data)
+    public function notifyUser(array $user, $event_name, array $event_data): void
     {
         $this->userUnreadNotificationModel->create($user['id'], $event_name, $event_data);
     }

@@ -21,7 +21,7 @@ class CommentValidator extends BaseValidator
      * @param  array   $values           Required parameters to save an action
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    public function validateEmailCreation(array $values)
+    public function validateEmailCreation(array $values): array
     {
         $rules = [
             new Validators\Required('task_id', t('This value is required')),
@@ -47,7 +47,7 @@ class CommentValidator extends BaseValidator
      * @param  array   $values           Required parameters to save an action
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    public function validateCreation(array $values)
+    public function validateCreation(array $values): array
     {
         $rules = [
             new Validators\Required('task_id', t('This value is required')),
@@ -70,7 +70,7 @@ class CommentValidator extends BaseValidator
      * @param  array   $values           Required parameters to save an action
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    public function validateModification(array $values)
+    public function validateModification(array $values): array
     {
         $rules = [
             new Validators\Required('id', t('This value is required')),

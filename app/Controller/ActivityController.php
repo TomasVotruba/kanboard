@@ -15,7 +15,7 @@ class ActivityController extends BaseController
      *
      * @access public
      */
-    public function user()
+    public function user(): void
     {
         $user = $this->getUser();
 
@@ -31,7 +31,7 @@ class ActivityController extends BaseController
      *
      * @access public
      */
-    public function project()
+    public function project(): void
     {
         $project = $this->getProject();
 
@@ -47,7 +47,7 @@ class ActivityController extends BaseController
      *
      * @access public
      */
-    public function task()
+    public function task(): void
     {
         $task = $this->getTask();
 

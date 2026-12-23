@@ -19,7 +19,7 @@ class TaskCreationDateRangeFilter extends BaseDateRangeFilter implements FilterI
      * @access public
      * @return string[]
      */
-    public function getAttributes()
+    public function getAttributes(): array
     {
         return ['createdRange'];
     }

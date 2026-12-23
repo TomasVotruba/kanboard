@@ -21,7 +21,7 @@ class LdapUserPhotoSubscriber extends BaseSubscriber implements EventSubscriberI
      * @access public
      * @return array
      */
-    public static function getSubscribedEvents()
+    public static function getSubscribedEvents(): array
     {
         return [
             UserProfile::EVENT_USER_PROFILE_AFTER_SYNC => 'syncUserPhoto',
@@ -33,7 +33,7 @@ class LdapUserPhotoSubscriber extends BaseSubscriber implements EventSubscriberI
      *
      * @access public
      */
-    public function syncUserPhoto(UserProfileSyncEvent $event)
+    public function syncUserPhoto(UserProfileSyncEvent $event): void
     {
         if (is_a($event->getUser(), 'Kanboard\User\LdapUserProvider')) {
             $profile = $event->getProfile();

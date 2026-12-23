@@ -8,7 +8,7 @@ use Symfony\Component\EventDispatcher\EventSubscriberInterface;
 
 class ProjectDailySummarySubscriber extends BaseSubscriber implements EventSubscriberInterface
 {
-    public static function getSubscribedEvents()
+    public static function getSubscribedEvents(): array
     {
         return [
             TaskModel::EVENT_CREATE_UPDATE => 'execute',
@@ -19,7 +19,7 @@ class ProjectDailySummarySubscriber extends BaseSubscriber implements EventSubsc
         ];
     }
 
-    public function execute(TaskEvent $event)
+    public function execute(TaskEvent $event): void
     {
         $this->logger->debug('Subscriber executed: '.__METHOD__);
         $this->queueManager->push($this->projectMetricJob->withParams($event['task']['project_id']));

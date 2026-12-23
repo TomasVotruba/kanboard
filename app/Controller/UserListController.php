@@ -17,7 +17,7 @@ class UserListController extends BaseController
      *
      * @access public
      */
-    public function show()
+    public function show(): void
     {
         $paginator = $this->userPagination->getListingPaginator();
 
@@ -33,7 +33,7 @@ class UserListController extends BaseController
      *
      * @access public
      */
-    public function search()
+    public function search(): void
     {
         $search = $this->request->getStringParam('search');
         $paginator = $this->userPagination->getListingPaginator();

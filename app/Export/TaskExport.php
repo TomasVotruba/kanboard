@@ -134,7 +134,7 @@ class TaskExport extends Base
      * @access protected
      * @return string[]
      */
-    protected function getColumns()
+    protected function getColumns(): array
     {
         return [
             e('Task Id'),

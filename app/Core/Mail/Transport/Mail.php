@@ -28,7 +28,7 @@ class Mail extends Base implements ClientInterface
      * @param  string $authorName
      * @param  string $authorEmail
      */
-    public function sendEmail($recipientEmail, $recipientName, $subject, $html, $authorName, $authorEmail = '')
+    public function sendEmail($recipientEmail, $recipientName, $subject, $html, $authorName, $authorEmail = ''): void
     {
         try {
             $message = Swift_Message::newInstance()

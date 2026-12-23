@@ -37,7 +37,7 @@ class TaskModificationController extends BaseController
         'external_uri',
     ];
 
-    public function assignToMe()
+    public function assignToMe(): void
     {
         $this->checkReusableGETCSRFParam();
         $task = $this->getTask();
@@ -60,7 +60,7 @@ class TaskModificationController extends BaseController
      *
      * @access public
      */
-    public function start()
+    public function start(): void
     {
         $this->checkReusableGETCSRFParam();
         $task = $this->getTask();
@@ -101,7 +101,7 @@ class TaskModificationController extends BaseController
      * @throws \Kanboard\Core\Controller\AccessForbiddenException
      * @throws \Kanboard\Core\Controller\PageNotFoundException
      */
-    public function edit(array $values = [], array $errors = [])
+    public function edit(array $values = [], array $errors = []): void
     {
         $task = $this->getTask();
 
@@ -156,7 +156,7 @@ class TaskModificationController extends BaseController
      *
      * @access public
      */
-    public function update()
+    public function update(): void
     {
         $task = $this->getTask();
         $values = $this->request->getValues();

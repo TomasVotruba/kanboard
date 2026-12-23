@@ -51,7 +51,7 @@ class SubtaskExport extends Base
      * @access public
      * @return string[]
      */
-    public function getColumns()
+    public function getColumns(): array
     {
         return [
             e('Subtask Id'),

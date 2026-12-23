@@ -13,7 +13,7 @@ use Kanboard\Model\TaskModel;
  */
 class TaskMovePositionController extends BaseController
 {
-    public function show()
+    public function show(): void
     {
         $task = $this->getTask();
 
@@ -30,7 +30,7 @@ class TaskMovePositionController extends BaseController
         ]));
     }
 
-    public function save()
+    public function save(): void
     {
         $this->checkReusableGETCSRFParam();
         $task = $this->getTask();

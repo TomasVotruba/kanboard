@@ -15,7 +15,7 @@ class DashboardController extends BaseController
      *
      * @access public
      */
-    public function show()
+    public function show(): void
     {
         $user = $this->getUser();
 
@@ -32,7 +32,7 @@ class DashboardController extends BaseController
      *
      * @access public
      */
-    public function tasks()
+    public function tasks(): void
     {
         $user = $this->getUser();
 
@@ -48,7 +48,7 @@ class DashboardController extends BaseController
      *
      * @access public
      */
-    public function subtasks()
+    public function subtasks(): void
     {
         $user = $this->getUser();
 
@@ -65,7 +65,7 @@ class DashboardController extends BaseController
      *
      * @access public
      */
-    public function projects()
+    public function projects(): void
     {
         $user = $this->getUser();
 

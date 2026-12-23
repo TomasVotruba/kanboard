@@ -27,7 +27,7 @@ class AuthenticationMiddleware extends Base implements MiddlewareInterface
      * @throws AccessDeniedException
      * @throws AuthenticationFailureException
      */
-    public function execute($username, $password, $procedureName)
+    public function execute($username, $password, $procedureName): void
     {
         $this->dispatcher->dispatch(new Event, 'app.bootstrap');
         session_set('scope', 'API');

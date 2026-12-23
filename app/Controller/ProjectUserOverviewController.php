@@ -88,7 +88,7 @@ class ProjectUserOverviewController extends BaseController
      * Display the list of project managers
      *
      */
-    public function managers()
+    public function managers(): void
     {
         $this->role(Role::PROJECT_MANAGER, 'managers', t('People who are project managers'), 'Projects where "%s" is manager');
     }
@@ -97,7 +97,7 @@ class ProjectUserOverviewController extends BaseController
      * Display the list of project members
      *
      */
-    public function members()
+    public function members(): void
     {
         $this->role(Role::PROJECT_MEMBER, 'members', t('People who are project members'), 'Projects where "%s" is member');
     }
@@ -106,7 +106,7 @@ class ProjectUserOverviewController extends BaseController
      * Display the list of open taks
      *
      */
-    public function opens()
+    public function opens(): void
     {
         $this->tasks(TaskModel::STATUS_OPEN, 'opens', t('Open tasks'), 'Open tasks assigned to "%s"');
     }
@@ -115,7 +115,7 @@ class ProjectUserOverviewController extends BaseController
      * Display the list of closed tasks
      *
      */
-    public function closed()
+    public function closed(): void
     {
         $this->tasks(TaskModel::STATUS_CLOSED, 'closed', t('Closed tasks'), 'Closed tasks assigned to "%s"');
     }
@@ -123,7 +123,7 @@ class ProjectUserOverviewController extends BaseController
     /**
      * Users tooltip
      */
-    public function users()
+    public function users(): void
     {
         $project = $this->getProject();
 

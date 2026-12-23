@@ -13,7 +13,7 @@ class TaskBulkController extends BaseController
     /**
      * Show the form
      */
-    public function show(array $values = [], array $errors = [])
+    public function show(array $values = [], array $errors = []): void
     {
         $project = $this->getProject();
 
@@ -39,7 +39,7 @@ class TaskBulkController extends BaseController
     /**
      * Save all tasks in the database
      */
-    public function save()
+    public function save(): void
     {
         $project = $this->getProject();
         $values = $this->request->getValues();

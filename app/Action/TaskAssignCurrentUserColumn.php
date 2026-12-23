@@ -29,7 +29,7 @@ class TaskAssignCurrentUserColumn extends Base
      * @access public
      * @return array
      */
-    public function getCompatibleEvents()
+    public function getCompatibleEvents(): array
     {
         return [
             TaskModel::EVENT_MOVE_COLUMN,
@@ -42,7 +42,7 @@ class TaskAssignCurrentUserColumn extends Base
      * @access public
      * @return array
      */
-    public function getActionRequiredParameters()
+    public function getActionRequiredParameters(): array
     {
         return [
             'column_id' => t('Column'),
@@ -55,7 +55,7 @@ class TaskAssignCurrentUserColumn extends Base
      * @access public
      * @return string[]
      */
-    public function getEventRequiredParameters()
+    public function getEventRequiredParameters(): array
     {
         return [
             'task_id',

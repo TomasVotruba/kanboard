@@ -18,7 +18,7 @@ class TaskImportController extends BaseController
      *
      * @throws \Kanboard\Core\Controller\PageNotFoundException
      */
-    public function show(array $values = [], array $errors = [])
+    public function show(array $values = [], array $errors = []): void
     {
         $project = $this->getProject();
 
@@ -35,7 +35,7 @@ class TaskImportController extends BaseController
     /**
      * Process CSV file
      */
-    public function save()
+    public function save(): void
     {
         $project = $this->getProject();
         $values = $this->request->getValues();
@@ -65,7 +65,7 @@ class TaskImportController extends BaseController
      * Generate template
      *
      */
-    public function template()
+    public function template(): void
     {
         $taskImport = new TaskImport($this->container);
         $this->response->withFileDownload('tasks.csv');

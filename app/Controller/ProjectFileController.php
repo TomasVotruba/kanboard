@@ -17,7 +17,7 @@ class ProjectFileController extends BaseController
      *
      * @access public
      */
-    public function create()
+    public function create(): void
     {
         $project = $this->getProject();
 
@@ -32,7 +32,7 @@ class ProjectFileController extends BaseController
      *
      * @access public
      */
-    public function save()
+    public function save(): void
     {
         $this->checkReusableCSRFParam();
         $project = $this->getProject();
@@ -58,7 +58,7 @@ class ProjectFileController extends BaseController
      *
      * @access public
      */
-    public function remove()
+    public function remove(): void
     {
         $this->checkCSRFParam();
         $project = $this->getProject();
@@ -78,7 +78,7 @@ class ProjectFileController extends BaseController
      *
      * @access public
      */
-    public function confirm()
+    public function confirm(): void
     {
         $project = $this->getProject();
         $file = $this->getProjectFile($project);

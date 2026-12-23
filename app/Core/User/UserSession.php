@@ -24,7 +24,7 @@ class UserSession extends Base
      * @param integer $user_id
      * @param boolean $renewCredentialsFingerprint
      */
-    public function refresh($user_id, $renewCredentialsFingerprint = false)
+    public function refresh($user_id, $renewCredentialsFingerprint = false): void
     {
         if ($this->getId() == $user_id) {
             $fingerprint = $this->getCredentialsFingerprint();
@@ -41,7 +41,7 @@ class UserSession extends Base
      *
      * @access public
      */
-    public function initialize(array $user)
+    public function initialize(array $user): void
     {
         // Keep a fingerprint of the credentials to invalidate the session when they change
         $fingerprint = $this->userModel->getCredentialsFingerprint($user);
@@ -123,7 +123,7 @@ class UserSession extends Base
      *
      * @access public
      */
-    public function setPostAuthenticationAsValidated()
+    public function setPostAuthenticationAsValidated(): void
     {
         session_set('postAuthenticationValidated', true);
     }
@@ -148,7 +148,7 @@ class UserSession extends Base
      *
      * @access public
      */
-    public function disablePostAuthentication()
+    public function disablePostAuthentication(): void
     {
         session_merge('user', ['twofactor_activated' => false]);
     }
@@ -290,7 +290,7 @@ class UserSession extends Base
      * @param  integer  $projectID
      * @param  string   $filters
      */
-    public function setFilters($projectID, $filters)
+    public function setFilters($projectID, $filters): void
     {
         session_set('filters:'.$projectID, $filters);
     }
@@ -321,7 +321,7 @@ class UserSession extends Base
      * @param  string   $listOrder
      * @param  string   $listDirection
      */
-    public function setListOrder($projectID, $listOrder, $listDirection)
+    public function setListOrder($projectID, $listOrder, $listDirection): void
     {
         session_set('listOrder:'.$projectID, [$listOrder, $listDirection]);
     }

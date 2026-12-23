@@ -29,7 +29,7 @@ class SubtaskEventJob extends BaseJob
      *
      * @param  int   $subtaskId
      */
-    public function execute($subtaskId, array $eventNames, array $values = [])
+    public function execute($subtaskId, array $eventNames, array $values = []): void
     {
         $event = SubtaskEventBuilder::getInstance($this->container)
             ->withSubtaskId($subtaskId)

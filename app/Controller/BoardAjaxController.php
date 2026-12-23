@@ -19,7 +19,7 @@ class BoardAjaxController extends BaseController
      *
      * @access public
      */
-    public function save()
+    public function save(): void
     {
         $this->checkReusableGETCSRFParam();
         $project_id = $this->request->getIntegerParam('project_id');
@@ -63,7 +63,7 @@ class BoardAjaxController extends BaseController
      *
      * @access public
      */
-    public function check()
+    public function check(): void
     {
         $project_id = $this->request->getIntegerParam('project_id');
         $timestamp = $this->request->getIntegerParam('timestamp');
@@ -82,7 +82,7 @@ class BoardAjaxController extends BaseController
      *
      * @access public
      */
-    public function reload()
+    public function reload(): void
     {
         $project_id = $this->request->getIntegerParam('project_id');
 
@@ -101,7 +101,7 @@ class BoardAjaxController extends BaseController
      *
      * @access public
      */
-    public function collapse()
+    public function collapse(): void
     {
         $this->changeDisplayMode(1);
     }
@@ -111,7 +111,7 @@ class BoardAjaxController extends BaseController
      *
      * @access public
      */
-    public function expand()
+    public function expand(): void
     {
         $this->changeDisplayMode(0);
     }

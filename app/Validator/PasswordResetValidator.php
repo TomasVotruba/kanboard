@@ -33,7 +33,7 @@ class PasswordResetValidator extends BaseValidator
      * @param  array   $values           Form values
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    public function validateModification(array $values)
+    public function validateModification(array $values): array
     {
         $v = new Validator($values, $this->commonPasswordValidationRules());
 
@@ -50,7 +50,7 @@ class PasswordResetValidator extends BaseValidator
      * @param  array   $values           Form values
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    protected function validateFields(array $values)
+    protected function validateFields(array $values): array
     {
         $v = new Validator($values, [
             new Validators\Required('captcha', t('This value is required')),
@@ -71,7 +71,7 @@ class PasswordResetValidator extends BaseValidator
      * @param  array   $values           Form values
      * @return array
      */
-    protected function validateCaptcha(array $values)
+    protected function validateCaptcha(array $values): array
     {
         $errors = [];
 

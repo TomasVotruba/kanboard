@@ -19,7 +19,7 @@ class TaskModificationDateFilter extends BaseDateFilter implements FilterInterfa
      * @access public
      * @return string[]
      */
-    public function getAttributes()
+    public function getAttributes(): array
     {
         return ['updated', 'modified'];
     }

@@ -20,7 +20,7 @@ class PluginController extends BaseController
      *
      * @access public
      */
-    public function show()
+    public function show(): void
     {
         $this->response->html($this->helper->layout->plugin('plugin/show', [
             'plugins' => $this->pluginLoader->getPlugins(),
@@ -33,7 +33,7 @@ class PluginController extends BaseController
     /**
      * Display list of available plugins
      */
-    public function directory()
+    public function directory(): void
     {
         $installedPlugins = [];
         $availablePlugins = [];
@@ -60,7 +60,7 @@ class PluginController extends BaseController
      *
      * @throws \Kanboard\Core\Controller\AccessForbiddenException
      */
-    public function install()
+    public function install(): void
     {
         if (! Installer::isConfigured()) {
             throw new AccessForbiddenException();
@@ -86,7 +86,7 @@ class PluginController extends BaseController
      *
      * @throws \Kanboard\Core\Controller\AccessForbiddenException
      */
-    public function update()
+    public function update(): void
     {
         if (! Installer::isConfigured()) {
             throw new AccessForbiddenException();
@@ -110,7 +110,7 @@ class PluginController extends BaseController
     /**
      * Confirmation before to remove the plugin
      */
-    public function confirm()
+    public function confirm(): void
     {
         if (! Installer::isConfigured()) {
             throw new AccessForbiddenException();
@@ -133,7 +133,7 @@ class PluginController extends BaseController
      *
      * @throws \Kanboard\Core\Controller\AccessForbiddenException
      */
-    public function uninstall()
+    public function uninstall(): void
     {
         if (! Installer::isConfigured()) {
             throw new AccessForbiddenException();

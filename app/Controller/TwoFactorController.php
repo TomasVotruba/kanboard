@@ -33,7 +33,7 @@ class TwoFactorController extends UserViewController
      *
      * @access public
      */
-    public function index()
+    public function index(): void
     {
         $user = $this->getUser();
         $this->checkCurrentUser($user);
@@ -50,7 +50,7 @@ class TwoFactorController extends UserViewController
      *
      * @access public
      */
-    public function show()
+    public function show(): void
     {
         $user = $this->getUser();
         $this->checkCurrentUser($user);
@@ -78,7 +78,7 @@ class TwoFactorController extends UserViewController
      *
      * @access public
      */
-    public function test()
+    public function test(): void
     {
         $user = $this->getUser();
         $this->checkCurrentUser($user);
@@ -118,7 +118,7 @@ class TwoFactorController extends UserViewController
      *
      * @access public
      */
-    public function deactivate()
+    public function deactivate(): void
     {
         $this->checkCSRFForm();
         $user = $this->getUser();
@@ -142,7 +142,7 @@ class TwoFactorController extends UserViewController
      *
      * @access public
      */
-    public function check()
+    public function check(): void
     {
         $user = $this->getUser();
         $this->checkCurrentUser($user);
@@ -192,7 +192,7 @@ class TwoFactorController extends UserViewController
      *
      * @access public
      */
-    public function code()
+    public function code(): void
     {
         if (! session_exists('twoFactorBeforeCodeCalled')) {
             $provider = $this->authenticationManager->getPostAuthenticationProvider();
@@ -211,7 +211,7 @@ class TwoFactorController extends UserViewController
      *
      * @access public
      */
-    public function disable()
+    public function disable(): void
     {
         $user = $this->getUser();
 
@@ -235,7 +235,7 @@ class TwoFactorController extends UserViewController
     /**
      * Render QR Code image
      */
-    public function qrcode()
+    public function qrcode(): void
     {
         if (session_exists('twoFactorSecret')) {
             $user = $this->getUser();

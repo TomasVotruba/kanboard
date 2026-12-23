@@ -15,7 +15,7 @@ class BoardTooltipController extends BaseController
      *
      * @access public
      */
-    public function tasklinks()
+    public function tasklinks(): void
     {
         $task = $this->getTask();
         $this->response->html($this->template->render('board/tooltip_tasklinks', [
@@ -29,7 +29,7 @@ class BoardTooltipController extends BaseController
      *
      * @access public
      */
-    public function externallinks()
+    public function externallinks(): void
     {
         $task = $this->getTask();
         $this->response->html($this->template->render('board/tooltip_external_links', [
@@ -43,7 +43,7 @@ class BoardTooltipController extends BaseController
      *
      * @access public
      */
-    public function subtasks()
+    public function subtasks(): void
     {
         $task = $this->getTask();
         $this->response->html($this->template->render('board/tooltip_subtasks', [
@@ -57,7 +57,7 @@ class BoardTooltipController extends BaseController
      *
      * @access public
      */
-    public function attachments()
+    public function attachments(): void
     {
         $task = $this->getTask();
 
@@ -72,7 +72,7 @@ class BoardTooltipController extends BaseController
      *
      * @access public
      */
-    public function description()
+    public function description(): void
     {
         $task = $this->getTask();
 
@@ -86,7 +86,7 @@ class BoardTooltipController extends BaseController
      *
      * @access public
      */
-    public function recurrence()
+    public function recurrence(): void
     {
         $task = $this->getTask();
 
@@ -103,7 +103,7 @@ class BoardTooltipController extends BaseController
      *
      * @access public
      */
-    public function swimlane()
+    public function swimlane(): void
     {
         $project = $this->getProject();
         $swimlane = $this->getSwimlane($project);

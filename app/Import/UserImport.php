@@ -33,7 +33,7 @@ class UserImport extends Base
      * @access public
      * @return array
      */
-    public function getColumnMapping()
+    public function getColumnMapping(): array
     {
         return [
             'username'         => 'Username',
@@ -52,7 +52,7 @@ class UserImport extends Base
      * @access public
      * @param  integer $line_number
      */
-    public function import(array $row, $line_number)
+    public function import(array $row, $line_number): void
     {
         $row = $this->prepare($row);
 

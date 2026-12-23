@@ -34,7 +34,7 @@ class UserCredentialController extends BaseController
      * @throws \Kanboard\Core\Controller\AccessForbiddenException
      * @throws \Kanboard\Core\Controller\PageNotFoundException
      */
-    public function savePassword()
+    public function savePassword(): void
     {
         $user = $this->getUser();
         $values = $this->request->getValues();
@@ -92,7 +92,7 @@ class UserCredentialController extends BaseController
      * @throws \Kanboard\Core\Controller\AccessForbiddenException
      * @throws \Kanboard\Core\Controller\PageNotFoundException
      */
-    public function saveAuthentication()
+    public function saveAuthentication(): void
     {
         $user = $this->getUser();
         $values = $this->request->getValues() + ['disable_login_form' => 0, 'is_ldap_user' => 0];
@@ -114,7 +114,7 @@ class UserCredentialController extends BaseController
     /**
      * Unlock user
      */
-    public function unlock()
+    public function unlock(): void
     {
         $user = $this->getUser();
         $this->checkCSRFParam();

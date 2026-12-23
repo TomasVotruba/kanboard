@@ -26,7 +26,7 @@ class UserUnreadNotificationModel extends Base
      * @param  integer   $user_id
      * @param  string    $event_name
      */
-    public function create($user_id, $event_name, array $event_data)
+    public function create($user_id, $event_name, array $event_data): void
     {
         $this->db->table(self::TABLE)->insert([
             'user_id' => $user_id,

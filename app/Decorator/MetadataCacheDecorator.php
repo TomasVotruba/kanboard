@@ -69,7 +69,7 @@ class MetadataCacheDecorator
     /**
      * Set new metadata value
      */
-    public function set($key, $value)
+    public function set($key, $value): void
     {
         $this->metadataModel->save($this->entityId, [
             $key => $value,

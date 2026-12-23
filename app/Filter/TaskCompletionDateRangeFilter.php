@@ -19,7 +19,7 @@ class TaskCompletionDateRangeFilter extends BaseDateRangeFilter implements Filte
      * @access public
      * @return string[]
      */
-    public function getAttributes()
+    public function getAttributes(): array
     {
         return ['completedRange'];
     }

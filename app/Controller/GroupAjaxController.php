@@ -15,7 +15,7 @@ class GroupAjaxController extends BaseController
      *
      * @access public
      */
-    public function autocomplete()
+    public function autocomplete(): void
     {
         $search = $this->request->getStringParam('term');
         $groups = $this->groupManager->find($search);

@@ -88,7 +88,7 @@ class Route extends Base
      * @param  string   $path
      * @return array
      */
-    public function findRoute($path)
+    public function findRoute($path): array
     {
         $items = explode('/', ltrim($path, '/'));
         $count = count($items);

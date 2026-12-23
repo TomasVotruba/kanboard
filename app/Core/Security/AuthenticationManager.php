@@ -30,7 +30,7 @@ class AuthenticationManager extends Base
      */
     private array $providers = [];
 
-    public function reset()
+    public function reset(): void
     {
         $this->providers = [];
     }

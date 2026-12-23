@@ -15,7 +15,7 @@ class PostAuthenticationMiddleware extends BaseMiddleware
     /**
      * Execute middleware
      */
-    public function execute()
+    public function execute(): void
     {
         $controller = strtolower($this->router->getController());
         $action = strtolower($this->router->getAction());

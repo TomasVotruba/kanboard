@@ -17,7 +17,7 @@ class AuthenticationMiddleware extends BaseMiddleware
     /**
      * Execute middleware
      */
-    public function execute()
+    public function execute(): void
     {
         if (! $this->authenticationManager->checkCurrentSession()) {
             $this->response->redirect($this->helper->url->to('AuthController', 'login'));

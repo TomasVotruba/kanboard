@@ -26,7 +26,7 @@ class MailNotification extends Base implements NotificationInterface
      * @access public
      * @param  string    $event_name
      */
-    public function notifyUser(array $user, $event_name, array $event_data)
+    public function notifyUser(array $user, $event_name, array $event_data): void
     {
         if (! empty($user['email'])) {
             $this->emailClient->send(

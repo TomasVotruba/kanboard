@@ -19,7 +19,7 @@ class ModelHelper extends Base
      * @param  array     $values    Input array
      * @param  string[]  $keys      List of keys to remove
      */
-    public function removeFields(array &$values, array $keys)
+    public function removeFields(array &$values, array $keys): void
     {
         foreach ($keys as $key) {
             if (array_key_exists($key, $values)) {
@@ -35,7 +35,7 @@ class ModelHelper extends Base
      * @param  array     $values    Input array
      * @param  string[]  $keys      List of keys to remove
      */
-    public function removeEmptyFields(array &$values, array $keys)
+    public function removeEmptyFields(array &$values, array $keys): void
     {
         foreach ($keys as $key) {
             if (array_key_exists($key, $values) && empty($values[$key])) {
@@ -51,7 +51,7 @@ class ModelHelper extends Base
      * @param  array        $values    Input array
      * @param  string[]     $keys      List of keys
      */
-    public function resetFields(array &$values, array $keys)
+    public function resetFields(array &$values, array $keys): void
     {
         foreach ($keys as $key) {
             if (isset($values[$key]) && empty($values[$key])) {
@@ -67,7 +67,7 @@ class ModelHelper extends Base
      * @param  array        $values    Input array
      * @param  string[]     $keys      List of keys
      */
-    public function convertIntegerFields(array &$values, array $keys)
+    public function convertIntegerFields(array &$values, array $keys): void
     {
         foreach ($keys as $key) {
             if (isset($values[$key])) {
@@ -83,7 +83,7 @@ class ModelHelper extends Base
      * @param  array        $values    Input array
      * @param  string[]     $keys      List of keys
      */
-    public function convertNullFields(array &$values, array $keys)
+    public function convertNullFields(array &$values, array $keys): void
     {
         foreach ($keys as $key) {
             if (array_key_exists($key, $values) && empty($values[$key])) {

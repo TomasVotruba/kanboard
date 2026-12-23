@@ -10,7 +10,7 @@ namespace Kanboard\Controller;
  */
 class SubtaskConverterController extends BaseController
 {
-    public function show()
+    public function show(): void
     {
         $task = $this->getTask();
         $subtask = $this->getSubtask($task);
@@ -21,7 +21,7 @@ class SubtaskConverterController extends BaseController
         ]));
     }
 
-    public function save()
+    public function save(): void
     {
         $this->checkCSRFParam();
         $task = $this->getTask();

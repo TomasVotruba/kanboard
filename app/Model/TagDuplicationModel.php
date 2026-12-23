@@ -40,7 +40,7 @@ class TagDuplicationModel extends Base
      * @param  integer $dst_task_id
      * @param  integer $dst_project_id
      */
-    public function duplicateTaskTagsToAnotherProject($src_task_id, $dst_task_id, $dst_project_id)
+    public function duplicateTaskTagsToAnotherProject($src_task_id, $dst_task_id, $dst_project_id): void
     {
         $tags = $this->taskTagModel->getTagsByTask($src_task_id);
 
@@ -62,7 +62,7 @@ class TagDuplicationModel extends Base
      * @param  integer $src_task_id
      * @param  integer $dst_task_id
      */
-    public function duplicateTaskTags($src_task_id, $dst_task_id)
+    public function duplicateTaskTags($src_task_id, $dst_task_id): void
     {
         $tags = $this->taskTagModel->getTagsByTask($src_task_id);
 
@@ -78,7 +78,7 @@ class TagDuplicationModel extends Base
      * @param  integer $task_id
      * @param  integer $dst_project_id
      */
-    public function syncTaskTagsToAnotherProject($task_id, $dst_project_id)
+    public function syncTaskTagsToAnotherProject($task_id, $dst_project_id): void
     {
         $tags = $this->taskTagModel->getTagsByTaskNotAvailableInProject($task_id, $dst_project_id);
 

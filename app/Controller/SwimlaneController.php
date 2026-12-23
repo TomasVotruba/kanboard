@@ -17,7 +17,7 @@ class SwimlaneController extends BaseController
      *
      * @access public
      */
-    public function index()
+    public function index(): void
     {
         $project = $this->getProject();
         $swimlanes = $this->swimlaneModel->getAllWithTaskCount($project['id']);
@@ -36,7 +36,7 @@ class SwimlaneController extends BaseController
      * @access public
      * @throws \Kanboard\Core\Controller\PageNotFoundException
      */
-    public function create(array $values = [], array $errors = [])
+    public function create(array $values = [], array $errors = []): void
     {
         $project = $this->getProject();
 
@@ -52,7 +52,7 @@ class SwimlaneController extends BaseController
      *
      * @access public
      */
-    public function save()
+    public function save(): void
     {
         $project = $this->getProject();
         $values = $this->request->getValues();
@@ -79,7 +79,7 @@ class SwimlaneController extends BaseController
      * @access public
      * @throws \Kanboard\Core\Controller\PageNotFoundException
      */
-    public function edit(array $values = [], array $errors = [])
+    public function edit(array $values = [], array $errors = []): void
     {
         $project = $this->getProject();
         $swimlane = $this->getSwimlane($project);
@@ -123,7 +123,7 @@ class SwimlaneController extends BaseController
      *
      * @access public
      */
-    public function confirm()
+    public function confirm(): void
     {
         $project = $this->getProject();
         $swimlane = $this->getSwimlane($project);
@@ -139,7 +139,7 @@ class SwimlaneController extends BaseController
      *
      * @access public
      */
-    public function remove()
+    public function remove(): void
     {
         $this->checkCSRFParam();
         $project = $this->getProject();
@@ -159,7 +159,7 @@ class SwimlaneController extends BaseController
      *
      * @access public
      */
-    public function disable()
+    public function disable(): void
     {
         $this->checkCSRFParam();
         $project = $this->getProject();
@@ -179,7 +179,7 @@ class SwimlaneController extends BaseController
      *
      * @access public
      */
-    public function enable()
+    public function enable(): void
     {
         $this->checkCSRFParam();
         $project = $this->getProject();
@@ -199,7 +199,7 @@ class SwimlaneController extends BaseController
      *
      * @access public
      */
-    public function move()
+    public function move(): void
     {
         $this->checkReusableGETCSRFParam();
         $project = $this->getProject();

@@ -29,7 +29,7 @@ class TaskMoveColumnCategoryChange extends Base
      * @access public
      * @return array
      */
-    public function getCompatibleEvents()
+    public function getCompatibleEvents(): array
     {
         return [
             TaskModel::EVENT_UPDATE,
@@ -44,7 +44,7 @@ class TaskMoveColumnCategoryChange extends Base
      * @access public
      * @return array
      */
-    public function getActionRequiredParameters()
+    public function getActionRequiredParameters(): array
     {
         return [
             'dest_column_id' => t('Destination column'),
@@ -58,7 +58,7 @@ class TaskMoveColumnCategoryChange extends Base
      * @access public
      * @return string[]
      */
-    public function getEventRequiredParameters()
+    public function getEventRequiredParameters(): array
     {
         return [
             'task_id',

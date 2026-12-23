@@ -12,7 +12,7 @@ use Kanboard\Core\ExternalTask\ExternalTaskException;
  */
 class ExternalTaskViewController extends BaseController
 {
-    public function show()
+    public function show(): void
     {
         try {
             $task = $this->getTask();

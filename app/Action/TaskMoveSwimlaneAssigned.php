@@ -29,7 +29,7 @@ class TaskMoveSwimlaneAssigned extends Base
      * @access public
      * @return array
      */
-    public function getCompatibleEvents()
+    public function getCompatibleEvents(): array
     {
         return [
             
@@ -45,7 +45,7 @@ class TaskMoveSwimlaneAssigned extends Base
      * @access public
      * @return array
      */
-    public function getActionRequiredParameters()
+    public function getActionRequiredParameters(): array
     {
         return [
             'user_id' => t('Assignee'),
@@ -60,7 +60,7 @@ class TaskMoveSwimlaneAssigned extends Base
      * @access public
      * @return string[]
      */
-    public function getEventRequiredParameters()
+    public function getEventRequiredParameters(): array
     {
         return [
             'task_id',

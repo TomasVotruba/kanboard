@@ -45,7 +45,7 @@ class FileLinkProvider extends BaseLinkProvider implements ExternalLinkProviderI
      * @access public
      * @return array
      */
-    public function getDependencies()
+    public function getDependencies(): array
     {
         return [
             'related' => t('Related'),

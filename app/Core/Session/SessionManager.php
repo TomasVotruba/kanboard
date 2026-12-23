@@ -37,7 +37,7 @@ class SessionManager extends Base
      *
      * @access public
      */
-    public function open()
+    public function open(): void
     {
         if (SESSION_HANDLER === 'db') {
             ini_set('session.serialize_handler', 'php_serialize');
@@ -61,7 +61,7 @@ class SessionManager extends Base
      *
      * @access public
      */
-    public function close()
+    public function close(): void
     {
         $this->dispatcher->dispatch(new Event(), self::EVENT_DESTROY);
 

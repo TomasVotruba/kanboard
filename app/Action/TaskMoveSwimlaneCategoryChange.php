@@ -29,7 +29,7 @@ class TaskMoveSwimlaneCategoryChange extends Base
      * @access public
      * @return array
      */
-    public function getCompatibleEvents()
+    public function getCompatibleEvents(): array
     {
         return [
             TaskModel::EVENT_UPDATE,
@@ -42,7 +42,7 @@ class TaskMoveSwimlaneCategoryChange extends Base
      * @access public
      * @return array
      */
-    public function getActionRequiredParameters()
+    public function getActionRequiredParameters(): array
     {
         return [
             'dest_swimlane_id' => t('Destination swimlane'),
@@ -56,7 +56,7 @@ class TaskMoveSwimlaneCategoryChange extends Base
      * @access public
      * @return string[]
      */
-    public function getEventRequiredParameters()
+    public function getEventRequiredParameters(): array
     {
         return [
             'task_id',

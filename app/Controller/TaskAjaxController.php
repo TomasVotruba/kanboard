@@ -22,7 +22,7 @@ class TaskAjaxController extends BaseController
      * Task auto-completion (Ajax)
      *
      */
-    public function autocomplete()
+    public function autocomplete(): void
     {
         $search = $this->request->getStringParam('term');
         $project_ids = $this->helper->projectRole->getActiveProjectIdsForTaskLinks();
@@ -52,7 +52,7 @@ class TaskAjaxController extends BaseController
     /**
      * Task ID suggest menu
      */
-    public function suggest()
+    public function suggest(): void
     {
         $taskId = $this->request->getIntegerParam('search');
         $projectIds = $this->projectPermissionModel->getActiveProjectIds($this->userSession->getId());
@@ -72,7 +72,7 @@ class TaskAjaxController extends BaseController
     /**
      * Task edit preview
      */
-    public function preview()
+    public function preview(): void
     {
         $text = $this->request->getRawValue('text');
 

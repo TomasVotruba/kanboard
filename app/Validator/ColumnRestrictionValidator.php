@@ -20,7 +20,7 @@ class ColumnRestrictionValidator extends BaseValidator
      * @param  array   $values           Form values
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    public function validateCreation(array $values)
+    public function validateCreation(array $values): array
     {
         $v = new Validator($values, [
             new Validators\Required('project_id', t('This field is required')),

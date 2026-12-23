@@ -17,7 +17,7 @@ class ProjectListController extends BaseController
      *
      * @access public
      */
-    public function show()
+    public function show(): void
     {
         if ($this->userSession->isAdmin()) {
             $projectIds = $this->projectModel->getAllIds();

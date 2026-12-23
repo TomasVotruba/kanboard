@@ -13,7 +13,7 @@ class ProjectOverviewController extends BaseController
     /**
      * Show project overview
      */
-    public function show()
+    public function show(): void
     {
         $project = $this->getProject();
         $columns = $this->columnModel->getAllWithTaskCount($project['id']);

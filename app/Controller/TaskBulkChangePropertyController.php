@@ -6,7 +6,7 @@ use Kanboard\Core\Controller\AccessForbiddenException;
 
 class TaskBulkChangePropertyController extends BaseController
 {
-    public function show(array $values = [], array $errors = [])
+    public function show(array $values = [], array $errors = []): void
     {
         $project = $this->getProject();
 
@@ -24,7 +24,7 @@ class TaskBulkChangePropertyController extends BaseController
         ]));
     }
 
-    public function save()
+    public function save(): void
     {
         $project = $this->getProject();
         $values = $this->request->getValues();

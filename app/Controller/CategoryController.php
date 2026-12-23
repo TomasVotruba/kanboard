@@ -18,7 +18,7 @@ class CategoryController extends BaseController
      * @access public
      * @throws PageNotFoundException
      */
-    public function index()
+    public function index(): void
     {
         $project = $this->getProject();
 
@@ -33,7 +33,7 @@ class CategoryController extends BaseController
     /**
      * Show form to create new category
      */
-    public function create(array $values = [], array $errors = [])
+    public function create(array $values = [], array $errors = []): void
     {
         $project = $this->getProject();
 
@@ -50,7 +50,7 @@ class CategoryController extends BaseController
      *
      * @access public
      */
-    public function save()
+    public function save(): void
     {
         $project = $this->getProject();
         $values = $this->request->getValues();
@@ -77,7 +77,7 @@ class CategoryController extends BaseController
      * @access public
      * @throws PageNotFoundException
      */
-    public function edit(array $values = [], array $errors = [])
+    public function edit(array $values = [], array $errors = []): void
     {
         $project = $this->getProject();
         $category = $this->getCategory($project);
@@ -123,7 +123,7 @@ class CategoryController extends BaseController
      *
      * @access public
      */
-    public function confirm()
+    public function confirm(): void
     {
         $project = $this->getProject();
         $category = $this->getCategory($project);
@@ -139,7 +139,7 @@ class CategoryController extends BaseController
      *
      * @access public
      */
-    public function remove()
+    public function remove(): void
     {
         $this->checkCSRFParam();
         $project = $this->getProject();

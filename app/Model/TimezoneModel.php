@@ -47,7 +47,7 @@ class TimezoneModel extends Base
      *
      * @access public
      */
-    public function setCurrentTimezone()
+    public function setCurrentTimezone(): void
     {
         date_default_timezone_set($this->getCurrentTimezone());
     }

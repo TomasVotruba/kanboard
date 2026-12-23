@@ -38,7 +38,7 @@ class ProjectPermissionController extends BaseController
      * @access public
      * @throws AccessForbiddenException
      */
-    public function index(array $values = [], array $errors = [])
+    public function index(array $values = [], array $errors = []): void
     {
         $project = $this->getProject();
 
@@ -62,7 +62,7 @@ class ProjectPermissionController extends BaseController
      *
      * @access public
      */
-    public function addUser()
+    public function addUser(): void
     {
         $this->checkCSRFForm();
 
@@ -108,7 +108,7 @@ class ProjectPermissionController extends BaseController
      *
      * @access public
      */
-    public function removeUser()
+    public function removeUser(): void
     {
         $this->checkCSRFParam();
         $project = $this->getProject();
@@ -128,7 +128,7 @@ class ProjectPermissionController extends BaseController
      *
      * @access public
      */
-    public function changeUserRole()
+    public function changeUserRole(): void
     {
         $this->checkReusableGETCSRFParam();
         $project = $this->getProject();
@@ -168,7 +168,7 @@ class ProjectPermissionController extends BaseController
      *
      * @access public
      */
-    public function addGroup()
+    public function addGroup(): void
     {
         $this->checkCSRFForm();
 
@@ -216,7 +216,7 @@ class ProjectPermissionController extends BaseController
      *
      * @access public
      */
-    public function removeGroup()
+    public function removeGroup(): void
     {
         $this->checkCSRFParam();
         $project = $this->getProject();
@@ -236,7 +236,7 @@ class ProjectPermissionController extends BaseController
      *
      * @access public
      */
-    public function changeGroupRole()
+    public function changeGroupRole(): void
     {
         $this->checkReusableGETCSRFParam();
         $project = $this->getProject();

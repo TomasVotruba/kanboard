@@ -19,7 +19,7 @@ class UserCreationController extends BaseController
      *
      * @access public
      */
-    public function show(array $values = [], array $errors = [])
+    public function show(array $values = [], array $errors = []): void
     {
         $this->response->html($this->template->render('user_creation/show', [
             'themes' => $this->themeModel->getThemes(),
@@ -37,7 +37,7 @@ class UserCreationController extends BaseController
      *
      * @access public
      */
-    public function save()
+    public function save(): void
     {
         $values = $this->request->getValues();
         list($valid, $errors) = $this->userValidator->validateCreation($values);

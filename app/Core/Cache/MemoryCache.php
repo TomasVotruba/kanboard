@@ -24,7 +24,7 @@ class MemoryCache extends BaseCache
      * @param  string  $key
      * @param  mixed   $value
      */
-    public function set($key, $value)
+    public function set($key, $value): void
     {
         $this->storage[$key] = $value;
     }
@@ -46,7 +46,7 @@ class MemoryCache extends BaseCache
      *
      * @access public
      */
-    public function flush()
+    public function flush(): void
     {
         $this->storage = [];
     }
@@ -57,7 +57,7 @@ class MemoryCache extends BaseCache
      * @access public
      * @param  string  $key
      */
-    public function remove($key)
+    public function remove($key): void
     {
         unset($this->storage[$key]);
     }

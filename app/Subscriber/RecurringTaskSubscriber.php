@@ -8,7 +8,7 @@ use Symfony\Component\EventDispatcher\EventSubscriberInterface;
 
 class RecurringTaskSubscriber extends BaseSubscriber implements EventSubscriberInterface
 {
-    public static function getSubscribedEvents()
+    public static function getSubscribedEvents(): array
     {
         return [
             TaskModel::EVENT_MOVE_COLUMN => 'onMove',
@@ -16,7 +16,7 @@ class RecurringTaskSubscriber extends BaseSubscriber implements EventSubscriberI
         ];
     }
 
-    public function onMove(TaskEvent $event)
+    public function onMove(TaskEvent $event): void
     {
         $this->logger->debug('Subscriber executed: '.__METHOD__);
         $task = $event['task'];
@@ -30,7 +30,7 @@ class RecurringTaskSubscriber extends BaseSubscriber implements EventSubscriberI
         }
     }
 
-    public function onClose(TaskEvent $event)
+    public function onClose(TaskEvent $event): void
     {
         $this->logger->debug('Subscriber executed: '.__METHOD__);
         $task = $event['task'];

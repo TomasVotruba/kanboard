@@ -52,7 +52,7 @@ class SchemaHandler extends \Kanboard\Core\Base
      * @access public
      * @param  string $pluginName
      */
-    public function loadSchema($pluginName)
+    public function loadSchema($pluginName): void
     {
         require_once self::getSchemaFilename($pluginName);
         $this->migrateSchema($pluginName);
@@ -64,7 +64,7 @@ class SchemaHandler extends \Kanboard\Core\Base
      * @access public
      * @param  string $pluginName
      */
-    public function migrateSchema($pluginName)
+    public function migrateSchema($pluginName): void
     {
         $lastVersion = constant('\Kanboard\Plugin\\'.$pluginName.'\Schema\VERSION');
         $currentVersion = $this->getSchemaVersion($pluginName);

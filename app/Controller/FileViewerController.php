@@ -57,7 +57,7 @@ class FileViewerController extends BaseController
      *
      * @access public
      */
-    public function show()
+    public function show(): void
     {
         $file = $this->getFile();
         $type = $this->helper->file->getPreviewType($file['name']);
@@ -89,7 +89,7 @@ class FileViewerController extends BaseController
      *
      * @access public
      */
-    public function image()
+    public function image(): void
     {
         $file = $this->getFile();
         $this->renderFileWithCache($file, $this->helper->file->getImageMimeType($file['name']));
@@ -100,7 +100,7 @@ class FileViewerController extends BaseController
      *
      * @access public
      */
-    public function browser()
+    public function browser(): void
     {
         $file = $this->getFile();
         $mimetype = $this->helper->file->getBrowserViewType($file['name']);
@@ -122,7 +122,7 @@ class FileViewerController extends BaseController
      *
      * @access public
      */
-    public function thumbnail()
+    public function thumbnail(): void
     {
         $file = $this->getFile();
         $model = $file['model'];
@@ -156,7 +156,7 @@ class FileViewerController extends BaseController
      *
      * @access public
      */
-    public function download()
+    public function download(): void
     {
         try {
             $file = $this->getFile();

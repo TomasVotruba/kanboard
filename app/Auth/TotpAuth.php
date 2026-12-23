@@ -68,7 +68,7 @@ class TotpAuth extends Base implements PostAuthenticationProviderInterface
      * @access public
      * @param  string $code
      */
-    public function setCode($code)
+    public function setCode($code): void
     {
         $this->code = $code;
     }
@@ -91,7 +91,7 @@ class TotpAuth extends Base implements PostAuthenticationProviderInterface
      * @access public
      * @param  string  $secret
      */
-    public function setSecret($secret)
+    public function setSecret($secret): void
     {
         $this->secret = $secret;
     }

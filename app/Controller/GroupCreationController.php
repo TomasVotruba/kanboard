@@ -15,7 +15,7 @@ class GroupCreationController extends BaseController
      *
      * @access public
      */
-    public function show(array $values = [], array $errors = [])
+    public function show(array $values = [], array $errors = []): void
     {
         $this->response->html($this->template->render('group_creation/show', [
             'errors' => $errors,

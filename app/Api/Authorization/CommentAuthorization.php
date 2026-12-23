@@ -13,7 +13,7 @@ use Kanboard\Core\Security\Role;
  */
 class CommentAuthorization extends ProjectAuthorization
 {
-    public function check($class, $method, $comment_id)
+    public function check($class, $method, $comment_id): void
     {
         if ($this->userSession->isLogged()) {
             $this->checkProjectPermission($class, $method, $this->commentModel->getProjectId($comment_id));

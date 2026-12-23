@@ -313,7 +313,7 @@ class UserModel extends Base
      * @access public
      * @param  array    $values    Form values
      */
-    public function prepare(array &$values)
+    public function prepare(array &$values): void
     {
         if (isset($values['password'])) {
             if (! empty($values['password'])) {

@@ -10,7 +10,7 @@ namespace Kanboard\Api\Authorization;
  */
 class CategoryAuthorization extends ProjectAuthorization
 {
-    public function check($class, $method, $category_id)
+    public function check($class, $method, $category_id): void
     {
         if ($this->userSession->isLogged()) {
             $this->checkProjectPermission($class, $method, $this->categoryModel->getProjectId($category_id));

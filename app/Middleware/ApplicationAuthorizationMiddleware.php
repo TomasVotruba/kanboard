@@ -16,7 +16,7 @@ class ApplicationAuthorizationMiddleware extends BaseMiddleware
     /**
      * Execute middleware
      */
-    public function execute()
+    public function execute(): void
     {
         if (! $this->helper->user->hasAccess($this->router->getController(), $this->router->getAction())) {
             throw new AccessForbiddenException();

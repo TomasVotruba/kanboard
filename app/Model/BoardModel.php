@@ -18,7 +18,7 @@ class BoardModel extends Base
      * @access public
      * @return string[]
      */
-    public function getDefaultColumns()
+    public function getDefaultColumns(): array
     {
         return [t('Backlog'), t('Ready'), t('Work in progress'), t('Done')];
     }

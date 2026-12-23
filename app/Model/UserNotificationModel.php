@@ -20,7 +20,7 @@ class UserNotificationModel extends Base
      * @access public
      * @param  string $event_name
      */
-    public function sendNotifications($event_name, array $event_data)
+    public function sendNotifications($event_name, array $event_data): void
     {
         $users = $this->getUsersWithNotificationEnabled($event_data['task']['project_id'], $this->userSession->getId());
 
@@ -38,7 +38,7 @@ class UserNotificationModel extends Base
      * @param  array     $user        User
      * @param  string    $event_name
      */
-    public function sendUserNotification(array $user, $event_name, array $event_data)
+    public function sendUserNotification(array $user, $event_name, array $event_data): void
     {
         if (isset($event_data['comment']) && ! $this->canSeeComment($user, $event_data['comment'])) {
             return;
@@ -134,7 +134,7 @@ class UserNotificationModel extends Base
      * @param  integer   $user_id   User id
      * @param  array     $values    Form values
      */
-    public function saveSettings($user_id, array $values)
+    public function saveSettings($user_id, array $values): void
     {
         $types = empty($values['notification_types']) ? [] : array_keys($values['notification_types']);
 

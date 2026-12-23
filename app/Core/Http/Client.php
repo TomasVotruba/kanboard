@@ -137,7 +137,7 @@ class Client extends Base
      * @param  string[]   $headers
      * @param  bool       $raiseForErrors
      */
-    public function postJsonAsync($url, array $data, array $headers = [], $raiseForErrors = false)
+    public function postJsonAsync($url, array $data, array $headers = [], $raiseForErrors = false): void
     {
         $this->queueManager->push(HttpAsyncJob::getInstance($this->container)->withParams(
             'POST',
@@ -177,7 +177,7 @@ class Client extends Base
      * @param  string[]   $headers
      * @param  bool       $raiseForErrors
      */
-    public function postFormAsync($url, array $data, array $headers = [], $raiseForErrors = false)
+    public function postFormAsync($url, array $data, array $headers = [], $raiseForErrors = false): void
     {
         $this->queueManager->push(HttpAsyncJob::getInstance($this->container)->withParams(
             'POST',

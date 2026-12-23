@@ -17,7 +17,7 @@ class ColumnController extends BaseController
      *
      * @access public
      */
-    public function index()
+    public function index(): void
     {
         $project = $this->getProject();
         $columns = $this->columnModel->getAllWithTaskCount($project['id']);
@@ -35,7 +35,7 @@ class ColumnController extends BaseController
      * @access public
      * @throws \Kanboard\Core\Controller\PageNotFoundException
      */
-    public function create(array $values = [], array $errors = [])
+    public function create(array $values = [], array $errors = []): void
     {
         $project = $this->getProject();
 
@@ -55,7 +55,7 @@ class ColumnController extends BaseController
      *
      * @access public
      */
-    public function save()
+    public function save(): void
     {
         $project = $this->getProject();
         $values = $this->request->getValues() + ['hide_in_dashboard' => 0];
@@ -89,7 +89,7 @@ class ColumnController extends BaseController
      *
      * @access public
      */
-    public function edit(array $values = [], array $errors = [])
+    public function edit(array $values = [], array $errors = []): void
     {
         $project = $this->getProject();
         $column = $this->getColumn($project);
@@ -107,7 +107,7 @@ class ColumnController extends BaseController
      *
      * @access public
      */
-    public function update()
+    public function update(): void
     {
         $project = $this->getProject();
         $column = $this->getColumn($project);
@@ -144,7 +144,7 @@ class ColumnController extends BaseController
      *
      * @access public
      */
-    public function move()
+    public function move(): void
     {
         $this->checkReusableGETCSRFParam();
         $project = $this->getProject();
@@ -163,7 +163,7 @@ class ColumnController extends BaseController
      *
      * @access public
      */
-    public function confirm()
+    public function confirm(): void
     {
         $project = $this->getProject();
         $column = $this->getColumn($project);
@@ -179,7 +179,7 @@ class ColumnController extends BaseController
      *
      * @access public
      */
-    public function remove()
+    public function remove(): void
     {
         $this->checkCSRFParam();
         $project = $this->getProject();

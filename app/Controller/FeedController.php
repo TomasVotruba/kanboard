@@ -18,7 +18,7 @@ class FeedController extends BaseController
      *
      * @access public
      */
-    public function user()
+    public function user(): void
     {
         $token = $this->request->getStringParam('token');
         $user = $this->userModel->getByToken($token);
@@ -40,7 +40,7 @@ class FeedController extends BaseController
      *
      * @access public
      */
-    public function project()
+    public function project(): void
     {
         $token = $this->request->getStringParam('token');
         $project = $this->projectModel->getByToken($token);

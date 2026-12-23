@@ -10,7 +10,7 @@ namespace Kanboard\Api\Authorization;
  */
 class TaskFileAuthorization extends ProjectAuthorization
 {
-    public function check($class, $method, $file_id)
+    public function check($class, $method, $file_id): void
     {
         if ($this->userSession->isLogged()) {
             $this->checkProjectPermission($class, $method, $this->taskFileModel->getProjectId($file_id));

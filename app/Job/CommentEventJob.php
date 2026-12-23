@@ -32,7 +32,7 @@ class CommentEventJob extends BaseJob
      * @param  int    $commentId
      * @param  string $eventName
      */
-    public function execute($commentId, $eventName)
+    public function execute($commentId, $eventName): void
     {
         $event = CommentEventBuilder::getInstance($this->container)
             ->withCommentId($commentId)

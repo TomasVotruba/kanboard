@@ -15,7 +15,7 @@ class UserAjaxController extends BaseController
      *
      * @access public
      */
-    public function autocomplete()
+    public function autocomplete(): void
     {
         $search = $this->request->getStringParam('term');
         $users = $this->userManager->find($search);
@@ -27,7 +27,7 @@ class UserAjaxController extends BaseController
      *
      * @access public
      */
-    public function mention()
+    public function mention(): void
     {
         $project_id = $this->request->getIntegerParam('project_id');
         $query = $this->request->getStringParam('search');
@@ -41,7 +41,7 @@ class UserAjaxController extends BaseController
      *
      * @access public
      */
-    public function status()
+    public function status(): void
     {
         $this->response->text('OK');
     }

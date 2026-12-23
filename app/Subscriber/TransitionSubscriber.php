@@ -8,14 +8,14 @@ use Symfony\Component\EventDispatcher\EventSubscriberInterface;
 
 class TransitionSubscriber extends BaseSubscriber implements EventSubscriberInterface
 {
-    public static function getSubscribedEvents()
+    public static function getSubscribedEvents(): array
     {
         return [
             TaskModel::EVENT_MOVE_COLUMN => 'execute',
         ];
     }
 
-    public function execute(TaskEvent $event)
+    public function execute(TaskEvent $event): void
     {
         $this->logger->debug('Subscriber executed: '.__METHOD__);
 

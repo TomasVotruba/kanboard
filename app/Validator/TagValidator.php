@@ -20,7 +20,7 @@ class TagValidator extends BaseValidator
      * @param  array   $values           Form values
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    public function validateCreation(array $values)
+    public function validateCreation(array $values): array
     {
         $v = new Validator($values, $this->commonValidationRules());
         $result = $v->execute();
@@ -41,7 +41,7 @@ class TagValidator extends BaseValidator
      * @param  array   $values           Form values
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    public function validateModification(array $values)
+    public function validateModification(array $values): array
     {
         $rules = [
             new Validators\Required('id', t('Field required')),
@@ -65,7 +65,7 @@ class TagValidator extends BaseValidator
      * @access protected
      * @return array
      */
-    protected function commonValidationRules()
+    protected function commonValidationRules(): array
     {
         return [
             new Validators\Required('project_id', t('Field required')),

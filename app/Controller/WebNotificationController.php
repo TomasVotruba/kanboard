@@ -15,7 +15,7 @@ class WebNotificationController extends BaseController
      *
      * @access public
      */
-    public function show()
+    public function show(): void
     {
         $user = $this->getUser();
         $notifications = $this->userUnreadNotificationModel->getAll($user['id']);
@@ -32,7 +32,7 @@ class WebNotificationController extends BaseController
      *
      * @access public
      */
-    public function flush()
+    public function flush(): void
     {
         $this->checkReusableGETCSRFParam();
         $userId = $this->getUserId();
@@ -45,7 +45,7 @@ class WebNotificationController extends BaseController
      *
      * @access public
      */
-    public function remove()
+    public function remove(): void
     {
         $this->checkReusableGETCSRFParam();
         $user_id = $this->getUserId();
@@ -57,7 +57,7 @@ class WebNotificationController extends BaseController
     /**
      * Redirect to the task and mark notification as read
      */
-    public function redirect()
+    public function redirect(): void
     {
         $user_id = $this->getUserId();
         $notification_id = $this->request->getIntegerParam('notification_id');

@@ -10,7 +10,7 @@ namespace Kanboard\Api\Authorization;
  */
 class ActionAuthorization extends ProjectAuthorization
 {
-    public function check($class, $method, $action_id)
+    public function check($class, $method, $action_id): void
     {
         if ($this->userSession->isLogged()) {
             $this->checkProjectPermission($class, $method, $this->actionModel->getProjectId($action_id));

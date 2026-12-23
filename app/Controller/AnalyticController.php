@@ -18,7 +18,7 @@ class AnalyticController extends BaseController
      *
      * @access public
      */
-    public function leadAndCycleTime()
+    public function leadAndCycleTime(): void
     {
         $project = $this->getProject();
         list($from, $to) = $this->getDates();
@@ -40,7 +40,7 @@ class AnalyticController extends BaseController
      *
      * @access public
      */
-    public function timeComparison()
+    public function timeComparison(): void
     {
         $project = $this->getProject();
 
@@ -69,7 +69,7 @@ class AnalyticController extends BaseController
      *
      * @access public
      */
-    public function averageTimeByColumn()
+    public function averageTimeByColumn(): void
     {
         $project = $this->getProject();
 
@@ -85,7 +85,7 @@ class AnalyticController extends BaseController
      *
      * @access public
      */
-    public function taskDistribution()
+    public function taskDistribution(): void
     {
         $project = $this->getProject();
 
@@ -101,7 +101,7 @@ class AnalyticController extends BaseController
      *
      * @access public
      */
-    public function userDistribution()
+    public function userDistribution(): void
     {
         $project = $this->getProject();
 
@@ -117,7 +117,7 @@ class AnalyticController extends BaseController
      *
      * @access public
      */
-    public function cfd()
+    public function cfd(): void
     {
         $this->commonAggregateMetrics('analytic/cfd', 'total', t('Cumulative flow diagram'));
     }
@@ -127,7 +127,7 @@ class AnalyticController extends BaseController
      *
      * @access public
      */
-    public function burndown()
+    public function burndown(): void
     {
         $this->commonAggregateMetrics('analytic/burndown', 'score', t('Burndown chart'));
     }
@@ -137,7 +137,7 @@ class AnalyticController extends BaseController
      *
      * @access public
      */
-    public function estimatedVsActualByColumn()
+    public function estimatedVsActualByColumn(): void
     {
         $project = $this->getProject();
 

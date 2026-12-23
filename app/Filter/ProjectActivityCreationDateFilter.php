@@ -19,7 +19,7 @@ class ProjectActivityCreationDateFilter extends BaseDateFilter implements Filter
      * @access public
      * @return string[]
      */
-    public function getAttributes()
+    public function getAttributes(): array
     {
         return ['created'];
     }

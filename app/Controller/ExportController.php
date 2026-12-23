@@ -53,7 +53,7 @@ class ExportController extends BaseController
      *
      * @access public
      */
-    public function tasks()
+    public function tasks(): void
     {
         $this->common('taskExport', 'export', t('Tasks'), 'tasks', t('Tasks Export'));
     }
@@ -63,7 +63,7 @@ class ExportController extends BaseController
      *
      * @access public
      */
-    public function subtasks()
+    public function subtasks(): void
     {
         $this->common('subtaskExport', 'export', t('Subtasks'), 'subtasks', t('Subtasks Export'));
     }
@@ -73,7 +73,7 @@ class ExportController extends BaseController
      *
      * @access public
      */
-    public function summary()
+    public function summary(): void
     {
         $project = $this->getProject();
 
@@ -107,7 +107,7 @@ class ExportController extends BaseController
      *
      * @access public
      */
-    public function transitions()
+    public function transitions(): void
     {
         $this->common('transitionExport', 'export', t('Transitions'), 'transitions', t('Task transitions export'));
     }

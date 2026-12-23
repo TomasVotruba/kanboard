@@ -25,7 +25,7 @@ class CurrencyModel extends Base
      * @access public
      * @return array
      */
-    public function getCurrencies()
+    public function getCurrencies(): array
     {
         return [
             'ARS' => t('ARS - Argentine Peso'),

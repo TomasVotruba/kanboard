@@ -19,7 +19,7 @@ class TaskStartsWithIdFilter extends BaseFilter implements FilterInterface
      * @access public
      * @return string[]
      */
-    public function getAttributes()
+    public function getAttributes(): array
     {
         return ['starts_with_id'];
     }

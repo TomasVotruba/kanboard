@@ -6,14 +6,14 @@ use Symfony\Component\EventDispatcher\EventSubscriberInterface;
 
 class BootstrapSubscriber extends BaseSubscriber implements EventSubscriberInterface
 {
-    public static function getSubscribedEvents()
+    public static function getSubscribedEvents(): array
     {
         return [
             'app.bootstrap' => 'execute',
         ];
     }
 
-    public function execute()
+    public function execute(): void
     {
         $this->logger->debug('Subscriber executed: '.__METHOD__);
         $this->configModel->generateMissingTokens();

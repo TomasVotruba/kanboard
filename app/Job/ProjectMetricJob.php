@@ -29,7 +29,7 @@ class ProjectMetricJob extends BaseJob
      * @access public
      * @param  integer $projectId
      */
-    public function execute($projectId)
+    public function execute($projectId): void
     {
         $this->logger->debug(__METHOD__.' Run project metrics calculation');
         $now = date('Y-m-d');

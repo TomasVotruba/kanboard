@@ -51,7 +51,7 @@ class TaskOverdueNotificationCommand extends BaseCommand
         return 0;
     }
 
-    public function showTable(OutputInterface $output, array $tasks)
+    public function showTable(OutputInterface $output, array $tasks): void
     {
         $rows = [];
 
@@ -143,7 +143,7 @@ class TaskOverdueNotificationCommand extends BaseCommand
      *
      * @access public
      */
-    public function sendUserOverdueTaskNotifications(array $user, array $tasks)
+    public function sendUserOverdueTaskNotifications(array $user, array $tasks): void
     {
         $user_tasks = [];
         $project_names = [];
@@ -169,7 +169,7 @@ class TaskOverdueNotificationCommand extends BaseCommand
      *
      * @access public
      */
-    public function sendUserOverdueTaskNotificationsToManagers(array $manager, array $tasks)
+    public function sendUserOverdueTaskNotificationsToManagers(array $manager, array $tasks): void
     {
         $this->userNotificationModel->sendUserNotification(
             $manager,

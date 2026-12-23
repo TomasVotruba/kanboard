@@ -10,7 +10,7 @@ namespace Kanboard\Controller;
  */
 class TaskMailController extends BaseController
 {
-    public function create(array $values = [], array $errors = [])
+    public function create(array $values = [], array $errors = []): void
     {
         $task = $this->getTask();
 
@@ -22,7 +22,7 @@ class TaskMailController extends BaseController
         ]));
     }
 
-    public function send()
+    public function send(): void
     {
         $task = $this->getTask();
         $values = $this->request->getValues();

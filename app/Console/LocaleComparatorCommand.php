@@ -36,14 +36,14 @@ class LocaleComparatorCommand extends BaseCommand
         return 0;
     }
 
-    public function show(array $strings)
+    public function show(array $strings): void
     {
         foreach ($strings as $string) {
             echo "    '".str_replace("'", "\'", $string)."' => '',".PHP_EOL;
         }
     }
 
-    public function compare(array $strings)
+    public function compare(array $strings): void
     {
         $reference_file = APP_DIR.DIRECTORY_SEPARATOR.'Locale'.DIRECTORY_SEPARATOR.self::REF_LOCALE.DIRECTORY_SEPARATOR.'translations.php';
         $reference = include $reference_file;

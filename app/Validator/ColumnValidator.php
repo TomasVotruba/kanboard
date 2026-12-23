@@ -20,7 +20,7 @@ class ColumnValidator extends BaseValidator
      * @param  array   $values           Required parameters to update a column
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    public function validateModification(array $values)
+    public function validateModification(array $values): array
     {
         $rules = [
             new Validators\Required('id', t('This value is required')),
@@ -42,7 +42,7 @@ class ColumnValidator extends BaseValidator
      * @param  array   $values           Required parameters to save an action
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    public function validateCreation(array $values)
+    public function validateCreation(array $values): array
     {
         $rules = [
             new Validators\Required('project_id', t('The project id is required')),

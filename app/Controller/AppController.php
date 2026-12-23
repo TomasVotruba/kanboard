@@ -19,7 +19,7 @@ class AppController extends Base
      * @param  bool   $withoutLayout
      * @param  string $message
      */
-    public function accessForbidden($withoutLayout = false, $message = '')
+    public function accessForbidden($withoutLayout = false, $message = ''): void
     {
         if ($this->request->isAjax()) {
             $this->response->json(['message' => $message ?: t('Access Forbidden')], 403);
@@ -37,7 +37,7 @@ class AppController extends Base
      * @access public
      * @param  boolean $withoutLayout
      */
-    public function notFound($withoutLayout = false)
+    public function notFound($withoutLayout = false): void
     {
         $this->response->html($this->helper->layout->app('app/notfound', [
             'title' => t('Page not found'),

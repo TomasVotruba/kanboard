@@ -17,7 +17,7 @@ class TaskStatusController extends BaseController
      *
      * @access public
      */
-    public function close()
+    public function close(): void
     {
         $this->changeStatus('close', 'task_status/close', t('Task closed successfully.'), t('Unable to close this task.'));
     }
@@ -27,7 +27,7 @@ class TaskStatusController extends BaseController
      *
      * @access public
      */
-    public function open()
+    public function open(): void
     {
         $this->changeStatus('open', 'task_status/open', t('Task opened successfully.'), t('Unable to open this task.'));
     }

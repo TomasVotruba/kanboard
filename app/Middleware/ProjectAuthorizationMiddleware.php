@@ -16,7 +16,7 @@ class ProjectAuthorizationMiddleware extends BaseMiddleware
     /**
      * Execute middleware
      */
-    public function execute()
+    public function execute(): void
     {
         $project_id = $this->request->getIntegerParam('project_id');
         $task_id = $this->request->getIntegerParam('task_id');

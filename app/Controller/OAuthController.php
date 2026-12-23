@@ -82,7 +82,7 @@ class OAuthController extends BaseController
      *
      * @access public
      */
-    public function unlink()
+    public function unlink(): void
     {
         $backend = $this->request->getStringParam('backend');
         $this->checkCSRFParam();

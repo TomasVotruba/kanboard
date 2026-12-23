@@ -15,7 +15,7 @@ class TaskPopoverController extends BaseController
      *
      * @access public
      */
-    public function screenshot()
+    public function screenshot(): void
     {
         $task = $this->getTask();
 

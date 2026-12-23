@@ -20,7 +20,7 @@ class CustomFilterController extends BaseController
      * @access public
      * @throws \Kanboard\Core\Controller\PageNotFoundException
      */
-    public function index()
+    public function index(): void
     {
         $project = $this->getProject();
 
@@ -36,7 +36,7 @@ class CustomFilterController extends BaseController
      *
      * @access public
      */
-    public function create(array $values = [], array $errors = [])
+    public function create(array $values = [], array $errors = []): void
     {
         $project = $this->getProject();
 
@@ -52,7 +52,7 @@ class CustomFilterController extends BaseController
      *
      * @access public
      */
-    public function save()
+    public function save(): void
     {
         $project = $this->getProject();
 
@@ -84,7 +84,7 @@ class CustomFilterController extends BaseController
      *
      * @access public
      */
-    public function confirm()
+    public function confirm(): void
     {
         $project = $this->getProject();
         $filter = $this->getCustomFilter($project);
@@ -103,7 +103,7 @@ class CustomFilterController extends BaseController
      *
      * @access public
      */
-    public function remove()
+    public function remove(): void
     {
         $this->checkCSRFParam();
         $project = $this->getProject();
@@ -127,7 +127,7 @@ class CustomFilterController extends BaseController
      * @throws AccessForbiddenException
      * @throws \Kanboard\Core\Controller\PageNotFoundException
      */
-    public function edit(array $values = [], array $errors = [])
+    public function edit(array $values = [], array $errors = []): void
     {
         $project = $this->getProject();
         $filter = $this->getCustomFilter($project);
@@ -148,7 +148,7 @@ class CustomFilterController extends BaseController
      *
      * @access public
      */
-    public function update()
+    public function update(): void
     {
         $project = $this->getProject();
         $filter = $this->getCustomFilter($project);

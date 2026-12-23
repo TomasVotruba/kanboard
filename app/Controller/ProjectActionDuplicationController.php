@@ -12,7 +12,7 @@ use Kanboard\Core\Controller\AccessForbiddenException;
  */
 class ProjectActionDuplicationController extends BaseController
 {
-    public function show()
+    public function show(): void
     {
         $project = $this->getProject();
         $projects = $this->projectUserRoleModel->getProjectsByUser($this->userSession->getId());
@@ -24,7 +24,7 @@ class ProjectActionDuplicationController extends BaseController
         ]));
     }
 
-    public function save()
+    public function save(): void
     {
         $project = $this->getProject();
         $src_project_id = $this->request->getValue('src_project_id');

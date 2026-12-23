@@ -39,7 +39,7 @@ class TaskCreationController extends BaseController
      * @access public
      * @throws PageNotFoundException
      */
-    public function show(array $values = [], $screenshot = '', array $files = [], array $errors = [])
+    public function show(array $values = [], $screenshot = '', array $files = [], array $errors = []): void
     {
         $project = $this->getProject();
         $swimlanesList = $this->swimlaneModel->getList($project['id'], false, true);
@@ -66,7 +66,7 @@ class TaskCreationController extends BaseController
      *
      * @access public
      */
-    public function save()
+    public function save(): void
     {
         $project = $this->getProject();
         $values = $this->request->getValues();
@@ -126,7 +126,7 @@ class TaskCreationController extends BaseController
      *
      * @throws PageNotFoundException
      */
-    public function duplicateProjects()
+    public function duplicateProjects(): void
     {
         $project = $this->getProject();
         $values = $this->request->getValues();

@@ -15,7 +15,7 @@ class SubtaskStatusController extends BaseController
      *
      * @access public
      */
-    public function change()
+    public function change(): void
     {
         $this->checkReusableGETCSRFParam();
         $task = $this->getTask();
@@ -41,7 +41,7 @@ class SubtaskStatusController extends BaseController
      *
      * @access public
      */
-    public function timer()
+    public function timer(): void
     {
         $this->checkReusableGETCSRFParam();
         $task = $this->getTask();

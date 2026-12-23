@@ -57,7 +57,7 @@ class LastLoginModel extends Base
      * @access public
      * @param  integer $user_id
      */
-    public function cleanup($user_id)
+    public function cleanup($user_id): void
     {
         $connections = $this->db
                             ->table(self::TABLE)

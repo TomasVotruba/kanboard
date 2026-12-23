@@ -15,7 +15,7 @@ class AuthController extends BaseController
      *
      * @access public
      */
-    public function login(array $values = [], array $errors = [])
+    public function login(array $values = [], array $errors = []): void
     {
         if ($this->userSession->isLogged()) {
             $this->response->redirect($this->helper->url->to('DashboardController', 'show'));
@@ -41,7 +41,7 @@ class AuthController extends BaseController
      *
      * @access public
      */
-    public function check()
+    public function check(): void
     {
         $values = $this->request->getValues();
 
@@ -63,7 +63,7 @@ class AuthController extends BaseController
      *
      * @access public
      */
-    public function logout()
+    public function logout(): void
     {
         if (! DISABLE_LOGOUT) {
             $this->checkCSRFParam();

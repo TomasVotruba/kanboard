@@ -20,7 +20,7 @@ class SubtaskController extends BaseController
      * @throws AccessForbiddenException
      * @throws PageNotFoundException
      */
-    public function create(array $values = [], array $errors = [])
+    public function create(array $values = [], array $errors = []): void
     {
         $task = $this->getTask();
 
@@ -115,7 +115,7 @@ class SubtaskController extends BaseController
      * @throws AccessForbiddenException
      * @throws PageNotFoundException
      */
-    public function edit(array $values = [], array $errors = [])
+    public function edit(array $values = [], array $errors = []): void
     {
         $task = $this->getTask();
         $subtask = $this->getSubtask($task);
@@ -164,7 +164,7 @@ class SubtaskController extends BaseController
      *
      * @access public
      */
-    public function confirm()
+    public function confirm(): void
     {
         $task = $this->getTask();
         $subtask = $this->getSubtask($task);
@@ -180,7 +180,7 @@ class SubtaskController extends BaseController
      *
      * @access public
      */
-    public function remove()
+    public function remove(): void
     {
         $this->checkCSRFParam();
         $task = $this->getTask();
@@ -203,7 +203,7 @@ class SubtaskController extends BaseController
 
 
 
-    public function movePosition()
+    public function movePosition(): void
     {
         $task = $this->getTask();
         $values = $this->request->getJson();

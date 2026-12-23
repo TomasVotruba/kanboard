@@ -19,7 +19,7 @@ class TaskRecurrenceModel extends TaskDuplicationModel
      * @access public
      * @return array
      */
-    public function getRecurrenceStatusList()
+    public function getRecurrenceStatusList(): array
     {
         return [
             TaskModel::RECURRING_STATUS_NONE    => t('No'),
@@ -33,7 +33,7 @@ class TaskRecurrenceModel extends TaskDuplicationModel
      * @access public
      * @return array
      */
-    public function getRecurrenceTriggerList()
+    public function getRecurrenceTriggerList(): array
     {
         return [
             TaskModel::RECURRING_TRIGGER_FIRST_COLUMN => t('When task is moved from first column'),
@@ -48,7 +48,7 @@ class TaskRecurrenceModel extends TaskDuplicationModel
      * @access public
      * @return array
      */
-    public function getRecurrenceBasedateList()
+    public function getRecurrenceBasedateList(): array
     {
         return [
             TaskModel::RECURRING_BASEDATE_DUEDATE     => t('Existing due date'),
@@ -62,7 +62,7 @@ class TaskRecurrenceModel extends TaskDuplicationModel
      * @access public
      * @return array
      */
-    public function getRecurrenceTimeframeList()
+    public function getRecurrenceTimeframeList(): array
     {
         return [
             TaskModel::RECURRING_TIMEFRAME_DAYS   => t('Day(s)'),
@@ -127,7 +127,7 @@ class TaskRecurrenceModel extends TaskDuplicationModel
      * @access public
      * @param  array   $values   Task fields
      */
-    public function calculateRecurringTaskDueDate(array &$values)
+    public function calculateRecurringTaskDueDate(array &$values): void
     {
         if (! empty($values['date_due']) && $values['recurrence_factor'] != 0) {
             if ($values['recurrence_basedate'] == TaskModel::RECURRING_BASEDATE_TRIGGERDATE) {

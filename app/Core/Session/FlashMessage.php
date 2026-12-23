@@ -18,7 +18,7 @@ class FlashMessage extends Base
      * @access public
      * @param  string  $message
      */
-    public function success($message)
+    public function success($message): void
     {
         $this->setMessage('success', $message);
     }
@@ -29,7 +29,7 @@ class FlashMessage extends Base
      * @access public
      * @param  string  $message
      */
-    public function failure($message)
+    public function failure($message): void
     {
         $this->setMessage('failure', $message);
     }
@@ -41,7 +41,7 @@ class FlashMessage extends Base
      * @param  string  $key
      * @param  string  $message
      */
-    public function setMessage($key, $message)
+    public function setMessage($key, $message): void
     {
         if (! session_exists('flash')) {
             session_set('flash', []);

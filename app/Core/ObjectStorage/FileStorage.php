@@ -60,7 +60,7 @@ class FileStorage implements ObjectStorageInterface
      * @param  string  $key
      * @param  string  $blob
      */
-    public function put($key, &$blob)
+    public function put($key, &$blob): void
     {
         $filename = $this->getSanitizedFilePath($key);
         $this->createFolder($key);
@@ -77,7 +77,7 @@ class FileStorage implements ObjectStorageInterface
      * @throws ObjectStorageException
      * @param  string  $key
      */
-    public function output($key)
+    public function output($key): void
     {
         readfile($this->getRealFilePath($key));
     }

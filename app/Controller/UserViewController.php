@@ -19,7 +19,7 @@ class UserViewController extends BaseController
      * @access public
      * @throws PageNotFoundException
      */
-    public function profile()
+    public function profile(): void
     {
         $user = $this->userModel->getById($this->request->getIntegerParam('user_id'));
 
@@ -38,7 +38,7 @@ class UserViewController extends BaseController
      *
      * @access public
      */
-    public function show()
+    public function show(): void
     {
         $user = $this->getUser();
         $this->response->html($this->helper->layout->user('user_view/show', [
@@ -54,7 +54,7 @@ class UserViewController extends BaseController
      *
      * @access public
      */
-    public function timesheet()
+    public function timesheet(): void
     {
         $user = $this->getUser();
 
@@ -78,7 +78,7 @@ class UserViewController extends BaseController
      *
      * @access public
      */
-    public function passwordReset()
+    public function passwordReset(): void
     {
         $user = $this->getUser();
         $this->response->html($this->helper->layout->user('user_view/password_reset', [
@@ -92,7 +92,7 @@ class UserViewController extends BaseController
      *
      * @access public
      */
-    public function lastLogin()
+    public function lastLogin(): void
     {
         $user = $this->getUser();
         $this->response->html($this->helper->layout->user('user_view/last', [
@@ -106,7 +106,7 @@ class UserViewController extends BaseController
      *
      * @access public
      */
-    public function sessions()
+    public function sessions(): void
     {
         if (! REMEMBER_ME_AUTH) {
             $this->response->status(404);
@@ -125,7 +125,7 @@ class UserViewController extends BaseController
      *
      * @access public
      */
-    public function removeSession()
+    public function removeSession(): void
     {
         $this->checkCSRFParam();
         $user = $this->getUser();
@@ -143,7 +143,7 @@ class UserViewController extends BaseController
      *
      * @access public
      */
-    public function notifications()
+    public function notifications(): void
     {
         $user = $this->getUser();
 
@@ -171,7 +171,7 @@ class UserViewController extends BaseController
      *
      * @access public
      */
-    public function integrations()
+    public function integrations(): void
     {
         $user = $this->getUser();
 
@@ -194,7 +194,7 @@ class UserViewController extends BaseController
      *
      * @access public
      */
-    public function external()
+    public function external(): void
     {
         $user = $this->getUser();
         $this->response->html($this->helper->layout->user('user_view/external', [
@@ -208,7 +208,7 @@ class UserViewController extends BaseController
      *
      * @access public
      */
-    public function share()
+    public function share(): void
     {
         $user = $this->getUser();
         $switch = $this->request->getStringParam('switch');

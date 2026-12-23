@@ -15,7 +15,7 @@ class CaptchaModel extends Base
 {
     private const MAX_ENTRIES = 500;
 
-    public function incrementFailedLogin($ipAddress)
+    public function incrementFailedLogin($ipAddress): void
     {
         $key = $this->getAddressKey($ipAddress);
         $data = $this->getCaptchaData();
@@ -30,7 +30,7 @@ class CaptchaModel extends Base
         $this->setCaptchaData($data);
     }
 
-    public function resetFailedLogin($ipAddress)
+    public function resetFailedLogin($ipAddress): void
     {
         $key = $this->getAddressKey($ipAddress);
         $data = $this->getCaptchaData();

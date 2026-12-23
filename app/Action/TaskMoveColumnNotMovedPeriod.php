@@ -29,7 +29,7 @@ class TaskMoveColumnNotMovedPeriod extends Base
      * @access public
      * @return array
      */
-    public function getCompatibleEvents()
+    public function getCompatibleEvents(): array
     {
         return [TaskModel::EVENT_DAILY_CRONJOB];
     }
@@ -40,7 +40,7 @@ class TaskMoveColumnNotMovedPeriod extends Base
      * @access public
      * @return array
      */
-    public function getActionRequiredParameters()
+    public function getActionRequiredParameters(): array
     {
         return [
             'duration' => t('Duration in days'),
@@ -55,7 +55,7 @@ class TaskMoveColumnNotMovedPeriod extends Base
      * @access public
      * @return string[]
      */
-    public function getEventRequiredParameters()
+    public function getEventRequiredParameters(): array
     {
         return ['tasks'];
     }

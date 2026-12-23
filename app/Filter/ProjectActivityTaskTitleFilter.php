@@ -18,7 +18,7 @@ class ProjectActivityTaskTitleFilter extends TaskTitleFilter implements FilterIn
      * @access public
      * @return string[]
      */
-    public function getAttributes()
+    public function getAttributes(): array
     {
         return ['title'];
     }

@@ -15,7 +15,7 @@ class ConfigController extends BaseController
      *
      * @access public
      */
-    public function index()
+    public function index(): void
     {
         $this->response->html($this->helper->layout->config('config/about', [
             'db_size' => $this->configModel->getDatabaseSize(),
@@ -81,7 +81,7 @@ class ConfigController extends BaseController
      *
      * @access public
      */
-    public function application(array $values = [], array $errors = [])
+    public function application(array $values = [], array $errors = []): void
     {
         $this->response->html($this->helper->layout->config('config/application', [
             'mail_transports' => $this->emailClient->getAvailableTransports(),
@@ -100,7 +100,7 @@ class ConfigController extends BaseController
      *
      * @access public
      */
-    public function email(array $values = [], array $errors = [])
+    public function email(array $values = [], array $errors = []): void
     {
         if (empty($values)) {
             $values = $this->configModel->getAll();
@@ -123,7 +123,7 @@ class ConfigController extends BaseController
      *
      * @access public
      */
-    public function project(array $values = [], array $errors = [])
+    public function project(array $values = [], array $errors = []): void
     {
         $this->response->html($this->helper->layout->config('config/project', [
             'colors' => $this->colorModel->getList(),
@@ -139,7 +139,7 @@ class ConfigController extends BaseController
      *
      * @access public
      */
-    public function board(array $values = [], array $errors = [])
+    public function board(array $values = [], array $errors = []): void
     {
         $this->response->html($this->helper->layout->config('config/board', [
             'title' => t('Settings').' &gt; '.t('Board settings'),
@@ -153,7 +153,7 @@ class ConfigController extends BaseController
      *
      * @access public
      */
-    public function integrations()
+    public function integrations(): void
     {
         $this->response->html($this->helper->layout->config('config/integrations', [
             'title' => t('Settings').' &gt; '.t('Integrations'),
@@ -165,7 +165,7 @@ class ConfigController extends BaseController
      *
      * @access public
      */
-    public function webhook()
+    public function webhook(): void
     {
         $this->response->html($this->helper->layout->config('config/webhook', [
             'title' => t('Settings').' &gt; '.t('Webhook settings'),
@@ -177,7 +177,7 @@ class ConfigController extends BaseController
      *
      * @access public
      */
-    public function api()
+    public function api(): void
     {
         $this->response->html($this->helper->layout->config('config/api', [
             'title' => t('Settings').' &gt; '.t('API'),
@@ -189,7 +189,7 @@ class ConfigController extends BaseController
      *
      * @access public
      */
-    public function downloadDb()
+    public function downloadDb(): void
     {
         $this->checkCSRFParam();
         $this->response->withFileDownload('db.sqlite.gz');
@@ -201,7 +201,7 @@ class ConfigController extends BaseController
      *
      * @access public
      */
-    public function optimizeDb()
+    public function optimizeDb(): void
     {
         $this->checkCSRFParam();
         $this->configModel->optimizeDatabase();
@@ -214,7 +214,7 @@ class ConfigController extends BaseController
      *
      * @access public
      */
-    public function uploadDb()
+    public function uploadDb(): void
     {
         $this->response->html($this->template->render('config/upload_db'));
     }
@@ -224,7 +224,7 @@ class ConfigController extends BaseController
      *
      * @access public
      */
-    public function saveUploadedDb()
+    public function saveUploadedDb(): void
     {
         $this->checkCSRFParam();
         $filename = $this->request->getFilePath('file');
@@ -243,7 +243,7 @@ class ConfigController extends BaseController
      *
      * @access public
      */
-    public function token()
+    public function token(): void
     {
         $type = $this->request->getStringParam('type');
 

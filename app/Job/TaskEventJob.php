@@ -31,7 +31,7 @@ class TaskEventJob extends BaseJob
      *
      * @param  int    $taskId
      */
-    public function execute($taskId, array $eventNames, array $changes = [], array $values = [], array $task = [])
+    public function execute($taskId, array $eventNames, array $changes = [], array $values = [], array $task = []): void
     {
         $event = TaskEventBuilder::getInstance($this->container)
             ->withTaskId($taskId)

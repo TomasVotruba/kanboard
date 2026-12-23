@@ -25,7 +25,7 @@ class Role
      * @access public
      * @return array
      */
-    public function getApplicationRoles()
+    public function getApplicationRoles(): array
     {
         return [
             self::APP_ADMIN => t('Administrator'),
@@ -40,7 +40,7 @@ class Role
      * @access public
      * @return array
      */
-    public function getProjectRoles()
+    public function getProjectRoles(): array
     {
         return [
             self::PROJECT_MANAGER => t('Project Manager'),

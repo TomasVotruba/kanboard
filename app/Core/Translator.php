@@ -196,7 +196,7 @@ class Translator
      * @static
      * @access public
      */
-    public static function unload()
+    public static function unload(): void
     {
         self::$locales = [];
     }

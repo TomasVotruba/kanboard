@@ -29,7 +29,7 @@ class TaskAssignCategoryColor extends Base
      * @access public
      * @return array
      */
-    public function getCompatibleEvents()
+    public function getCompatibleEvents(): array
     {
         return [
             TaskModel::EVENT_CREATE_UPDATE,
@@ -42,7 +42,7 @@ class TaskAssignCategoryColor extends Base
      * @access public
      * @return array
      */
-    public function getActionRequiredParameters()
+    public function getActionRequiredParameters(): array
     {
         return [
             'color_id' => t('Color'),
@@ -56,7 +56,7 @@ class TaskAssignCategoryColor extends Base
      * @access public
      * @return string[]
      */
-    public function getEventRequiredParameters()
+    public function getEventRequiredParameters(): array
     {
         return [
             'task_id',

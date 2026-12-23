@@ -39,7 +39,7 @@ class EmailJob extends BaseJob
      * @param  string $authorName
      * @param  string $authorEmail
      */
-    public function execute($recipientEmail, $recipientName, $subject, $html, $authorName, $authorEmail)
+    public function execute($recipientEmail, $recipientName, $subject, $html, $authorName, $authorEmail): void
     {
         $transport = $this->helper->mail->getMailTransport();
         $startTime = microtime(true);

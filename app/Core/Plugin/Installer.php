@@ -32,7 +32,7 @@ class Installer extends \Kanboard\Core\Base
      * @param  string $archiveUrl
      * @throws PluginInstallerException
      */
-    public function install($archiveUrl)
+    public function install($archiveUrl): void
     {
         $zip = $this->downloadPluginArchive($archiveUrl);
 
@@ -51,7 +51,7 @@ class Installer extends \Kanboard\Core\Base
      * @param  string $pluginId
      * @throws PluginInstallerException
      */
-    public function uninstall($pluginId)
+    public function uninstall($pluginId): void
     {
         $pluginFolder = PLUGINS_DIR.DIRECTORY_SEPARATOR.basename($pluginId);
 
@@ -73,7 +73,7 @@ class Installer extends \Kanboard\Core\Base
      * @param  string $archiveUrl
      * @throws PluginInstallerException
      */
-    public function update($archiveUrl)
+    public function update($archiveUrl): void
     {
         $zip = $this->downloadPluginArchive($archiveUrl);
 

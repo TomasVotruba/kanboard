@@ -162,7 +162,7 @@ class ReverseProxyUserProvider implements UserProviderInterface
      * @access public
      * @return array
      */
-    public function getExternalGroupIds()
+    public function getExternalGroupIds(): array
     {
         return [];
     }
@@ -173,7 +173,7 @@ class ReverseProxyUserProvider implements UserProviderInterface
      * @access public
      * @return array
      */
-    public function getExtraAttributes()
+    public function getExtraAttributes(): array
     {
         return [
             'is_ldap_user' => 1,

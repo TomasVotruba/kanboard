@@ -10,7 +10,7 @@ namespace Kanboard\Api\Authorization;
  */
 class SubtaskAuthorization extends ProjectAuthorization
 {
-    public function check($class, $method, $subtask_id)
+    public function check($class, $method, $subtask_id): void
     {
         if ($this->userSession->isLogged()) {
             $this->checkProjectPermission($class, $method, $this->subtaskModel->getProjectId($subtask_id));

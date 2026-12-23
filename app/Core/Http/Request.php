@@ -43,7 +43,7 @@ class Request extends Base
     /**
      * Set GET parameters
      */
-    public function setParams(array $params)
+    public function setParams(array $params): void
     {
         $this->get = array_merge($this->get, $params);
     }

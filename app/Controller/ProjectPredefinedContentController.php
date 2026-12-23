@@ -10,7 +10,7 @@ namespace Kanboard\Controller;
  */
 class ProjectPredefinedContentController extends BaseController
 {
-    public function show(array $values = [], array $errors = [])
+    public function show(array $values = [], array $errors = []): void
     {
         $project = $this->getProject();
 

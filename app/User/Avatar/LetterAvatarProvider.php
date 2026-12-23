@@ -113,7 +113,7 @@ class LetterAvatarProvider extends Base implements AvatarProviderInterface
      * @param  string $str
      * @return array
      */
-    protected function getHSL($str)
+    protected function getHSL($str): array
     {
         $hash = $this->hash($str);
         $hue = $hash % 359;

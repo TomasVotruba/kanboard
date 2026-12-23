@@ -33,7 +33,7 @@ class AuthValidator extends BaseValidator
      * @param  array   $values           Form values
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    protected function validateFields(array $values)
+    protected function validateFields(array $values): array
     {
         $v = new Validator($values, [
             new Validators\Required('username', t('The username is required')),
@@ -54,7 +54,7 @@ class AuthValidator extends BaseValidator
      * @param  array   $values           Form values
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    protected function validateLocking(array $values)
+    protected function validateLocking(array $values): array
     {
         $result = true;
         $errors = [];
@@ -75,7 +75,7 @@ class AuthValidator extends BaseValidator
      * @param  array   $values           Form values
      * @return array   $valid, $errors   [0] = Success or not, [1] = List of errors
      */
-    protected function validateCredentials(array $values)
+    protected function validateCredentials(array $values): array
     {
         $result = true;
         $errors = [];
@@ -95,7 +95,7 @@ class AuthValidator extends BaseValidator
      * @param  array   $values           Form values
      * @return array
      */
-    protected function validateCaptcha(array $values)
+    protected function validateCaptcha(array $values): array
     {
         $result = true;
         $errors = [];

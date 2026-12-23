@@ -16,7 +16,7 @@ class AvatarFileController extends BaseController
     /**
      * Display avatar page
      */
-    public function show()
+    public function show(): void
     {
         $user = $this->getUser();
 
@@ -28,7 +28,7 @@ class AvatarFileController extends BaseController
     /**
      * Upload Avatar
      */
-    public function upload()
+    public function upload(): void
     {
         $this->checkCSRFParam();
         $user = $this->getUser();
@@ -49,7 +49,7 @@ class AvatarFileController extends BaseController
     /**
      * Remove Avatar image
      */
-    public function remove()
+    public function remove(): void
     {
         $this->checkCSRFParam();
         $user = $this->getUser();
@@ -61,7 +61,7 @@ class AvatarFileController extends BaseController
     /**
      * Show Avatar image (public)
      */
-    public function image()
+    public function image(): void
     {
         $user_id = $this->request->getIntegerParam('user_id');
         $size = $this->request->getStringParam('size', 48);

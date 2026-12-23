@@ -24,7 +24,7 @@ class ColumnRestrictionModel extends Base
      *
      * @return array
      */
-    public function getRules()
+    public function getRules(): array
     {
         return [
             self::RULE_ALLOW_TASK_CREATION    => t('Task creation is permitted for this column'),

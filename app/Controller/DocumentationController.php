@@ -12,7 +12,7 @@ use Parsedown;
  */
 class DocumentationController extends BaseController
 {
-    public function shortcuts()
+    public function shortcuts(): void
     {
         $this->response->html($this->template->render('config/keyboard_shortcuts'));
     }

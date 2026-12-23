@@ -22,7 +22,7 @@ class Runner extends Base
     /**
      * Execute middleware and controller
      */
-    public function execute()
+    public function execute(): void
     {
         try {
             $this->executeMiddleware();

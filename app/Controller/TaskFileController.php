@@ -34,7 +34,7 @@ class TaskFileController extends BaseController
      *
      * @access public
      */
-    public function create()
+    public function create(): void
     {
         $task = $this->getTask();
 
@@ -49,7 +49,7 @@ class TaskFileController extends BaseController
      *
      * @access public
      */
-    public function save()
+    public function save(): void
     {
         $this->checkReusableCSRFParam();
         $task = $this->getTask();
@@ -75,7 +75,7 @@ class TaskFileController extends BaseController
      *
      * @access public
      */
-    public function remove()
+    public function remove(): void
     {
         $this->checkCSRFParam();
         $task = $this->getTask();
@@ -95,7 +95,7 @@ class TaskFileController extends BaseController
      *
      * @access public
      */
-    public function confirm()
+    public function confirm(): void
     {
         $task = $this->getTask();
         $file = $this->getFile();

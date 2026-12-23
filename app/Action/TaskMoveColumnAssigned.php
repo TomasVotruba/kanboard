@@ -29,7 +29,7 @@ class TaskMoveColumnAssigned extends Base
      * @access public
      * @return array
      */
-    public function getCompatibleEvents()
+    public function getCompatibleEvents(): array
     {
         return [
             TaskModel::EVENT_ASSIGNEE_CHANGE,
@@ -43,7 +43,7 @@ class TaskMoveColumnAssigned extends Base
      * @access public
      * @return array
      */
-    public function getActionRequiredParameters()
+    public function getActionRequiredParameters(): array
     {
         return [
             'src_column_id' => t('Source column'),
@@ -57,7 +57,7 @@ class TaskMoveColumnAssigned extends Base
      * @access public
      * @return string[]
      */
-    public function getEventRequiredParameters()
+    public function getEventRequiredParameters(): array
     {
         return [
             'task_id',

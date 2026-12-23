@@ -72,7 +72,7 @@ class ProjectActivityModel extends Base
      * @access public
      * @param  integer $ts Timestamp
      */
-    public function cleanup($ts)
+    public function cleanup($ts): void
     {
         $this->db->table(self::TABLE)->lt('date_creation', $ts)->remove();
     }

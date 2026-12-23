@@ -17,7 +17,7 @@ class SubtaskRestrictionController extends BaseController
      *
      * @access public
      */
-    public function show()
+    public function show(): void
     {
         $task = $this->getTask();
         $subtask = $this->getSubtask($task);
@@ -39,7 +39,7 @@ class SubtaskRestrictionController extends BaseController
      *
      * @access public
      */
-    public function save()
+    public function save(): void
     {
         $task = $this->getTask();
         $subtask = $this->getSubtask($task);

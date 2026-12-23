@@ -29,7 +29,7 @@ class TaskEmailNoActivity extends Base
      * @access public
      * @return array
      */
-    public function getCompatibleEvents()
+    public function getCompatibleEvents(): array
     {
         return [
             TaskModel::EVENT_DAILY_CRONJOB,
@@ -42,7 +42,7 @@ class TaskEmailNoActivity extends Base
      * @access public
      * @return array
      */
-    public function getActionRequiredParameters()
+    public function getActionRequiredParameters(): array
     {
         return [
             'user_id' => t('User that will receive the email'),
@@ -57,7 +57,7 @@ class TaskEmailNoActivity extends Base
      * @access public
      * @return string[]
      */
-    public function getEventRequiredParameters()
+    public function getEventRequiredParameters(): array
     {
         return ['tasks'];
     }

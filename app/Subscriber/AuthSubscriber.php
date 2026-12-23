@@ -23,7 +23,7 @@ class AuthSubscriber extends BaseSubscriber implements EventSubscriberInterface
      * @access public
      * @return array
      */
-    public static function getSubscribedEvents()
+    public static function getSubscribedEvents(): array
     {
         return [
             AuthenticationManager::EVENT_SUCCESS => 'afterLogin',
@@ -37,7 +37,7 @@ class AuthSubscriber extends BaseSubscriber implements EventSubscriberInterface
      *
      * @access public
      */
-    public function afterLogin(AuthSuccessEvent $event)
+    public function afterLogin(AuthSuccessEvent $event): void
     {
         $this->logger->debug('Subscriber executed: '.__METHOD__);
 
@@ -74,7 +74,7 @@ class AuthSubscriber extends BaseSubscriber implements EventSubscriberInterface
      *
      * @access public
      */
-    public function afterLogout()
+    public function afterLogout(): void
     {
         $this->logger->debug('Subscriber executed: '.__METHOD__);
         $credentials = $this->rememberMeCookie->read();
@@ -95,7 +95,7 @@ class AuthSubscriber extends BaseSubscriber implements EventSubscriberInterface
      *
      * @access public
      */
-    public function onLoginFailure(AuthFailureEvent $event)
+    public function onLoginFailure(AuthFailureEvent $event): void
     {
         $this->logger->debug('Subscriber executed: '.__METHOD__);
         $username = $event->getUsername();

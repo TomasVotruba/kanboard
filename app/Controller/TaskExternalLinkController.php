@@ -20,7 +20,7 @@ class TaskExternalLinkController extends BaseController
      * @throws PageNotFoundException
      * @throws \Kanboard\Core\Controller\AccessForbiddenException
      */
-    public function find(array $values = [], array $errors = [])
+    public function find(array $values = [], array $errors = []): void
     {
         $task = $this->getTask();
 
@@ -37,7 +37,7 @@ class TaskExternalLinkController extends BaseController
      *
      * @access public
      */
-    public function create()
+    public function create(): void
     {
         $task = $this->getTask();
         $values = $this->request->getValues();
@@ -68,7 +68,7 @@ class TaskExternalLinkController extends BaseController
      *
      * @access public
      */
-    public function save()
+    public function save(): void
     {
         $task = $this->getTask();
         $values = $this->request->getValues();
@@ -103,7 +103,7 @@ class TaskExternalLinkController extends BaseController
      * @throws PageNotFoundException
      * @throws \Kanboard\Core\Controller\AccessForbiddenException
      */
-    public function edit(array $values = [], array $errors = [])
+    public function edit(array $values = [], array $errors = []): void
     {
         $task = $this->getTask();
         $link = $this->getExternalTaskLink($task);
@@ -147,7 +147,7 @@ class TaskExternalLinkController extends BaseController
      *
      * @access public
      */
-    public function confirm()
+    public function confirm(): void
     {
         $task = $this->getTask();
         $link = $this->getExternalTaskLink($task);
@@ -163,7 +163,7 @@ class TaskExternalLinkController extends BaseController
      *
      * @access public
      */
-    public function remove()
+    public function remove(): void
     {
         $this->checkCSRFParam();
         $task = $this->getTask();

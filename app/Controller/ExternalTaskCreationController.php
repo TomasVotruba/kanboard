@@ -12,7 +12,7 @@ use Kanboard\Core\ExternalTask\ExternalTaskException;
  */
 class ExternalTaskCreationController extends BaseController
 {
-    public function step1(array $values = [], $errorMessage = '')
+    public function step1(array $values = [], $errorMessage = ''): void
     {
         $project = $this->getProject();
         $providerName = $this->request->getStringParam('provider_name');
@@ -34,7 +34,7 @@ class ExternalTaskCreationController extends BaseController
         ]));
     }
 
-    public function step2(array $values = [], array $errors = [])
+    public function step2(array $values = [], array $errors = []): void
     {
         $project = $this->getProject();
         $providerName = $this->request->getStringParam('provider_name');
@@ -76,7 +76,7 @@ class ExternalTaskCreationController extends BaseController
         }
     }
 
-    public function step3()
+    public function step3(): void
     {
         $project = $this->getProject();
         $values = $this->request->getValues();

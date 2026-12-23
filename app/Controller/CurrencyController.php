@@ -15,7 +15,7 @@ class CurrencyController extends BaseController
      *
      * @access public
      */
-    public function show()
+    public function show(): void
     {
         $this->response->html($this->helper->layout->config('currency/show', [
             'application_currency' => $this->configModel->get('application_currency'),
@@ -30,7 +30,7 @@ class CurrencyController extends BaseController
      *
      * @access public
      */
-    public function create(array $values = [], array $errors = [])
+    public function create(array $values = [], array $errors = []): void
     {
         $this->response->html($this->template->render('currency/create', [
             'values'     => $values,
@@ -44,7 +44,7 @@ class CurrencyController extends BaseController
      *
      * @access public
      */
-    public function save()
+    public function save(): void
     {
         $values = $this->request->getValues();
         list($valid, $errors) = $this->currencyValidator->validateCreation($values);
@@ -67,7 +67,7 @@ class CurrencyController extends BaseController
      *
      * @access public
      */
-    public function change(array $values = [], array $errors = [])
+    public function change(array $values = [], array $errors = []): void
     {
         if (empty($values)) {
             $values['application_currency'] = $this->configModel->get('application_currency');
@@ -85,7 +85,7 @@ class CurrencyController extends BaseController
      *
      * @access public
      */
-    public function update()
+    public function update(): void
     {
         $values = array_intersect_key($this->request->getValues(), ['application_currency' => '']);
 

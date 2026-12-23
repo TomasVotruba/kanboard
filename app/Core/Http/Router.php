@@ -96,7 +96,7 @@ class Router extends Base
      *
      * @access public
      */
-    public function dispatch()
+    public function dispatch(): void
     {
         $controller = $this->request->getStringParam('controller');
         $action = $this->request->getStringParam('action');

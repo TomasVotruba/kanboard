@@ -19,7 +19,7 @@ class ProjectActivityTaskStatusFilter extends BaseFilter implements FilterInterf
      * @access public
      * @return string[]
      */
-    public function getAttributes()
+    public function getAttributes(): array
     {
         return ['status'];
     }

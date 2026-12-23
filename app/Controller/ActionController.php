@@ -15,7 +15,7 @@ class ActionController extends BaseController
      *
      * @access public
      */
-    public function index()
+    public function index(): void
     {
         $project = $this->getProject();
         $actions = $this->actionModel->getAllByProject($project['id']);
@@ -43,7 +43,7 @@ class ActionController extends BaseController
      *
      * @access public
      */
-    public function confirm()
+    public function confirm(): void
     {
         $project = $this->getProject();
         $action = $this->getAction($project);
@@ -62,7 +62,7 @@ class ActionController extends BaseController
      *
      * @access public
      */
-    public function remove()
+    public function remove(): void
     {
         $this->checkCSRFParam();
         $project = $this->getProject();

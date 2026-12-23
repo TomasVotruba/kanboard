@@ -15,7 +15,7 @@ class TaskSuppressionController extends BaseController
     /**
      * Confirmation dialog box before to remove the task
      */
-    public function confirm()
+    public function confirm(): void
     {
         $task = $this->getTask();
 
@@ -32,7 +32,7 @@ class TaskSuppressionController extends BaseController
     /**
      * Remove a task
      */
-    public function remove()
+    public function remove(): void
     {
         $task = $this->getTask();
         $this->checkCSRFParam();

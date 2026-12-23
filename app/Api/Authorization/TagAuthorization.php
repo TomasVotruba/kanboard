@@ -10,7 +10,7 @@ namespace Kanboard\Api\Authorization;
  */
 class TagAuthorization extends ProjectAuthorization
 {
-    public function check($class, $method, $tag_id)
+    public function check($class, $method, $tag_id): void
     {
         if ($this->userSession->isLogged()) {
             $tag = $this->tagModel->getById($tag_id);

@@ -61,7 +61,7 @@ class SubtaskModel extends Base
      * @access public
      * @return string[]
      */
-    public function getStatusList()
+    public function getStatusList(): array
     {
         return [
             self::STATUS_TODO       => 'Todo',

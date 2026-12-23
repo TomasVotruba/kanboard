@@ -10,7 +10,7 @@ namespace Kanboard\Api\Authorization;
  */
 class ColumnAuthorization extends ProjectAuthorization
 {
-    public function check($class, $method, $column_id)
+    public function check($class, $method, $column_id): void
     {
         if ($this->userSession->isLogged()) {
             $this->checkProjectPermission($class, $method, $this->columnModel->getProjectId($column_id));

@@ -10,7 +10,7 @@ namespace Kanboard\Controller;
  */
 class CommentMailController extends BaseController
 {
-    public function create(array $values = [], array $errors = [])
+    public function create(array $values = [], array $errors = []): void
     {
         $task = $this->getTask();
 
@@ -22,7 +22,7 @@ class CommentMailController extends BaseController
         ]));
     }
 
-    public function save()
+    public function save(): void
     {
         $task = $this->getTask();
         $values = $this->request->getValues();

@@ -132,7 +132,7 @@ class UserHelper extends Base
      * @param  integer   $userID   User id
      * @return array
      */
-    public function getUsersGroupNames($userID)
+    public function getUsersGroupNames($userID): array
     {
         $groupsList = array_column($this->groupMemberModel->getGroups($userID), 'name');
         $limitedList = $groupsList;

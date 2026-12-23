@@ -39,7 +39,7 @@ class TransitionExport extends Base
      * @access protected
      * @return string[]
      */
-    protected function getColumns()
+    protected function getColumns(): array
     {
         return [
             e('Id'),
@@ -58,7 +58,7 @@ class TransitionExport extends Base
      * @access protected
      * @return array
      */
-    protected function format(array $transition)
+    protected function format(array $transition): array
     {
         return [
             (int) $transition['id'],

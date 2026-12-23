@@ -15,7 +15,7 @@ use Symfony\Component\Console\Output\NullOutput;
  */
 class CronjobController extends BaseController
 {
-    public function run()
+    public function run(): void
     {
         $this->checkWebhookToken();
 

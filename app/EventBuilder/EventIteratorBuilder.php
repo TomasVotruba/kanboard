@@ -28,7 +28,7 @@ class EventIteratorBuilder implements Iterator
     }
 
     #[\ReturnTypeWillChange]
-    public function rewind()
+    public function rewind(): void
     {
         $this->position = 0;
     }
@@ -49,7 +49,7 @@ class EventIteratorBuilder implements Iterator
     }
 
     #[\ReturnTypeWillChange]
-    public function next()
+    public function next(): void
     {
         ++$this->position;
     }

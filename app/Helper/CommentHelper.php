@@ -13,7 +13,7 @@ use Kanboard\Model\UserMetadataModel;
  */
 class CommentHelper extends Base
 {
-    public function toggleSorting()
+    public function toggleSorting(): void
     {
         $oldDirection = $this->userMetadataCacheDecorator->get(UserMetadataModel::KEY_COMMENT_SORTING_DIRECTION, 'ASC');
         $newDirection = $oldDirection === 'ASC' ? 'DESC' : 'ASC';

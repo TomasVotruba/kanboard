@@ -30,7 +30,7 @@ class TaskAssignCategoryLink extends Base
      * @access public
      * @return array
      */
-    public function getCompatibleEvents()
+    public function getCompatibleEvents(): array
     {
         return [
             TaskLinkModel::EVENT_CREATE_UPDATE,
@@ -43,7 +43,7 @@ class TaskAssignCategoryLink extends Base
      * @access public
      * @return array
      */
-    public function getActionRequiredParameters()
+    public function getActionRequiredParameters(): array
     {
         return [
             'category_id' => t('Category'),
@@ -57,7 +57,7 @@ class TaskAssignCategoryLink extends Base
      * @access public
      * @return string[]
      */
-    public function getEventRequiredParameters()
+    public function getEventRequiredParameters(): array
     {
         return [
             'task_link' => [

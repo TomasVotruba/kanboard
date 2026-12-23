@@ -19,7 +19,7 @@ class TaskMovedDateRangeFilter extends BaseDateRangeFilter implements FilterInte
      * @access public
      * @return string[]
      */
-    public function getAttributes()
+    public function getAttributes(): array
     {
         return ['movedRange'];
     }

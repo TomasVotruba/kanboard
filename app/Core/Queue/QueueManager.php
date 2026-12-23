@@ -59,7 +59,7 @@ class QueueManager extends Base
      * @access public
      * @throws LogicException
      */
-    public function listen()
+    public function listen(): void
     {
         if ($this->queue === null) {
             throw new LogicException('No queue driver defined or unable to connect to broker!');
