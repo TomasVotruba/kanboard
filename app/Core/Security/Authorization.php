@@ -34,9 +34,8 @@ class Authorization
      * @param  string  $controller
      * @param  string  $method
      * @param  string  $role
-     * @return boolean
      */
-    public function isAllowed($controller, $method, $role)
+    public function isAllowed($controller, $method, $role): bool
     {
         $roles = $this->accessMap->getRoles($controller, $method);
         return in_array($role, $roles);

@@ -18,9 +18,8 @@ class Installer extends \Kanboard\Core\Base
      *
      * @static
      * @access public
-     * @return bool
      */
-    public static function isConfigured()
+    public static function isConfigured(): bool
     {
         return PLUGIN_INSTALLER && is_writable(PLUGINS_DIR) && extension_loaded('zip');
     }

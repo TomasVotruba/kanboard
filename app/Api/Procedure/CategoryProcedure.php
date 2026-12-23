@@ -45,7 +45,7 @@ class CategoryProcedure extends BaseProcedure
         return $valid ? $this->categoryModel->create($values) : false;
     }
 
-    public function updateCategory($id, $name, $color_id = null)
+    public function updateCategory($id, $name, $color_id = null): bool
     {
         CategoryAuthorization::getInstance($this->container)->check($this->getClassName(), 'updateCategory', $id);
 

@@ -32,9 +32,8 @@ class SubtaskStatusModel extends Base
      *
      * @access public
      * @param  integer   $user_id
-     * @return boolean
      */
-    public function hasSubtaskInProgress($user_id)
+    public function hasSubtaskInProgress($user_id): bool
     {
         return $this->configModel->get('subtask_restriction') == 1 &&
             $this->db->table(SubtaskModel::TABLE)

@@ -90,7 +90,7 @@ class CommentProcedure extends BaseProcedure
         return $valid ? $this->commentModel->create($values) : false;
     }
 
-    public function updateComment($id, $content)
+    public function updateComment($id, $content): bool
     {
         CommentAuthorization::getInstance($this->container)->check($this->getClassName(), 'updateComment', $id);
 

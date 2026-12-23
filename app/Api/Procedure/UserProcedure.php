@@ -148,7 +148,7 @@ class UserProcedure extends BaseProcedure
         return LdapUser::getUser($ldap, $username);
     }
 
-    public function updateUser($id, $username = null, $name = null, $email = null, $role = null)
+    public function updateUser($id, $username = null, $name = null, $email = null, $role = null): bool
     {
         $values = $this->filterValues([
             'id' => $id,

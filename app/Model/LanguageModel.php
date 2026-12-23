@@ -203,9 +203,8 @@ class LanguageModel extends Base
      * Check if current language requires RTL direction
      *
      * @access public
-     * @return bool
      */
-    public function isRtlLanguage()
+    public function isRtlLanguage(): bool
     {
         $rtlJsLanguageCodes = [
             'ar',

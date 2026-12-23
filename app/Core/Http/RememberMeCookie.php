@@ -53,9 +53,8 @@ class RememberMeCookie extends Base
      * Return true if the current user has a RememberMe cookie
      *
      * @access public
-     * @return bool
      */
-    public function hasCookie()
+    public function hasCookie(): bool
     {
         return $this->request->getCookie(self::COOKIE_NAME) !== '';
     }
@@ -67,9 +66,8 @@ class RememberMeCookie extends Base
      * @param  string   $token        Session token
      * @param  string   $sequence     Sequence token
      * @param  string   $expiration   Cookie expiration
-     * @return boolean
      */
-    public function write($token, $sequence, $expiration)
+    public function write($token, $sequence, $expiration): bool
     {
         return setcookie(self::COOKIE_NAME, $this->encode($token, $sequence), $this->getCookieOptions($expiration));
     }
@@ -95,9 +93,8 @@ class RememberMeCookie extends Base
      * Remove the cookie
      *
      * @access public
-     * @return boolean
      */
-    public function remove()
+    public function remove(): bool
     {
         return setcookie(self::COOKIE_NAME, '', $this->getCookieOptions(time() - 3600));
     }

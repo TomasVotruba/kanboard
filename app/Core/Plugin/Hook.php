@@ -48,9 +48,8 @@ class Hook
      *
      * @access public
      * @param  string  $hook
-     * @return boolean
      */
-    public function exists($hook)
+    public function exists($hook): bool
     {
         return isset($this->hooks[$hook]);
     }

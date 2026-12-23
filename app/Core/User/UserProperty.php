@@ -62,9 +62,8 @@ class UserProperty
      * @static
      * @access public
      * @param  string $value
-     * @return boolean
      */
-    public static function isNotEmptyValue($value)
+    public static function isNotEmptyValue($value): bool
     {
         return $value !== null && $value !== '';
     }

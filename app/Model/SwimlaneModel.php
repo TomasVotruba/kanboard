@@ -405,9 +405,8 @@ class SwimlaneModel extends Base
      * @param  integer  $projectId
      * @param  integer  $swimlaneId
      * @param  integer  $position
-     * @return boolean
      */
-    public function changePosition($projectId, $swimlaneId, $position)
+    public function changePosition($projectId, $swimlaneId, $position): bool
     {
         if ($position < 1 || $position > $this->db->table(self::TABLE)->eq('project_id', $projectId)->count()) {
             return false;

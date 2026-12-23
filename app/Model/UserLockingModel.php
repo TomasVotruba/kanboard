@@ -96,9 +96,8 @@ class UserLockingModel extends Base
      * @access public
      * @param  string  $username
      * @param  integer $tries
-     * @return boolean
      */
-    public function hasCaptcha($username, $tries = BRUTEFORCE_CAPTCHA)
+    public function hasCaptcha($username, $tries = BRUTEFORCE_CAPTCHA): bool
     {
         return $this->getFailedLogin($username) >= $tries;
     }

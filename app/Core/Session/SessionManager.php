@@ -25,9 +25,8 @@ class SessionManager extends Base
      *
      * @static
      * @access public
-     * @return boolean
      */
-    public static function isOpen()
+    public static function isOpen(): bool
     {
         return session_id() !== '';
     }

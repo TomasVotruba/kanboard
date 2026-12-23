@@ -376,9 +376,8 @@ class Paginator
      * Return true if the collection is empty
      *
      * @access public
-     * @return boolean
      */
-    public function isEmpty()
+    public function isEmpty(): bool
     {
         return $this->total === 0;
     }
@@ -519,9 +518,8 @@ class Paginator
      * Return true if there is no pagination to show
      *
      * @access public
-     * @return boolean
      */
-    public function hasNothingToShow()
+    public function hasNothingToShow(): bool
     {
         return $this->offset === 0 && ($this->total - $this->offset) <= $this->limit;
     }

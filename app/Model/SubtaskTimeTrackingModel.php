@@ -158,9 +158,8 @@ class SubtaskTimeTrackingModel extends Base
      * @access public
      * @param  integer   $subtask_id
      * @param  integer   $user_id
-     * @return boolean
      */
-    public function logStartTime($subtask_id, $user_id)
+    public function logStartTime($subtask_id, $user_id): bool
     {
         return
             ! $this->hasTimer($subtask_id, $user_id) &&

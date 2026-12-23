@@ -54,9 +54,8 @@ class Role
      *
      * @access public
      * @param  string $role
-     * @return bool
      */
-    public function isCustomProjectRole($role)
+    public function isCustomProjectRole($role): bool
     {
         return ! empty($role) && $role !== self::PROJECT_MANAGER && $role !== self::PROJECT_MEMBER && $role !== self::PROJECT_VIEWER;
     }

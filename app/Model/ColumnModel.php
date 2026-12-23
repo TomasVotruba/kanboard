@@ -252,9 +252,8 @@ class ColumnModel extends Base
      * @param  integer  $project_id
      * @param  integer  $column_id
      * @param  integer  $position
-     * @return boolean
      */
-    public function changePosition($project_id, $column_id, $position)
+    public function changePosition($project_id, $column_id, $position): bool
     {
         if ($position < 1 || $position > $this->db->table(self::TABLE)->eq('project_id', $project_id)->count()) {
             return false;

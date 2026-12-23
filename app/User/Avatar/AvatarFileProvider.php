@@ -31,9 +31,8 @@ class AvatarFileProvider extends Base implements AvatarProviderInterface
      * Determine if the provider is active
      *
      * @access public
-     * @return boolean
      */
-    public function isActive(array $user)
+    public function isActive(array $user): bool
     {
         return !empty($user['avatar_path']);
     }

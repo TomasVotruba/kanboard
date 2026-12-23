@@ -89,7 +89,7 @@ class SessionHandler implements SessionHandlerInterface, SessionIdInterface, Ses
     }
 
     #[\ReturnTypeWillChange]
-    public function validateId($sessionID)
+    public function validateId($sessionID): bool
     {
         // Used by session.use_strict_mode: only accept sessions that read() can load.
         return $this->read($sessionID) !== '';

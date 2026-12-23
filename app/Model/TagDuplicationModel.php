@@ -18,9 +18,8 @@ class TagDuplicationModel extends Base
      * @access public
      * @param  integer $src_project_id
      * @param  integer $dst_project_id
-     * @return bool
      */
-    public function duplicate($src_project_id, $dst_project_id)
+    public function duplicate($src_project_id, $dst_project_id): bool
     {
         $tags = $this->tagModel->getAllByProject($src_project_id);
         $results = [];

@@ -67,9 +67,8 @@ class ProjectRoleHelper extends Base
      * @param  int $projectId
      * @param  int $columnId
      * @param  int $assigneeId
-     * @return bool
      */
-    public function isSortableColumn($projectId, $columnId, $assigneeId = null)
+    public function isSortableColumn($projectId, $columnId, $assigneeId = null): bool
     {
         $role = $this->getProjectUserRole($projectId);
 
@@ -164,9 +163,8 @@ class ProjectRoleHelper extends Base
      * Return true if the user can move a task out of the project
      *
      * @param  int $projectId
-     * @return bool
      */
-    public function canMoveTaskToAnotherProject($projectId)
+    public function canMoveTaskToAnotherProject($projectId): bool
     {
         $role = $this->getProjectUserRole($projectId);
 
@@ -322,9 +320,8 @@ class ProjectRoleHelper extends Base
      * @param  int    $projectId
      * @param  int    $columnId
      * @param  string $role
-     * @return bool
      */
-    protected function isAllowedToChangeTaskStatus($projectId, $columnId, $role)
+    protected function isAllowedToChangeTaskStatus($projectId, $columnId, $role): bool
     {
         $columnRestrictions = $this->columnRestrictionCacheDecorator->getAllByRole($projectId, $role);
 
@@ -347,9 +344,8 @@ class ProjectRoleHelper extends Base
      * @param  int    $projectId
      * @param  int    $columnId
      * @param  string $role
-     * @return bool
      */
-    protected function isAllowedToCreateTask($projectId, $columnId, $role)
+    protected function isAllowedToCreateTask($projectId, $columnId, $role): bool
     {
         $columnRestrictions = $this->columnRestrictionCacheDecorator->getAllByRole($projectId, $role);
 

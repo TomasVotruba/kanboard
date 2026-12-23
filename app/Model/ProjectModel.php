@@ -427,9 +427,8 @@ class ProjectModel extends Base
      * @access public
      * @param  integer   $project_id    Project id
      * @param  integer   $timestamp     Timestamp
-     * @return bool
      */
-    public function isModifiedSince($project_id, $timestamp)
+    public function isModifiedSince($project_id, $timestamp): bool
     {
         return (bool) $this->db->table(self::TABLE)
                                 ->eq('id', $project_id)
@@ -456,9 +455,8 @@ class ProjectModel extends Base
      *
      * @access public
      * @param  array    $values    Form values
-     * @return bool
      */
-    public function update(array $values)
+    public function update(array $values): bool
     {
         if (! empty($values['identifier'])) {
             $values['identifier'] = strtoupper($values['identifier']);
@@ -531,9 +529,8 @@ class ProjectModel extends Base
      *
      * @access public
      * @param  integer   $project_id    Project id
-     * @return bool
      */
-    public function enable($project_id)
+    public function enable($project_id): bool
     {
         return $this->exists($project_id) &&
                $this->db
@@ -547,9 +544,8 @@ class ProjectModel extends Base
      *
      * @access public
      * @param  integer   $project_id   Project id
-     * @return bool
      */
-    public function disable($project_id)
+    public function disable($project_id): bool
     {
         return $this->exists($project_id) &&
                $this->db
@@ -563,9 +559,8 @@ class ProjectModel extends Base
      *
      * @access public
      * @param  integer   $project_id    Project id
-     * @return bool
      */
-    public function enablePublicAccess($project_id)
+    public function enablePublicAccess($project_id): bool
     {
         return $this->exists($project_id) &&
                $this->db
@@ -579,9 +574,8 @@ class ProjectModel extends Base
      *
      * @access public
      * @param  integer   $project_id    Project id
-     * @return bool
      */
-    public function disablePublicAccess($project_id)
+    public function disablePublicAccess($project_id): bool
     {
         return $this->exists($project_id) &&
                $this->db
@@ -595,9 +589,8 @@ class ProjectModel extends Base
      *
      * @param  integer $project_id  Project id
      * @param  bool    $global_tags New global tag value
-     * @return bool
      */
-    public function changeGlobalTagUsage($project_id, $global_tags)
+    public function changeGlobalTagUsage($project_id, $global_tags): bool
     {
         return $this->exists($project_id) &&
                $this->db

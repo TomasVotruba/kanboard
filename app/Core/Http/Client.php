@@ -542,9 +542,8 @@ class Client extends Base
      *
      * @access public
      * @param  string     $ip
-     * @return bool
      */
-    public function isPrivateIpAddress($ip)
+    public function isPrivateIpAddress($ip): bool
     {
         return filter_var($ip, FILTER_VALIDATE_IP) !== false && ! $this->isPublicIpAddress($ip);
     }
@@ -557,9 +556,8 @@ class Client extends Base
      *
      * @access public
      * @param  string     $url
-     * @return bool
      */
-    public function isPrivateURL($url)
+    public function isPrivateURL($url): bool
     {
         if ($this->getUrlHost($url) === null) {
             return false;

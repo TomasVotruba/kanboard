@@ -205,9 +205,8 @@ class Request extends Base
      * Return true if the HTTP request is sent with the POST method
      *
      * @access public
-     * @return bool
      */
-    public function isPost()
+    public function isPost(): bool
     {
         return $this->getServerVariable('REQUEST_METHOD') === 'POST';
     }
@@ -216,9 +215,8 @@ class Request extends Base
      * Return true if the HTTP request is an Ajax request
      *
      * @access public
-     * @return bool
      */
-    public function isAjax()
+    public function isAjax(): bool
     {
         return $this->getHeader('X-Requested-With') === 'XMLHttpRequest';
     }
@@ -227,9 +225,8 @@ class Request extends Base
      * Check if the request Content-Type is JSON
      *
      * @access public
-     * @return bool
      */
-    public function isJsonContentType()
+    public function isJsonContentType(): bool
     {
         $contentType = $this->getServerVariable('CONTENT_TYPE');
 
@@ -246,9 +243,8 @@ class Request extends Base
      * Note: IIS return the value 'off' and other web servers an empty value when it's not HTTPS
      *
      * @access public
-     * @return boolean
      */
-    public function isHTTPS()
+    public function isHTTPS(): bool
     {
         if ($this->getServerVariable('HTTP_X_FORWARDED_PROTO') === 'https') {
             return true;
@@ -603,9 +599,8 @@ class Request extends Base
      * @param string $ipBinary
      * @param string $networkBinary
      * @param int    $mask
-     * @return bool
      */
-    protected function ipMatchesNetwork($ipBinary, $networkBinary, $mask)
+    protected function ipMatchesNetwork($ipBinary, $networkBinary, $mask): bool
     {
         if ($mask === 0) {
             return true;

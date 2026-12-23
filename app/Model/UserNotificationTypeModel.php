@@ -36,9 +36,8 @@ class UserNotificationTypeModel extends NotificationTypeModel
      * @access public
      * @param  integer  $user_id
      * @param  string[] $types
-     * @return boolean
      */
-    public function saveSelectedTypes($user_id, array $types)
+    public function saveSelectedTypes($user_id, array $types): bool
     {
         $results = [];
         $this->db->table(self::TABLE)->eq('user_id', $user_id)->remove();

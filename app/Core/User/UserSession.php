@@ -132,9 +132,8 @@ class UserSession extends Base
      * Return true if the user has 2FA enabled
      *
      * @access public
-     * @return bool
      */
-    public function hasPostAuthentication()
+    public function hasPostAuthentication(): bool
     {
         if (! $this->isLogged()) {
             return false;
@@ -157,9 +156,8 @@ class UserSession extends Base
      * Return true if the logged user is admin
      *
      * @access public
-     * @return bool
      */
-    public function isAdmin()
+    public function isAdmin(): bool
     {
         return $this->getRole() === Role::APP_ADMIN;
     }
@@ -260,9 +258,8 @@ class UserSession extends Base
      * Check is the user is connected
      *
      * @access public
-     * @return bool
      */
-    public function isLogged()
+    public function isLogged(): bool
     {
         return session_exists('user') && session_get('user') !== [];
     }

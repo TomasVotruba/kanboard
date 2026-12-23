@@ -94,9 +94,8 @@ class TextHelper extends Base
      *
      * @param  string   $haystack   Haystack
      * @param  string   $needle     Needle
-     * @return boolean
      */
-    public function contains($haystack, $needle)
+    public function contains($haystack, $needle): bool
     {
         return str_contains($haystack, $needle);
     }

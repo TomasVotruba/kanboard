@@ -96,9 +96,8 @@ class TaskMoveColumnCategoryChange extends Base
      *
      * @access public
      * @param  array   $data   Event data dictionary
-     * @return bool
      */
-    public function hasRequiredCondition(array $data)
+    public function hasRequiredCondition(array $data): bool
     {
         return $data['task']['column_id'] != $this->getParam('dest_column_id') && $data['task']['category_id'] == $this->getParam('category_id');
     }

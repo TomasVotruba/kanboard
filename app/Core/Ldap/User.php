@@ -294,7 +294,7 @@ class User
      * @access public
      * @return string
      */
-    public function hasGroupUserFilter()
+    public function hasGroupUserFilter(): bool
     {
         return $this->getGroupUserFilter() !== '' && $this->getGroupUserFilter() !== null;
     }
@@ -303,9 +303,8 @@ class User
      * Return true if LDAP Group mapping are configured
      *
      * @access public
-     * @return boolean
      */
-    public function hasGroupsConfigured()
+    public function hasGroupsConfigured(): bool
     {
         return $this->getGroupAdminDn() || $this->getGroupManagerDn();
     }

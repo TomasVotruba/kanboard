@@ -115,9 +115,8 @@ class ProjectPermissionModel extends Base
      *
      * @param integer $project_id
      * @param integer $user_id
-     * @return boolean
      */
-    public function isUserAllowed($project_id, $user_id)
+    public function isUserAllowed($project_id, $user_id): bool
     {
         if ($this->userSession->isAdmin()) {
             return true;
@@ -133,9 +132,8 @@ class ProjectPermissionModel extends Base
      * @access public
      * @param  integer  $project_id
      * @param  integer  $user_id
-     * @return boolean
      */
-    public function isAssignable($project_id, $user_id)
+    public function isAssignable($project_id, $user_id): bool
     {
         if ($this->userModel->isActive($user_id)) {
             $role = $this->projectUserRoleModel->getUserRole($project_id, $user_id);
@@ -152,9 +150,8 @@ class ProjectPermissionModel extends Base
      * @access public
      * @param  integer  $project_id
      * @param  integer  $user_id
-     * @return boolean
      */
-    public function isMember($project_id, $user_id)
+    public function isMember($project_id, $user_id): bool
     {
         return ! empty($this->projectUserRoleModel->getUserRole($project_id, $user_id));
     }
@@ -188,9 +185,8 @@ class ProjectPermissionModel extends Base
      *
      * @param  integer  $project_src_id  Project Template
      * @param  integer  $project_dst_id  Project that receives the copy
-     * @return boolean
      */
-    public function duplicate($project_src_id, $project_dst_id)
+    public function duplicate($project_src_id, $project_dst_id): bool
     {
         return $this->projectUserRoleModel->duplicate($project_src_id, $project_dst_id) &&
             $this->projectGroupRoleModel->duplicate($project_src_id, $project_dst_id);

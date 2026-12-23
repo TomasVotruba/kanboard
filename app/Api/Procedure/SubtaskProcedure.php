@@ -48,7 +48,7 @@ class SubtaskProcedure extends BaseProcedure
         return $valid ? $this->subtaskModel->create($values) : false;
     }
 
-    public function updateSubtask($id, $task_id, $title = null, $user_id = null, $time_estimated = null, $time_spent = null, $status = null, $position = null)
+    public function updateSubtask($id, $task_id, $title = null, $user_id = null, $time_estimated = null, $time_spent = null, $status = null, $position = null): bool
     {
         TaskAuthorization::getInstance($this->container)->check($this->getClassName(), 'updateSubtask', $task_id);
 

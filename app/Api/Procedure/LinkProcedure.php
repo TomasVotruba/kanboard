@@ -83,9 +83,8 @@ class LinkProcedure extends BaseProcedure
      * @param  integer  $link_id
      * @param  integer  $opposite_link_id
      * @param  string   $label
-     * @return boolean
      */
-    public function updateLink($link_id, $opposite_link_id, $label)
+    public function updateLink($link_id, $opposite_link_id, $label): bool
     {
         $values = [
             'id' => $link_id,

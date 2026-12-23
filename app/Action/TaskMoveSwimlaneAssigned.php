@@ -98,9 +98,8 @@ class TaskMoveSwimlaneAssigned extends Base
      *
      * @access public
      * @param  array   $data   Event data dictionary
-     * @return bool
      **/
-    public function hasRequiredCondition(array $data)
+    public function hasRequiredCondition(array $data): bool
     {
         return $data['task']['swimlane_id'] != $this->getParam('dest_swimlane_id') && $data['task']['owner_id'] == $this->getParam("user_id");
     }

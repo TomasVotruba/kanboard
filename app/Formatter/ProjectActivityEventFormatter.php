@@ -67,9 +67,8 @@ class ProjectActivityEventFormatter extends BaseFormatter implements FormatterIn
      * Without a role and a logged-in user, only comments visible to standard users are shown.
      *
      * @access protected
-     * @return bool
      */
-    protected function canSeeComment(array $comment)
+    protected function canSeeComment(array $comment): bool
     {
         $visibility = $comment['visibility'] ?? Role::APP_USER;
         $role = $this->role ?? $this->userSession->getRole();

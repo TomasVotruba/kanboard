@@ -89,9 +89,8 @@ class TaskAssignCategoryLink extends Base
      *
      * @access public
      * @param  array   $data   Event data dictionary
-     * @return bool
      */
-    public function hasRequiredCondition(array $data)
+    public function hasRequiredCondition(array $data): bool
     {
         if ($data['task_link']['link_id'] == $this->getParam('link_id')) {
             return empty($data['task']['category_id']);

@@ -84,9 +84,8 @@ class UserHelper extends Base
      * Check if the given user_id is the connected user
      *
      * @param  integer   $user_id   User id
-     * @return boolean
      */
-    public function isCurrentUser($user_id)
+    public function isCurrentUser($user_id): bool
     {
         return $this->userSession->getId() == $user_id;
     }

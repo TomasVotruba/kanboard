@@ -89,9 +89,8 @@ class BoardTaskFormatter extends BaseFormatter implements FormatterInterface
      * Keep only tasks of the given column and swimlane
      *
      * @access protected
-     * @return bool
      */
-    protected function filterTasks(array $task)
+    protected function filterTasks(array $task): bool
     {
         return $task['column_id'] == $this->columnId && $task['swimlane_id'] == $this->swimlaneId;
     }

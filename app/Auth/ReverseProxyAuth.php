@@ -60,9 +60,8 @@ class ReverseProxyAuth extends Base implements PreAuthenticationProviderInterfac
      * Check if the user session is valid
      *
      * @access public
-     * @return boolean
      */
-    public function isValidSession()
+    public function isValidSession(): bool
     {
         return $this->request->getRemoteUser() === $this->userSession->getUsername();
     }
@@ -82,9 +81,8 @@ class ReverseProxyAuth extends Base implements PreAuthenticationProviderInterfac
      * Check if the authentication provider should be used
      *
      * @access public
-     * @return boolean
      */
-    public function isEnabled()
+    public function isEnabled(): bool
     {
         return ! empty($this->request->getRemoteUser());
     }

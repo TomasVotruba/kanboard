@@ -94,9 +94,8 @@ class Token extends Base
      * @access protected
      * @param  string   $type    Token type
      * @param  string   $token   Session token
-     * @return bool
      */
-    protected function validateSessionToken($type, $token)
+    protected function validateSessionToken($type, $token): bool
     {
         if (!is_string($token)) {
             return false;

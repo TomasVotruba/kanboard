@@ -65,7 +65,7 @@ class TaskCreation extends Base
      * @param  array   $data   Event data dictionary
      * @return bool            True if the action was executed or false when not executed
      */
-    public function doAction(array $data)
+    public function doAction(array $data): bool
     {
         return (bool) $this->taskCreationModel->create([
             'project_id' => $data['project_id'],

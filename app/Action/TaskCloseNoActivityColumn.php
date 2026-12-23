@@ -66,7 +66,7 @@ class TaskCloseNoActivityColumn extends Base
      * @param  array   $data   Event data dictionary
      * @return bool            True if the action was executed or false when not executed
      */
-    public function doAction(array $data)
+    public function doAction(array $data): bool
     {
         $results = [];
         $max = (int)$this->getParam('duration') * 86400;
@@ -87,9 +87,8 @@ class TaskCloseNoActivityColumn extends Base
      *
      * @access public
      * @param  array   $data   Event data dictionary
-     * @return bool
      */
-    public function hasRequiredCondition(array $data)
+    public function hasRequiredCondition(array $data): bool
     {
         return count($data['tasks']) > 0;
     }

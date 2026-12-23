@@ -55,7 +55,7 @@ class EventIteratorBuilder implements Iterator
     }
 
     #[\ReturnTypeWillChange]
-    public function valid()
+    public function valid(): bool
     {
         return isset($this->builders[$this->position]);
     }

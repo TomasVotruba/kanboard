@@ -209,9 +209,8 @@ class Client
      * Test if a logger is defined
      *
      * @access public
-     * @return boolean
      */
-    public function hasLogger()
+    public function hasLogger(): bool
     {
         return $this->logger !== null;
     }

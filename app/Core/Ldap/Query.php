@@ -76,9 +76,8 @@ class Query
      * Return true if the query returned a result
      *
      * @access public
-     * @return boolean
      */
-    public function hasResult()
+    public function hasResult(): bool
     {
         return ! empty($this->entries);
     }

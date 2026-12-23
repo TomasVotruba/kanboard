@@ -217,9 +217,8 @@ class DateParser extends Base
      * Return true if the date is within the date range
      *
      * @access public
-     * @return boolean
      */
-    public function withinDateRange(DateTime $date, DateTime $start, DateTime $end)
+    public function withinDateRange(DateTime $date, DateTime $start, DateTime $end): bool
     {
         return $date >= $start && $date <= $end;
     }

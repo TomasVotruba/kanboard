@@ -191,7 +191,7 @@ class TaskProcedure extends BaseProcedure
         $date_started = null,
         $time_spent = null,
         $time_estimated = null
-    ) {
+    ): bool {
         TaskAuthorization::getInstance($this->container)->check($this->getClassName(), 'updateTask', $id);
         $project_id = $this->taskFinderModel->getProjectId($id);
 

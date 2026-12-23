@@ -26,7 +26,7 @@ class PhpSessionHandler extends \SessionHandler implements SessionUpdateTimestam
     }
 
     #[\ReturnTypeWillChange]
-    public function validateId($sessionID)
+    public function validateId($sessionID): bool
     {
         if (! preg_match('/^[a-zA-Z0-9,-]+$/', $sessionID)) {
             return false;

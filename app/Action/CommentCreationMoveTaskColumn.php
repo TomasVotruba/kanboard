@@ -71,7 +71,7 @@ class CommentCreationMoveTaskColumn extends Base
      * @param  array   $data   Event data dictionary
      * @return bool            True if the action was executed or false when not executed
      */
-    public function doAction(array $data)
+    public function doAction(array $data): bool
     {
         if (! $this->userSession->isLogged()) {
             return false;
@@ -91,9 +91,8 @@ class CommentCreationMoveTaskColumn extends Base
      *
      * @access public
      * @param  array   $data   Event data dictionary
-     * @return bool
      */
-    public function hasRequiredCondition(array $data)
+    public function hasRequiredCondition(array $data): bool
     {
         return $data['task']['column_id'] == $this->getParam('column_id');
     }

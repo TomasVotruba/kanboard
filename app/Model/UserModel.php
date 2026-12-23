@@ -62,9 +62,8 @@ class UserModel extends Base
      * @param  integer  $userID
      * @param  string   $sessionRole
      * @param  string   $credentialsFingerprint
-     * @return boolean
      */
-    public function isValidSession($userID, $sessionRole, $credentialsFingerprint = '')
+    public function isValidSession($userID, $sessionRole, $credentialsFingerprint = ''): bool
     {
         $user = $this->db->table(self::TABLE)
             ->columns('password', 'twofactor_secret')
@@ -141,9 +140,8 @@ class UserModel extends Base
      *
      * @access public
      * @param  integer   $user_id   User id
-     * @return boolean
      */
-    public function isAdmin($user_id)
+    public function isAdmin($user_id): bool
     {
         return $this->userSession->isAdmin() ||  // Avoid SQL query if connected
                $this->db
@@ -376,9 +374,8 @@ class UserModel extends Base
      *
      * @access public
      * @param  integer  $user_id
-     * @return boolean
      */
-    public function disable($user_id)
+    public function disable($user_id): bool
     {
         $this->db->startTransaction();
         $result1 = $this->db->table(self::TABLE)->eq('id', $user_id)->update([
@@ -522,9 +519,8 @@ class UserModel extends Base
      * @access public
      * @param  string  $externalIdColumn    Column used to match the external user
      * @param  array   $user                Local user found with this column
-     * @return boolean
      */
-    public function isLocalUserConflict($externalIdColumn, array $user)
+    public function isLocalUserConflict($externalIdColumn, array $user): bool
     {
         return $externalIdColumn === 'username' && empty($user['is_ldap_user']);
     }

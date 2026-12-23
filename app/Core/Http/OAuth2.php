@@ -64,9 +64,8 @@ class OAuth2 extends Base
      *
      * @access public
      * @param  string $state
-     * @return bool
      */
-    public function isValidateState($state)
+    public function isValidateState($state): bool
     {
         return $state === $this->getState();
     }

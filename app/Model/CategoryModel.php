@@ -132,9 +132,8 @@ class CategoryModel extends Base
      *
      * @access public
      * @param  integer  $project_id
-     * @return boolean
      */
-    public function createDefaultCategories($project_id)
+    public function createDefaultCategories($project_id): bool
     {
         $results = [];
         $categories = array_unique(explode_csv_field($this->configModel->get('project_categories')));

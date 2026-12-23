@@ -81,9 +81,8 @@ class TaskCloseColumn extends Base
      *
      * @access public
      * @param  array   $data   Event data dictionary
-     * @return bool
      */
-    public function hasRequiredCondition(array $data)
+    public function hasRequiredCondition(array $data): bool
     {
         return $data['task']['column_id'] == $this->getParam('column_id');
     }

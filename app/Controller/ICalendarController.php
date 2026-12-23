@@ -125,7 +125,7 @@ class ICalendarController extends BaseController
      * Tasks without dates are only added as to-dos on request,
      * most calendar clients ignore them in a subscribed feed
      */
-    protected function hasTodos()
+    protected function hasTodos(): bool
     {
         return $this->request->getIntegerParam('todo') === 1;
     }

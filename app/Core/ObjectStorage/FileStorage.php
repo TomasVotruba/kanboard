@@ -113,9 +113,8 @@ class FileStorage implements ObjectStorageInterface
      * @access public
      * @param  string  $srcFilename
      * @param  string  $key
-     * @return boolean
      */
-    public function moveUploadedFile($srcFilename, $key)
+    public function moveUploadedFile($srcFilename, $key): bool
     {
         if (! file_exists($srcFilename)) {
             throw new ObjectStorageException('Source file does not exist: '.$srcFilename);

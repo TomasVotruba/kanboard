@@ -40,7 +40,7 @@ class CaptchaModel extends Base
         }
     }
 
-    public function isLocked($ipAddress)
+    public function isLocked($ipAddress): bool
     {
         $key = $this->getAddressKey($ipAddress);
         $data = $this->getCaptchaData();

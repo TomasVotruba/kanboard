@@ -41,9 +41,8 @@ class ProjectNotificationTypeModel extends NotificationTypeModel
      * @access public
      * @param  integer  $project_id
      * @param  string[] $types
-     * @return boolean
      */
-    public function saveSelectedTypes($project_id, array $types)
+    public function saveSelectedTypes($project_id, array $types): bool
     {
         $results = [];
         $this->db->table(self::TABLE)->eq('project_id', $project_id)->remove();

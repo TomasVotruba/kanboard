@@ -51,9 +51,8 @@ class WebLinkProvider extends BaseLinkProvider implements ExternalLinkProviderIn
      * Return true if the provider can parse correctly the user input
      *
      * @access public
-     * @return boolean
      */
-    public function match()
+    public function match(): bool
     {
         $startWithHttp = str_starts_with($this->userInput, 'http://') || str_starts_with($this->userInput, 'https://');
         $validUrl = filter_var($this->userInput, FILTER_VALIDATE_URL);

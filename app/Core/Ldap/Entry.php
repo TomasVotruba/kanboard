@@ -88,9 +88,8 @@ class Entry
      * @access public
      * @param  string  $attribute
      * @param  string  $value
-     * @return boolean
      */
-    public function hasValue($attribute, $value)
+    public function hasValue($attribute, $value): bool
     {
         $attributes = $this->getAll($attribute);
         return in_array($value, $attributes);

@@ -79,9 +79,8 @@ class TaskModificationModel extends Base
      * Return true if the task have been modified
      *
      * @access protected
-     * @return bool
      */
-    protected function isModified(array $task, array $changes)
+    protected function isModified(array $task, array $changes): bool
     {
         $diff = array_diff_assoc($changes, $task);
         unset($diff['date_modification']);
@@ -92,9 +91,8 @@ class TaskModificationModel extends Base
      * Return true if the field is the only modified value
      *
      * @access protected
-     * @return bool
      */
-    protected function isAssigneeChanged(array $task, array $changes)
+    protected function isAssigneeChanged(array $task, array $changes): bool
     {
         $diff = array_diff_assoc($changes, $task);
         unset($diff['date_modification']);

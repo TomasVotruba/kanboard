@@ -19,9 +19,8 @@ class SubtaskPositionModel extends Base
      * @param  integer  $task_id
      * @param  integer  $subtask_id
      * @param  integer  $position
-     * @return boolean
      */
-    public function changePosition($task_id, $subtask_id, $position)
+    public function changePosition($task_id, $subtask_id, $position): bool
     {
         if ($position < 1 || $position > $this->db->table(SubtaskModel::TABLE)->eq('task_id', $task_id)->count()) {
             return false;

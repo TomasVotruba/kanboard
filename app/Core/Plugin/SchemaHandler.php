@@ -39,9 +39,8 @@ class SchemaHandler extends \Kanboard\Core\Base
      * @static
      * @access public
      * @param  string $pluginName
-     * @return boolean
      */
-    public static function hasSchema($pluginName)
+    public static function hasSchema($pluginName): bool
     {
         return file_exists(self::getSchemaFilename($pluginName));
     }

@@ -88,9 +88,8 @@ class TaskAssignDueDateOnMoveColumn extends Base
      *
      * @access public
      * @param  array   $data   Event data dictionary
-     * @return bool
      */
-    public function hasRequiredCondition(array $data)
+    public function hasRequiredCondition(array $data): bool
     {
         return !empty($data['src_column_id']) && $data['src_column_id'] == $this->getParam('column_id');
     }
