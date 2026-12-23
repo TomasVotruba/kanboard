@@ -207,7 +207,6 @@ class ProjectCreationController extends BaseController
      * Task limit fields of the creation form that were filled in; empty ones keep the source project values
      *
      * @access private
-     * @param  array $values
      * @return array
      */
     private function getTaskLimitOverrides(array $values)

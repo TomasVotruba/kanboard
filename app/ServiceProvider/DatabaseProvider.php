@@ -104,7 +104,6 @@ class DatabaseProvider implements ServiceProviderInterface
      * Setup the Sqlite database driver
      *
      * @access private
-     * @return \PicoDb\Database
      */
     private function getSqliteInstance(): Database
     {
@@ -121,7 +120,6 @@ class DatabaseProvider implements ServiceProviderInterface
      * Setup the Mysql database driver
      *
      * @access private
-     * @return \PicoDb\Database
      */
     private function getMysqlInstance(): Database
     {
@@ -147,7 +145,6 @@ class DatabaseProvider implements ServiceProviderInterface
      * Setup the Postgres database driver
      *
      * @access private
-     * @return \PicoDb\Database
      */
     private function getPostgresInstance(): Database
     {
@@ -168,7 +165,6 @@ class DatabaseProvider implements ServiceProviderInterface
      * Setup the MSSQL database driver
      *
      * @access private
-     * @return \PicoDb\Database
      */
     private function getMssqlInstance(): Database
     {

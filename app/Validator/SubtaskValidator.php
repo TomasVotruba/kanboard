@@ -69,7 +69,6 @@ class SubtaskValidator extends BaseValidator
      * Common validation rules
      *
      * @access private
-     * @return array
      */
     private function commonValidationRules(): array
     {

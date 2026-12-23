@@ -138,7 +138,6 @@ class ProjectDuplicationModel extends Base
      * @param  string     $name
      * @param  boolean    $private
      * @param  string     $identifier
-     * @param  array      $overrides
      * @return integer
      */
     private function copy($src_project_id, $owner_id = 0, $name = null, $private = null, $identifier = null, array $overrides = [])
@@ -184,7 +183,6 @@ class ProjectDuplicationModel extends Base
      * @access private
      * @param  integer $dst_project_id
      * @param  integer $owner_id
-     * @return boolean
      */
     private function makeOwnerManager($dst_project_id, $owner_id): bool
     {

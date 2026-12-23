@@ -184,8 +184,6 @@ class AuthenticationManager extends Base
      * Filter registered providers by interface type
      *
      * @access private
-     * @param  string $interface
-     * @return array
      */
     private function filterProviders(string $interface): array
     {

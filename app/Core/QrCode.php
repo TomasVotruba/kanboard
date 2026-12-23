@@ -134,7 +134,6 @@ class QrCode
      * @access private
      * @param  integer $headerBits
      * @param  integer $length
-     * @return integer
      */
     private function getVersion(int $headerBits, int $length): int
     {
@@ -157,7 +156,6 @@ class QrCode
      *
      * @access private
      * @param  integer $version
-     * @return integer
      */
     private function getRawModuleCount(int $version): int
     {
@@ -567,7 +565,6 @@ class QrCode
      * Compute the penalty score of the current symbol
      *
      * @access private
-     * @return integer
      */
     private function getPenaltyScore(): int
     {

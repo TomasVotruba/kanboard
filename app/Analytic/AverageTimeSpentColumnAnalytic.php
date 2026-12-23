@@ -35,7 +35,6 @@ class AverageTimeSpentColumnAnalytic extends Base
      *
      * @access private
      * @param  integer $project_id
-     * @return array
      */
     private function initialize($project_id): array
     {

@@ -410,7 +410,6 @@ class Client extends Base
      * @param  string[]   $headers
      * @param  bool       $raiseForErrors
      * @param  bool       $followRedirects
-     * @return array
      */
     private function getContext($method, $content, array $headers, $raiseForErrors = false, $followRedirects = true): array
     {
@@ -486,7 +485,6 @@ class Client extends Base
      * @access private
      * @param  string $configuredBackend  Configured backend (HTTP_CLIENT_BACKEND): "curl" or "socket"
      * @param  bool   $curlAvailable      Whether the cURL extension is loaded
-     * @return string
      */
     private static function selectBackend($configuredBackend, bool $curlAvailable): string
     {
@@ -640,7 +638,6 @@ class Client extends Base
      *
      * @access private
      * @param  string     $url
-     * @return string|null
      */
     private function getUrlHost($url): ?string
     {
@@ -705,7 +702,6 @@ class Client extends Base
      * @access private
      * @param  string     $packedAddress
      * @param  string[]   $networks
-     * @return bool
      */
     private function isPackedAddressInNetworks($packedAddress, array $networks): bool
     {
@@ -741,7 +737,6 @@ class Client extends Base
      *
      * @access private
      * @param  string     $ipAddress
-     * @return string
      */
     private function getCurlConnectTo($ipAddress): string
     {
@@ -755,7 +750,6 @@ class Client extends Base
      * kept for the Host header and for TLS verification (peer name and SNI).
      *
      * @access private
-     * @param  string     $url
      * @param  string[]   $headers
      * @param  string     $ipAddress
      * @return array      [url, headers, TLS peer name]

@@ -48,7 +48,6 @@ class Captcha
      * Compare the expected phrase with the user input (case-insensitive, 0/o and 1/l are equivalent)
      *
      * @access public
-     * @return boolean
      */
     public function comparePhrases(string $expected, string $input): bool
     {

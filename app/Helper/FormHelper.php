@@ -421,7 +421,6 @@ class FormHelper extends Base
      * @access private
      * @param array   $errors   Error list
      * @param string  $name     Field name
-     * @return string
      */
     private function errorClass(array $errors, $name): string
     {
@@ -434,7 +433,6 @@ class FormHelper extends Base
      * @access private
      * @param array   $errors   List of errors
      * @param string  $name     Field name
-     * @return string
      */
     private function errorList(array $errors, $name): string
     {
@@ -459,7 +457,6 @@ class FormHelper extends Base
      * @access private
      * @param  mixed  $values  Values
      * @param  string $name    Field name
-     * @return string
      */
     private function formValue($values, $name): string
     {

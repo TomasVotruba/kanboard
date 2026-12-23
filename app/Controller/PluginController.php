@@ -156,7 +156,6 @@ class PluginController extends BaseController
     /**
      * Ensure the archive URL is listed in the plugin directory
      *
-     * @param  string $archiveUrl
      * @throws PluginInstallerException
      */
     private function checkArchiveUrl(string $archiveUrl): void

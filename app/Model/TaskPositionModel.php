@@ -204,7 +204,6 @@ class TaskPositionModel extends Base
      * @param  integer    $position
      * @param  integer    $column_id
      * @param  integer    $swimlane_id
-     * @return boolean
      */
     private function saveTaskPositions($project_id, $task_id, $position, $column_id, $swimlane_id): bool
     {
@@ -271,7 +270,6 @@ class TaskPositionModel extends Base
      * @param  integer    $position
      * @param  integer    $column_id
      * @param  integer    $swimlane_id
-     * @return boolean
      */
     private function saveTaskPosition($task_id, int $position, $column_id, $swimlane_id): bool
     {

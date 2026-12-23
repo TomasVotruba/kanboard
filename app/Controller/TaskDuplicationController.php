@@ -127,7 +127,6 @@ class TaskDuplicationController extends BaseController
      * Choose destination when move/copy task to another project
      *
      * @access private
-     * @param  string  $template
      */
     private function chooseDestination(array $task, string $template): void
     {
@@ -196,7 +195,6 @@ class TaskDuplicationController extends BaseController
      *
      * @access private
      * @param  integer $dst_project_id
-     * @return bool
      */
     private function canChangeAssignee(array $task, $dst_project_id): bool
     {
@@ -210,7 +208,6 @@ class TaskDuplicationController extends BaseController
      * @access private
      * @param  integer $dst_project_id
      * @param  integer $column_id      Requested column id
-     * @return bool
      */
     private function canChangeTaskStatus(array $task, $dst_project_id, $column_id): bool
     {
@@ -225,7 +222,6 @@ class TaskDuplicationController extends BaseController
      *
      * @access private
      * @param  integer $project_id
-     * @return array
      */
     private function getColumnsForTaskCreation($project_id, array $task): array
     {
@@ -239,7 +235,6 @@ class TaskDuplicationController extends BaseController
      *
      * @access private
      * @param  integer $project_id
-     * @return bool
      */
     private function hasColumnForTaskCreation($project_id, array $task): bool
     {

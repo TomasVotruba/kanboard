@@ -47,7 +47,6 @@ class ActionParameterModel extends Base
      * Build params dictionary
      *
      * @access private
-     * @return array
      */
     private function toDictionary(array $params): array
     {
@@ -120,7 +119,6 @@ class ActionParameterModel extends Base
      *
      * @access public
      * @param  integer  $project_id
-     * @param  array    $params
      * @return array|false
      */
     public function resolveParameters($project_id, array $params)

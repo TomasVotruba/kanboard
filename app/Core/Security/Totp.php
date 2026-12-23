@@ -39,7 +39,6 @@ class Totp
      * @param  string  $code       Code entered by the user
      * @param  integer $timestamp  Defaults to the current time
      * @param  integer $window     Number of time steps accepted before and after
-     * @return boolean
      */
     public function verify(string $secret, string $code, ?int $timestamp = null, int $window = 1): bool
     {
