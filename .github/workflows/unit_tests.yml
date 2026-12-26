@@ -1,6 +1,8 @@
 name: Unit Tests
 
 on:
+  push:
+    branches: [ 'trial-**' ]
   pull_request:
     branches: [ main ]
 
@@ -50,3 +52,9 @@ jobs:
       env:
         DB_HOSTNAME: 127.0.0.1
         DB_PORT: ${{ job.services.postgres.ports['5432'] }}
+    - name: Trial - data directory
+      if: always()
+      run: |
+        docker exec ${{ job.services.postgres.id }} df -h /var/lib/postgresql/data
+        docker inspect -f '{{json .Mounts}} {{json .HostConfig.Tmpfs}}' ${{ job.services.postgres.id }}
+        free -m
