@@ -1,27 +1,12 @@
-name: Unit Tests
-
-on:
-  pull_request:
-    branches: [ main ]
-
+name: CI trial
+'on':
+  push:
+    branches:
+    - ci-trial
 permissions:
   packages: read
-
 jobs:
-  Sqlite-PHP8:
-    runs-on: ubuntu-24.04
-    steps:
-    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      with:
-        persist-credentials: false
-    - name: Validate composer.json and composer.lock
-      run: composer validate
-    - name: Install dependencies
-      run: composer install --prefer-dist --no-progress --no-suggest
-    - name: Unit tests with Sqlite
-      run: ./vendor/bin/phpunit -c tests/units.sqlite.xml
-
-  Postgres-PHP8:
+  postgres:
     runs-on: ubuntu-24.04
     services:
       postgres:
@@ -32,15 +17,17 @@ jobs:
           POSTGRES_DB: kanboard_unit_test
         ports:
         - 5432:5432
-        options: >-
-          --health-cmd pg_isready
-          --health-interval 10s
-          --health-timeout 5s
-          --health-retries 5
+        options: --health-cmd pg_isready --health-interval 10s --health-timeout 5s --health-retries 5 ${{ matrix.variant == 'template-tmpfs' && '--tmpfs /var/lib/postgresql/data' || '' }}
     steps:
-    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
       with:
         persist-credentials: false
+        fetch-depth: 3
+    - name: Old setUp
+      if: matrix.variant == 'before'
+      run: git checkout HEAD~2 -- tests/units/Base.php && git status --short
+    - name: Show Xdebug
+      run: lscpu | grep 'Model name'; php -v; php -i | grep '^xdebug.mode' || true
     - name: Validate composer.json and composer.lock
       run: composer validate
     - name: Install dependencies
@@ -50,3 +37,14 @@ jobs:
       env:
         DB_HOSTNAME: 127.0.0.1
         DB_PORT: ${{ job.services.postgres.ports['5432'] }}
+    name: ${{ matrix.variant }} ${{ matrix.repeat }}
+    strategy:
+      fail-fast: false
+      matrix:
+        variant:
+        - before
+        - template
+        - template-tmpfs
+        repeat:
+        - 1
+        - 2
